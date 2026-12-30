@@ -5,6 +5,28 @@
 **Target Audience:** Public since 2026-12-30 (owner asked for search and AI-assistant visibility). The Python server version stays `noindex`; the public build is indexable, see README  
 **Target Hosting:** Public GitHub Pages on the owner's subdomain, https://ubqari.iamwaqargulzar.com: `scripts/build_static.py` writes `_site/`, and GitHub Actions publishes it on every push to `main`, see README. Coolify still works as the alternative with Ask
 
+## Start here (status on 2026-12-30)
+
+| Item | State |
+|---|---|
+| Repository | Done. One public repository, only `main`, clean history |
+| Publishing | Works. A push to `main` runs the tests, builds and deploys (`.github/workflows/publish.yml`) |
+| Editions | October, November and December 2025 are published. December is approved by the owner. October is waiting for the owner's review |
+| Web address | **Blocked on DNS.** `ubqari.iamwaqargulzar.com` does not resolve yet, so GitHub has no certificate and HTTPS is off |
+| Search visibility | On-page work is done (see section F). Search Console is not set up, because it needs the live address |
+
+**Finish the web address**
+1. Check the record: `dig +short @bob.ns.cloudflare.com ubqari.iamwaqargulzar.com CNAME` must print `iamwaqargulzar.github.io.` The record must be **DNS only** (grey cloud) or GitHub cannot issue the certificate.
+2. Turn on HTTPS once GitHub has the certificate (before that it answers "The certificate does not exist yet"): `gh api -X PUT repos/iamwaqargulzar/ubqari-magazine-english/pages -F https_enforced=true`
+3. Open the live home page, a topic page, an article, the reader and Search.
+4. Help the owner add the site in Google Search Console and submit `https://ubqari.iamwaqargulzar.com/sitemap.xml`.
+
+Until DNS works, test the published site directly on GitHub: `curl --resolve ubqari.iamwaqargulzar.com:80:185.199.108.153 http://ubqari.iamwaqargulzar.com/`
+
+**Then the next month:** September 2025, back to January, one at a time, and only after the owner has reviewed October.
+
+**Rules from the owner:** commit only as the owner, with no agent names or attribution lines; keep a single `main` branch; keep PDFs, bank details and the old history out of the repository. Before the first push of a new month, search its files for account and phone numbers of the magazine's agents.
+
 ---
 
 ## 1. Current State — What Is Already Built & Verified
@@ -23,7 +45,7 @@
 - **Misprints show both versions:** `corrections` + `correction_source` on an Arabic block (format in README). Used for the page 29 dua (three words, checked against Kitab al-Azamah) and page 31 of the PDF (one word). Vowel marks in "as printed" texts were tidied by the first extraction, so only listed words are guaranteed to match the print.
 - **Known gap:** the medical note only appears on herbal and veterinary articles (`is_medical` in `app/db.py`), not on wazifa articles that claim to treat cancer, diabetes and similar.
 
-### A2. December 2025 (`2025-12`, Issue #235) — added 2026-12-30, waiting for the user's review
+### A2. December 2025 (`2025-12`, Issue #235) — added 2026-12-30, approved by the owner
 - 68 / 68 pages translated from the page scans: **144 articles**, 77 Arabic texts, 8 page scans (`page_{27,39,43,45,50,62,64,68}.jpg`).
 - Checked: all cited Quran verses against a published text by letters (not vowel marks); the page 28 (PDF 29) dua against Abi Dawud 5088 / Tirmidhi 3388. Not checked: other hadith citations against their books; body text was translated once, with only selected numbers and Arabic re-read at higher zoom.
 - Articles finished on magazine page 59 are separate entries titled "Conclusion: ...". The agents' phone list, price list and bank details are left to the page scans on purpose.
@@ -58,7 +80,9 @@
   - `GET /saved` — Private on-device bookmarks (`localStorage` + `/api/articles/batch`)
   - `GET /ask` — Grounded AI Q&A Desk
   - `GET /diagrams/{issue_id}/{filename}` & `GET /issues-media/{issue_id}/{filename}` — Image-allowlisted, path-traversal-protected static serving
-  - `GET /robots.txt` (`Disallow: /`) & `GET /health` (live SQLite stats + AI provider status)
+  - `GET /topics/{key}` — Topic pages, one for each entry in `NEED_PRESETS` (`app/db.py`)
+  - `GET /about` — About page and common questions (`FAQ` in `app/main.py`)
+  - `GET /robots.txt` (`Disallow: /` on the Python server only) & `GET /health` (live SQLite stats + AI provider status)
 
 ### D. Grounded AI Q&A (`app/chat.py`, `POST /api/chat`)
 - Bilingual query expansion (strips English/Roman-Urdu stopwords, maps domain synonyms like `sugar`↔`diabetes`, `khansi`↔`cough`, `jadu`↔`magic/sihr`, `rizq`↔`sustenance`, `shadi`↔`marriage`, `aulad`↔`infertility`) with per-concept interleaved retrieval so generic words like `totka` don't drown out specific symptoms.
@@ -69,6 +93,13 @@
 ### E. Coolify Packaging & Tests
 - `Dockerfile` (`python:3.12-slim`, `uvicorn app.main:app`, built-in `/health` `HEALTHCHECK`), `.dockerignore`, `.env.example`, `requirements.txt`, `requirements-dev.txt`.
 - **32 / 32 pytest tests passing** (`.venv/bin/pytest -v`), including regression tests from a full whole-branch code review.
+
+### F. Public site and search visibility
+- `scripts/build_static.py` crawls the app and writes `_site/`: all pages, `sitemap.xml` (584 URLs), `robots.txt`, `llms.txt`, `search-index.json` and `404.html`. `app/static/static-site.js` runs Search and the Arabic filters in the browser.
+- `app/templates/_seo.html` holds canonical links, share previews and structured data. Article pages show their Roman Urdu title, for searches such as "khansi ka totka".
+- The README is written for visitors first. Add each new month to its table. The GitHub description, website link and 20 topics are set.
+- Known difference: browser search matches all words, not the exact phrase, so a few searches return more results than the Python server.
+- No permission from Idara Ubqari is on record. The site and README say it is unofficial and that the rights belong to them.
 
 ---
 
@@ -97,7 +128,9 @@ ubqari-magazine-english/
 │   ├── articles/<YYYY-MM>/             # 525 Obsidian/Notion-ready Markdown files
 │   ├── INDEX.md / arabic_compendium.md / margin_notes.md
 │   └── november_2025_kb.json / viewer.html (legacy, local only: they contain bank details, so git ignores them)
+├── .github/workflows/publish.yml       # Test, build and publish on every push to main
 ├── scripts/
+│   ├── build_static.py                 # Public site -> _site/ (git-ignored)
 │   ├── pages_to_batch.py               # Page notes -> batch JSON
 │   ├── build_kb.py                     # Multi-edition compiler (issues/* -> kb/ubqari_kb.sqlite + MD)
 │   └── search_kb.py                    # CLI FTS5 search (--issue, --category, Arabic-normalized)
@@ -108,8 +141,8 @@ ubqari-magazine-english/
 │   ├── config.py                       # Env-based Settings
 │   ├── formatting.py                   # XSS-safe prose/snippet/citation Markdown renderers
 │   ├── text_norm.py                    # Arabic/Urdu diacritic & letter-variant normalization
-│   ├── templates/                      # Jinja2 templates (base, home, editions, issue, reader, article, search, compendium, ask, saved, 404)
-│   └── static/                         # styles.css (magazine print look + spread reader) & app.js
+│   ├── templates/                      # Jinja2 templates (base, home, editions, issue, reader, article, search, compendium, ask, saved, about, topic, _seo, 404)
+│   └── static/                         # styles.css (magazine print look + spread reader) app.js & static-site.js (public build only)
 └── tests/                              # 32 pytest tests (build, db, chat, web, packaging)
 ```
 
@@ -139,7 +172,7 @@ uv venv --python 3.12 && uv pip install -r requirements-dev.txt
 
 ## 4. Open Next Steps for the Next Agent
 
-1. **After publishing:** submit `sitemap.xml` in Google Search Console (needs the owner).
+1. **Web address, HTTPS and Search Console:** see "Start here" at the top.
 2. **Coolify** is optional and only needed for Ask.
 3. **Adding future monthly Ubqari editions:**
    - The user wants all of 2025 added. PDFs come from the publisher's own pages (`https://www.ubqari.org/magazine/ubqari-magazine-<month>-2025`), about 366 MB together. **All downloaded to `raw/<YYYY-MM>.pdf`** (git-ignored). December and October are done; once the user has reviewed October, continue with September back to January. Google Drive file IDs:
@@ -166,4 +199,4 @@ uv venv --python 3.12 && uv pip install -r requirements-dev.txt
 
 ## 5. Copy-Paste Prompt for the Incoming Agent
 
-> Read `HANDOFF.md` and `README.md` first. We work on `main` and publish by pushing. The multi-edition SQLite FTS5 pipeline, Coolify `Dockerfile`, grounded AI Q&A (`/api/chat`), redesign based on the magazine's own cover, and Two-Page Spread Magazine Reader (`/editions/2025-11/read`) are already built. Read both files fully before continuing with my next request.
+> Read `HANDOFF.md` and `README.md` fully first. Then check whether the DNS record for `ubqari.iamwaqargulzar.com` is live. If it is, turn on HTTPS, check the live site and help me with Google Search Console. If it is not, tell me what is still missing. After that, ask me about the October review before starting September 2025.
