@@ -11,8 +11,8 @@
 |---|---|
 | Repository | Done. One public repository, only `main`, clean history |
 | Publishing | Works. A push to `main` runs the tests, builds and deploys (`.github/workflows/publish.yml`) |
-| Editions | Published: May to December 2025 and January, March, April, May 2026. December is approved by the owner; everything else waits for the owner's review |
-| Still to translate | April, March, February, January 2025 (PDFs are in `raw/`). See which `raw/notes-<YYYY-MM>/NN.txt` files already exist: finished batches are kept there, and a month without `issues/<YYYY-MM>/issue.json` is not built. February and June to December 2026 were not found on ubqari.org |
+| Editions | Published: March to December 2025 and January, March, April, May 2026. December is approved by the owner; everything else waits for the owner's review |
+| Still to translate | February and January 2025 (PDFs are in `raw/`). See which `raw/notes-<YYYY-MM>/NN.txt` files already exist: finished batches are kept there, and a month without `issues/<YYYY-MM>/issue.json` is not built. February and June to December 2026 were not found on ubqari.org |
 | Web address | Done. DNS is live, GitHub has the certificate and HTTPS is enforced (2026-12-30) |
 | Search visibility | On-page work is done (see section F). Search Console is not set up yet: the owner has to add and verify the site |
 
@@ -20,7 +20,7 @@
 
 **Checking DNS from the owner's computer:** that network intercepts plain DNS, so `dig` gives old answers whatever server is named. Use `curl "https://8.8.8.8/resolve?name=ubqari.iamwaqargulzar.com&type=CNAME"` or `gh api repos/iamwaqargulzar/ubqari-magazine-english/pages/health` instead. To open the site while local DNS is stale: `curl --resolve ubqari.iamwaqargulzar.com:443:185.199.108.153 https://ubqari.iamwaqargulzar.com/`
 
-**Then the next month:** the newest unfinished month of 2025, back to January. Follow `docs/monthly-workflow.md` (steps, style, QR codes, open checks). Commit a month only when all 17 batches exist and the tests pass.
+**Then the next month:** the February 2025, then January 2025. Follow `docs/monthly-workflow.md` (steps, style, QR codes, open checks). Commit a month only when all 17 batches exist and the tests pass.
 
 **Owner's wishes:** every printed QR code becomes a working link in the text; fonts must stay easy to read.
 

@@ -28,6 +28,8 @@ An unofficial English translation of Ubqari, the monthly Urdu magazine from Laho
 | July 2025 (no. 230) | 172 | 81 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-07/) |
 | June 2025 (no. 229) | 174 | 87 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-06/) |
 | May 2025 (no. 228) | 179 | 91 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-05/) |
+| April 2025 (no. 227) | 168 | 99 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-04/) |
+| March 2025 (no. 226) | 176 | 81 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-03/) |
 
 ## Common questions
 

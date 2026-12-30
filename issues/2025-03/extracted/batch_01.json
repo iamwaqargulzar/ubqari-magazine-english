@@ -1,0 +1,282 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Bottom strip: Beware! People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009.",
+        "Side box: Ubqari in English! The English edition of the Ubqari magazine has been published; issue one, January 2025. To order: 0304-1112261."
+      ],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #226 (March 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 226 مارچ 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, March 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "march_2025",
+            "ramadan",
+            "tasbeeh_khana",
+            "aulia_e_jinnat",
+            "dhooni",
+            "ism_e_azam"
+          ],
+          "summary_en": "Front cover of the March 2025 issue: spend Ramadan at Tasbeeh Khana, twelve headline articles and the first naqsh of the saints among the jinn for burning in the house.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 226. March 2025, Ramadan 1446 Hijri. Price Rs. 50.\n\n### Spend Ramadan at Tasbeeh Khana!\nThe best lodging, sehri and iftar, and a wide langar: all of it free.\n\n### The smoke (dhooni) granted by the saints among the jinn\nFor the first time in history! Only separate the naqsh from the magazine and burn it in the house. For the details see page 41 of this issue.\n\n### On the cover\n- Treasures of wealth: only look at the sky at iftar\n- An enviable married life! Do this practice at the time of the rukhsati\n- A healthy sehri, a matchless iftar!\n- The midwife's tip filled a hopeless life with joys\n- Why is your child fond of the colourful world at an innocent age?\n- If a goat is seen in a dream, congratulations to you!\n- The easiest practice for coming out of a sorrowful life\n- The wanted job found by a three-day practice\n- A deadly illness treated by a clay pot\n- Severe magic: splashes of blood on the clothes\n- A big belly and weight ended in Ramadan!\n- A milk-white complexion from raw milk\n\n### Announcement\n- **The dam (blowing) of the Ism-e-Azam:** Sunday 11 May 2025 after the Fajr prayer, Tasbeeh Khana Lahore.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: The spots of vitiligo ended: eat a curry of bathua (goosefoot) greens, and apply the juice of its leaves on the spots for two months; the spots will end. (Reference: Ubqari volume 11.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them.",
+        "Box: Ubqari Group of Media: the monthly Ubqari, the Ubqari web channel and the newspaper Crime Post. To subscribe to the YouTube channel scan the QR code on the page, or open this link: https://www.youtube.com/UbqariTasbeehKhana"
+      ],
+      "ads_skipped": [
+        "Ubqari Shahi Mughal-e-Azam Maalij Atta (nine ingredients); Ubqari Good Beard Oil; Ubqari Zaitoon Tail; Ubqari Chehra Shifa; Ubqari Foladi Tonic (old name Fitness Folad); Ubqari Arq-e-Gulab with Glycerin"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Bathua Greens for the Spots of Vitiligo",
+          "title_ur": "برص کے داغ ختم",
+          "title_roman_ur": "Bars Ke Daagh Khatam",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "vitiligo",
+            "white_spots",
+            "bathua",
+            "skin",
+            "greens"
+          ],
+          "summary_en": "A margin remedy: eat bathua greens and apply the juice of the leaves on the spots for two months.",
+          "body_en": "Eat a curry of bathua (goosefoot) greens, and apply the juice of its leaves on the spots of vitiligo for two months; the spots will end. (Reference: Ubqari volume 11.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Goosefoot greens",
+              "roman_ur": "Bathua",
+              "urdu": "باتھو"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, March 2025",
+          "title_ur": "فہرست مضامین، مارچ 2025",
+          "title_roman_ur": "Fehrist-e-Mazameen, March 2025",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "march_2025"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 19, number 9. March 2025, Ramadan 1446 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: The practice of not being angry with one's wife (Hal-e-Dil)\n- 4: The sure practice that never missed! Whatever was asked was found\n- 5: How did a patient become a healer? A unique practice\n- 6: Why is your child fond of the colourful world at an innocent age?\n- 7: People are astonished, where is wealth coming to me from?\n- 8: The common habit that ruins the business and the home\n- 9: A healthy sehri, a matchless iftar! Make Ramadan memorable\n- 10: Write these words with black ink, find your wishes, have difficulties turned away\n- 11: The wazaif of Hazrat Ibrahim al-Qiyad al-Baghdadi\n- 12: Without this fruit on the iftar table there is no healthy Ramadan\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: The beauty and charm of the skin in Ramadan restored by home tips!\n- 15: The journey from the world's colours to spirituality and sainthood!\n- 16: The power of dua in the accepted hours of Ramadan\n- 17: An enviable married life! Generations safe from divorce\n- 20: The practice of a divine Name! Wealth and prosperity gained\n- 21: Just cook food in copper and brass vessels!\n- 22: If a goat is seen in a dream, congratulations to you!\n- 23: Incurable illnesses! Such healing that the healers too were astonished\n- 24: Clay! The centuries-old secret of natural health\n- 25: Healing sips, and certain freedom from every incurable illness\n- 26: Write these words on white paper! Immediate freedom from pain\n- 27: Ramadan! Read this for whatever wish you want granted by Allah\n- 28: The result of giving away spiritual secrets! An event with a lesson\n- 29: An old mother's sigh and a young man's sudden death\n- 34: The delicious and healthy drink of Ramadan\n- 38: Come, let us make you a perfect amil!\n- 39: The Born Friend of the Jinn (serial)\n- 41: The cobbler's halwa was given out, the wish fulfilled! Provision widened\n- 42: The naqsh granted by the saints among the jinn!\n- 43: The midwife's tip! Joys filled a hopeless life\n- 44: Everything in the universe will become kind to you!\n- 45: A milk-white complexion from raw milk\n- 46: The sadqa of the month of March\n- 47: The wanted job found by a three-day practice\n- 48: The long story of my misfortune and sorrows!\n- 50: A strange illness! A strange diagnosis and a strange treatment\n- 54: If you wish, make one maund of gold!\n- 55: Dreams, and the clear interpretation of Sheikh-ul-Wazaif\n- 58: Secrets hidden in the hands that you do not know\n- 60: Every difficulty solved! The ruined home settled, countless blessings found\n- 63: Freedom from moment-to-moment pain, without any medicine\n- 65: Spent Ramadan at Tasbeeh Khana! Found a house of one's own, problems solved\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints: 0343-8710009\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): An Important Step in Ramadan! Come, Wipe Out Hunger",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن: رمضان میں اہم اقدام! آئیں بھوک مٹائیں!",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation: Ramzan Mein Aham Iqdam! Aayein Bhook Mitayein!",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "foundation",
+            "charity",
+            "ramadan",
+            "ration",
+            "sehri",
+            "iftar",
+            "travellers",
+            "qurbani"
+          ],
+          "summary_en": "A Ramadan ration box for deserving families at Rs. 4,000, sehri and iftar for travellers at Qurtaba Chowk, and news of the collective sacrifice.",
+          "body_en": "**Hadith:** the best among people is the one who brings benefit to people. (Kanz-ul-Ummal)\n\nThe Ubqari Khidmat-e-Khalq Foundation strives the whole year to fulfil the needs of the poor, the compelled, widows, orphan children and deserving people without support. Now, on the occasion of blessed Ramadan, an important step is being taken to help the deserving. In view of the present conditions, back-breaking inflation and unemployment, many people who hide their need are forced to starve. You too step forward, and together with the Ubqari Khidmat-e-Khalq Foundation help the deserving.\n\n### The Ramadan ration box\nA Ramadan ration box has been prepared by the Ubqari Khidmat-e-Khalq Foundation, in which are flour, ghee, mung lentils, sharbat, sugar, soap, dates, rice, tea, pakoriyan, split chickpeas (chana dal), chaat masala and gram flour. Ubqari will give you this ready ration bag for only Rs. 4,000. If you want to give it out yourself, this bag can be had from the office of the Ubqari Khidmat-e-Khalq Foundation, Lahore. If you cannot give it out yourself, you can also have it given out through the foundation. Besides this, like last Ramadan, a wide arrangement of sehri and iftar for travellers and those away from home is being made at Qurtaba Chowk.\n\n### Come, you too become the support of the unsupported!\nThe way in which the foundation has served suffering humanity without distinction of colour and race in the following fields is its own example: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\n**Note:** the booking for the collective sacrifice on Eid-ul-Adha, under the care of the Ubqari Khidmat-e-Khalq Foundation, will begin immediately after Eid-ul-Fitr.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Footer: If you are caught in such a trouble, want and disgrace that escape from it seems impossible, do not despair; spend this Ramadan at Tasbeeh Khana and find freedom. (The best arrangement of sehri and iftar.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Karamati Tail (massage oil)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Success in Every Purpose",
+          "title_ur": "ہر مقصد میں کامیابی",
+          "title_roman_ur": "Har Maqsad Mein Kamyabi",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "success",
+            "purpose",
+            "ya_rahman",
+            "ya_raheem",
+            "bismillah",
+            "daily"
+          ],
+          "summary_en": "A header tip: \"Ya Rahmanu Ya Raheemu bi-haqqi Bismillah\" a hundred times daily for success in every purpose.",
+          "body_en": "If any person reads \"Ya Rahmanu Ya Raheemu bi-haqqi Bismillahir-Rahmanir-Raheem\" a hundred times daily, they will be successful in every purpose.",
+          "arabic_blocks": [
+            {
+              "type": "wazifa",
+              "reference": "100 times daily",
+              "arabic": "یَا رَحْمٰنُ یَا رَحِیْمُ بِحَقِّ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ",
+              "transliteration": "Yā Raḥmānu yā Raḥīmu bi-ḥaqqi Bismillāhir-Raḥmānir-Raḥīm",
+              "translation_en": "O Most Merciful, O Most Compassionate, by the right of \"In the name of Allah, the Most Merciful, the Most Compassionate\""
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "No Boat, No Ship: An Army of 60 Thousand Began to Walk on the River!",
+          "title_ur": "نہ کشتی نہ جہاز، 60 ہزار کا لشکر دریا پر چلنے لگا!",
+          "title_roman_ur": "Na Kashti Na Jahaz, 60 Hazar Ka Lashkar Darya Par Chalne Laga!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_saad_bin_abi_waqqas",
+            "tigris",
+            "river",
+            "army",
+            "dua",
+            "karamat"
+          ],
+          "summary_en": "Hazrat Sa'd bin Abi Waqqas (RA) led sixty thousand men across the Tigris without boats, reading a dua of trust in Allah.",
+          "body_en": "In one expedition Hazrat Sa'd bin Abi Waqqas (RA) was the commander of the Islamic army. During the journey there came the need to cross the river Tigris, and there were no boats. He gave the army the order to walk into the river, and himself, ahead of all, began to walk on the river reading this dua: \"Nasta'eenu billahi wa natawakkalu 'alayhi wa hasbunallahu wa ni'mal-wakeelu wa la hawla wa la quwwata illa billahil-'Aliyyil-'Azeem.\"\n\nThe people, talking with one another without any hesitation, those with horses riding on horses, those with camels riding on camels, those on foot walking, each with their own goods, began to walk on the river just as caravans walk on the plains. The tabi'i Usman Nahdi (may Allah have mercy on him) relates that on this occasion the cup of one Companion (RA) fell into the river; the waves of the river brought that cup to the bank, and the cup was found. The number of this army was sixty thousand, on foot and mounted. (Dala'il-un-Nubuwwah, Tabari)",
+          "arabic_blocks": [
+            {
+              "type": "dua",
+              "reference": "Read by Hazrat Sa'd bin Abi Waqqas (RA) while crossing the Tigris",
+              "arabic": "نَسْتَعِیْنُ بِاللّٰهِ وَنَتَوَكَّلُ عَلَیْهِ وَحَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِیْلُ وَلَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ الْعَلِیِّ الْعَظِیْمِ",
+              "transliteration": "Nasta‘īnu billāhi wa natawakkalu ‘alayhi wa ḥasbunallāhu wa ni‘mal-Wakīlu wa lā ḥawla wa lā quwwata illā billāhil-‘Aliyyil-‘Aẓīm",
+              "translation_en": "We ask help of Allah and in Him we trust; Allah is enough for us, and what an excellent disposer of affairs He is; and there is no power to keep from sins and no strength to do good except from Allah, the Most High, the Most Great."
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Such Persons Whom Angels Are Appointed to Serve",
+          "title_ur": "ایسی ہستیاں جن کی خدمت پر فرشتے مامور",
+          "title_roman_ur": "Aisi Hastiyan Jin Ki Khidmat Par Farishte Mamoor",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_ali",
+            "hazrat_abu_dharr",
+            "angels",
+            "millstone",
+            "ahl_e_bayt"
+          ],
+          "summary_en": "Hazrat Abu Dharr (RA) saw the millstone in Hazrat Ali's (RA) house turning by itself; the Prophet ﷺ explained that angels help his family.",
+          "body_en": "Hazrat Abu Dharr Ghifari (may Allah Almighty be pleased with him) relates that the Holy Prophet ﷺ sent me to the house of Hazrat Ali (may Allah Almighty be pleased with him) to call him. There I saw that in his house the millstone was turning by itself, and there was no one present turning it. When I spoke of this strange karamat in the court of the Messenger ﷺ, the Holy Prophet ﷺ said: O Abu Dharr (RA)! Some angels of Allah Almighty are such as keep roaming the earth. Allah Almighty has laid on those angels this duty too, that they help and support my family. (Izalat-ul-Khafa)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e04",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Practice of Not Being Angry with One's Wife",
+          "title_ur": "حال دل: بیوی پر غصہ نہ کرنے کی مشق",
+          "title_roman_ur": "Hal-e-Dil: Biwi Par Ghussa Na Karne Ki Mashq",
+          "author": "From the Editor's Pen",
+          "category": "editorial",
+          "tags": [
+            "hal_e_dil",
+            "marriage",
+            "wife",
+            "anger",
+            "patience",
+            "forbearance",
+            "hazrat_umar"
+          ],
+          "summary_en": "When the wife speaks it is the husband's test: practising patience, counting her favours and leaving one's griefs outside the door.",
+          "body_en": "*What I saw, heard and thought*\n\n### The wife's tongue and the husband's test\nA wise and sensible person said a very useful thing: the whole day we speak outside. We speak and people listen; people speak and we listen. How many places there are where we know that here one is not to speak, only to listen, and to go on listening, because there is no other way.\n\nOne gentleman was very wise. He said: anger too is a great scientist; it does not come on one stronger than oneself, it comes on one weaker than oneself. This same dignified, well-mannered man, whom people call peace-making, forbearing and wise, who joins the hearts of people, shares out love among people and gives out sweet words: how much does he hear and bear from his wife? For it is a saying of the elders that when the wife speaks, in truth she is not speaking; it is the husband's test, how much forbearance, breadth, capacity, endurance and courage there is in him. That is why the elders have the saying \"qahr-e-dervish bar jan-e-dervish\", that is, the dervish's anger is on his own self, not on his wife and children.\n\n### The strange practice of not being angry in hunger\nIn Türkiye one gentleman told me a strange thing. He said: I have practised controlling my anger in the state of hunger, and I have become successful in it. Once another gentleman said that he has practised not being angry with his wife in hunger, sorrow, trouble and hard conditions; so much so that she becomes angry with me and I do not become angry. I can feel clearly that she is not being tolerant, but I have decided that I am not to be angry.\n\n### A mother's training and a husband's forbearance\nOne great man told me: my marriage took place in another community. When I came home, her mother used to teach her, \"you are to say this, you are to say this\". She would go on speaking and speaking, and I would take the tasbeeh and begin to read zikr and Durood Sharif. When she grew tired of speaking she would say, now you speak. I would again read Durood Pak. In the end, tired out, she would say: if you speak there will be a quarrel; when you do not speak at all, how will there be a quarrel?\n\n### The counsel of the Commander of the Faithful (RA)\nA person went to the house of Hazrat Umar (may Allah be pleased with him). Some voice was coming from the house, and Hazrat Umar (RA) was silent. Someone asked: Commander of the Faithful, you were silent at that time? Then the Commander of the Faithful Hazrat Umar Farooq (RA) counted the favours of his respected wife: washing clothes, cooking food, bringing up children; in short he counted many favours, and then said: the whole day she is shut in the house and wearied; this much is her right.\n\n### A powerful, prosperous and accomplished person\nGreat people have great words, and great people have great capacity and great courage. When we too go home, let us leave our sorrows and griefs outside. With what glance will we look at our wife? With the glance of favours and with the glance of love. Yes, I will say it again: we will look at the wife with the glance of favours and of love. If these two glances come to be with us, there is no person more powerful, prosperous, healthy and accomplished than we.\n\nCome! After today let us practise that when the wife speaks, we keep the measure of our test by us: how much patience, courage, depth and endurance is there within me? Readers! I too am doing this practice; I have not succeeded; you will certainly have succeeded. You too try to go further ahead, and I too try to succeed. When the wife speaks, it is not her test but the husband's, how much he endures her.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

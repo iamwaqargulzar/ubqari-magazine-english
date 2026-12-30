@@ -52,6 +52,8 @@ All months were translated once and not proofread line by line. Hadith citations
 - **July 2025:** 55:76-77, 89:27-28, 65:2 part, 26:130, 29:30, 1:5, 34:50 end, 2:71 part, 2:137 end, 20:77 part, 78:8, 40:44 part, 20:114 part, 50:22 part, 4:1, 21:87 part, 25:74, 14:47 end, 57:3, 4:84 end, 2:156 part, 12:18 end
 - **June 2025:** 55:76-77, 86:15-17, 21:87 part, 15:66 part, 6:45, 53:58, 4:45 part, 12:80 part, 10:82, 37:79, 84:4-5, 112:2, 33:43 part, 7:187 part, 10:81, 13:31 part, 9:128-129, 57:3, 37:130, 62:11 end, 20:132 part, 7:56 end, 51:50-51 end, 93:5, 8:63
 - **May 2025:** 55:76-77, 9:128-129, 36:83, 31:16, 3:5, 17:111, 16:127, 103:3, 2:70, 33:56, 27:30-31, 42:19, 54:45, 55:27, 36:58, 12:18, 93:7, 28:24, 73:20, 1:5, 4:77 part, 4:84, 8:33 part, 18:18, 20:114, 26:79, 37:120, 79:19, 108:3, 20:131, 17:82, 6:115, 36:9, 39:67 start, 68:51 start, 43:79
+- **April 2025:** 55:76-77, 73:7, 3:26 part, 3:1-3, 18:18 part, 2:255 end, 2:105 end, 4:45, 8:62 part, 42:19, 112:2, 5:114, 43:79, 11:41, 9:129, 3:8, 59:22, 40:1-3, 54:10, 27:62, 37:79, 24:35 (and any in PDF 49-68)
+- **March 2025:** 1:1-7, 6:103, 8:63, 14:12, 14:47, 17:111, 19:1, 42:1-2, 55:76-77, 59:22, 5:114, 2:71 part, 9:129, 51:58, 37:109, 3:173 part, 54:10 (and any in PDF 49-68)
 
 **Names, numbers and drawings read with doubt** (PDF pages)
 
@@ -64,3 +66,5 @@ All months were translated once and not proofread line by line. Hadith citations
 - **July 2025:** pages 45-56 were written without a second look (47, 48, 49, 51, 54, 55 first); names 1-8, 18, 20, 31, 52-56, 59, 63, 68
 - **June 2025:** names 19, 20, 22, 30, 32, 50 ("Malal"), 53-60 ("Misbah Amjad", "Khizra Saeed"), 61-68 ("Lareeb", "Shazma Naeem"); duas 5, 18, 38, 39; vowels of the eclipse letters 53-60; left out on purpose: amounts of the arsenic recipe 24 and the paan recipe 27
 - **May 2025:** dua 14, names 16, 23, 32, 50; 22 (crown or palate), 32 ("6.1 ounces", perhaps 1.6), 35 ("hab kalan"), 39 (angel's name), 44 (letter charm), 47; changed on purpose: headline of the suicide letter 14; left out on purpose: dose of chinaberry fruit 33
+- **April 2025:** "Khera, Khushab" 6, byline 20, undotted letters 22, 27 (surah name missing in print), "Sunna" 30, dua 34, count of "Ya Allahu Ya Hu" 39, 44 (no day printed for two signs), contents line for magazine page 60
+- **March 2025:** names 26, 27, 29, 30, 36, 44 and the bylines "Haider Rasool", "Mahmood Shakir"; treaty word 8; dua 21; naqsh 43 (row 7 has three strokes); left out on purpose: swallowed-camphor dose 9
