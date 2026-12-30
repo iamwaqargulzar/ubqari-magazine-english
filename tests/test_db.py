@@ -118,6 +118,11 @@ def test_formatting_escapes_raw_html_and_hydrates_citations():
     assert "<script>" not in safe and "&lt;script&gt;" in safe
     assert "<li>Item &lt;b&gt;one&lt;/b&gt;</li>" in safe
 
+    linked = render_prose_html('(see https://example.com/a?b=1&c=2). "https://example.com/"onclick=x javascript:alert(1)')
+    assert 'href="https://example.com/a?b=1&amp;c=2" target' in linked
+    assert 'href="https://example.com/" target' in linked
+    assert linked.count("<a ") == 2
+
     chat_html = render_chat_markdown(
         "Try <img src=x onerror=alert(1)> remedy [nov2025_011].",
         {

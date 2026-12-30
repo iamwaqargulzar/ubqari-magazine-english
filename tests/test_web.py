@@ -114,7 +114,7 @@ def test_magazine_spread_reader_route_and_pages_api(client):
     # Home page has no floating AI FAB button and links directly to the Magazine Reader
     home = client.get("/")
     assert home.status_code == 200
-    assert "/editions/2025-12/read" in home.text
+    assert "/editions/2026-05/read" in home.text
     assert "fab-ask" not in home.text
 
 

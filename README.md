@@ -16,9 +16,17 @@ An unofficial English translation of Ubqari, the monthly Urdu magazine from Laho
 
 | Issue | Articles | Arabic texts | Read |
 |---|---|---|---|
+| May 2026 (no. 240) | 246 | 164 | [Open](https://ubqari.iamwaqargulzar.com/editions/2026-05/) |
+| April 2026 (no. 239) | 198 | 118 | [Open](https://ubqari.iamwaqargulzar.com/editions/2026-04/) |
+| March 2026 (no. 238) | 191 | 125 | [Open](https://ubqari.iamwaqargulzar.com/editions/2026-03/) |
+| January 2026 (no. 236) | 176 | 103 | [Open](https://ubqari.iamwaqargulzar.com/editions/2026-01/) |
 | December 2025 (no. 235) | 144 | 77 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-12/) |
 | November 2025 (no. 234), Special Issue on Jinn | 230 | 100 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-11/) |
 | October 2025 (no. 233) | 151 | 77 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-10/) |
+| September 2025 (no. 232) | 164 | 87 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-09/) |
+| August 2025 (no. 231) | 172 | 84 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-08/) |
+| July 2025 (no. 230) | 172 | 81 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-07/) |
+| June 2025 (no. 229) | 174 | 87 | [Open](https://ubqari.iamwaqargulzar.com/editions/2025-06/) |
 
 ## Common questions
 

@@ -50,7 +50,10 @@ def test_chat_degrades_gracefully_without_api_key(store, settings_no_key):
     assert res["provider"] is None
     assert len(res["citations"]) >= 1
     assert res["has_medical_content"] is True
-    assert any("الشَّافِي" in b["arabic"] or "الشَّافِي" in b["arabic"] for b in res["verbatim_arabic"])
+    assert res["verbatim_arabic"]
+    for block in res["verbatim_arabic"]:
+        stored = store.get_article_by_id(block["article_id"])["arabic_blocks"]
+        assert block["arabic"] in [b["arabic"] for b in stored]
 
 
 def test_chat_gemini_and_openai_grounding_attaches_verbatim_arabic_from_sqlite(store, settings_no_key):

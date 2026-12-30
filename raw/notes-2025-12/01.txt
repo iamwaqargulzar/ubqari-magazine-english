@@ -41,6 +41,7 @@ ad: Ubqari Lal Qila Shahi Tonic
 ad: Ubqari Pait Weight tablets
 ad: Ubqari Baby Tonic
 ad: Ubqari Shifa-e-Hairat syrup
+margin: Box: Ubqari Group of Media. The QR code opens the Ubqari YouTube channel: https://www.youtube.com/UbqariTasbeehKhana
 ad: Ubqari Group of Media social media and WhatsApp promotion
 @@ Sweet Barberries for Weakness, Eyesight and Mental Strength | کمزوری، نظر اور دماغی طاقت کیلئے لاجواب ٹانک | Kamzori, Nazar Aur Dimaghi Taqat Ke Liye Lajawab Tonic
 cat: herbal_remedy

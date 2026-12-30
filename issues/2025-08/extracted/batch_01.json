@@ -1,0 +1,240 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip: By the chilla of Surah Quraish in the month of Safar a contented life! Protection from all calamities and hardships, and matchless blessing in provision; stay green and flourishing the whole year! Details on page 19.",
+        "Right strip: Twelve and a half million Surah Ikhlas: the practice of the naqsh, eleven Thursdays and wish-filled laddoos begins! 11 September 2025: come and fill your lap with your wishes!",
+        "Bottom strip: Beware! People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Mashroob Imli Aloo Bukhara (tamarind and plum drink)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #231 (August 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 231 اگست 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, August 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "august_2025",
+            "safar",
+            "rabi_ul_awwal"
+          ],
+          "summary_en": "Front cover of the August 2025 issue, with its twelve headline articles, the 11 and 12 Rabi-ul-Awwal gathering and the November chilla of Durood Pak.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 231. August 2025, Safar / Rabi al-Awwal 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- A strange traveller met by the seashore! Fortunes were made\n- Bones as strong as iron! Get it from the herbalist and eat one spoon\n- Sudden heart failure! If only those who died had read this\n- Will there be profit or loss in the business? Read this dua and know\n- A non-Muslim woman benefits from Ubqari! An interesting event\n- A helpless jinn tormented by a cunning woman! Free as soon as he came to Tasbeeh Khana\n- Nature's masterpiece for healthy, scented, fragrant skin\n- Freedom from spectacles! A tasty recipe for weak sight!\n- Ways to enjoy the rainy season\n- The end of a cruel magician fond of fame and wealth!\n- The sister-in-law and the wife filled our house with happiness\n- A Quranic practice! The land-grabbing mafia forced to ask forgiveness\n\n### Announcements\n- **11 and 12 Rabi-ul-Awwal, Tasbeeh Khana Lahore:** duas accepted, every wish fulfilled, Allah willing! Wide arrangement of delicious langar. Lasting good fortune in the generations, treasures of honour and wealth.\n- **The dam (blowing) of the Ism-e-Azam:** 3 August 2025 after the Fajr prayer, Tasbeeh Khana Lahore.\n- **The chilla of one and a quarter billion Durood Pak, 20 to 23 November 2025:** under the supervision of Sheikh-ul-Wazaif in special hours. What you ask for you will get, what you think of will happen, Allah willing. Wide arrangement of langar; details on the inner pages.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: For griping of the belly: take white cumin and fennel in equal weight and roast them on a griddle; use one spoon three times a day and, Allah willing, there will be complete ease. (Reference: Monthly Ubqari volume 8.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them.",
+        "Box: Ubqari Group of Media: the monthly Ubqari, the Ubqari web channel and the newspaper Crime Post. To subscribe to the YouTube channel scan the QR code on the page, or open this link: https://www.youtube.com/UbqariTasbeehKhana"
+      ],
+      "ads_skipped": [
+        "Ubqari Aini Surma; Ubqari Sardai; Ubqari Musk; Ubqari Crangbeen; Ubqari Herbal Shampoo; Ubqari Shifa-e-Hairat Syrup"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "White Cumin and Fennel for Griping of the Belly",
+          "title_ur": "پیٹ کے مروڑ کیلئے",
+          "title_roman_ur": "Pait Ke Marorr Ke Liye",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "belly",
+            "griping",
+            "cumin",
+            "fennel"
+          ],
+          "summary_en": "A margin remedy: roasted white cumin and fennel in equal weight, one spoon three times a day.",
+          "body_en": "Take white cumin and fennel in equal weight and roast them on a griddle. Use one spoon three times a day. Allah willing, there will be complete ease. (Reference: Monthly Ubqari volume 8.)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, August 2025",
+          "title_ur": "فہرست مضامین، اگست 2025",
+          "title_roman_ur": "Fehrist-e-Mazameen, August 2025",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "august_2025"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 20, number 2. August 2025, Safar al-Muzaffar / Rabi al-Awwal 1447 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: The daughters of sensible mothers always rule! (Hal-e-Dil)\n- 4: This taweez filled life with happiness!\n- 5: Freed from the rounds and disgrace of police station and court\n- 6: Sweet roti cooked in milk, and mischievous children\n- 7: The beginning of a new life! Problems solved only by looking\n- 8: A few morsels worth thousands, medicines worth hundreds of thousands\n- 9: Ways to enjoy the rainy season\n- 10: An accepted practice of a few minutes; a rain of mercy and blessings\n- 11: Spiritual wazaif of Hazrat Abu Hafs Haddad\n- 12: Sudden heart failure! If only those who died had read this\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: Diseases of teeth and gums, causes and treatment\n- 15: Fond of modern fashion and music!\n- 16: The last practice for filling an empty lap\n- 17: Banter between husband and wife is very necessary!\n- 20: Practices that sweeten life\n- 21: Trapped by a plot bought on instalments! Put a bandish on me\n- 22: Put rotten fruit in an earthen pot! Unique healing will come out\n- 23: The sister-in-law and the wife filled our house with happiness\n- 24: A storm of strength hidden in one spoon!\n- 25: Negative thoughts, bad health! Do something for me\n- 26: The illness of sokha (wasting) ended!\n- 27: Make bones as strong as iron!\n- 28: A helpless jinn tormented by a cunning woman!\n- 29: The end of a cruel magician fond of fame and wealth!\n- 34: Nature's perfect gift for instant coolness and freshness\n- 38: Come, let us make you a complete amil!\n- 39: The Born Friend of the Jinn (serial)\n- 41: The husband's harsh manner softened, and came suddenly out of hard conditions\n- 42: The knack of opening a tied-up body and making it alert and strong\n- 43: The sadqa of the month of August\n- 44: Such favours on a sinner like me! Only Allah's grace\n- 45: If you have to get someone to agree, read this\n- 46: Such qualities as change destiny! Know them now\n- 47: Known as a fraud; this practice made him respected\n- 48: Magic, illness, household quarrels and every enemy\n- 50: The duty towards daughters done! Good news began to come\n- 54: A patient without hope from an incurable illness; the miracle of a perfect saint\n- 55: Dreams, and the clear interpretation of Sheikh-ul-Wazaif\n- 58: The shadow of jinn on a nurse of England! An astonishing event\n- 60: Freedom from magic and bandish! The unseen help of blessed beings\n- 63: Heavy on the problems of 8 years, a practice of 40 days\n- 65: The gathering of Rabi-ul-Awwal! Blessings found that were never even thought of\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints: 0343-8710009\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation: Wide and Delicious Langar on 9 and 10 Muharram",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن (عبقری ٹرسٹ): 9، 10 محرم الحرام کے موقع پر کشادہ اور لذیذ لنگر",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): 9, 10 Muharram-ul-Haram Ke Mauqe Par Kushada Aur Lazeez Langar",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "foundation",
+            "charity",
+            "muharram",
+            "langar",
+            "water",
+            "travellers"
+          ],
+          "summary_en": "The Muharram langar at Tasbeeh Khana, meals and cool drinks for travellers, and water filtration plants.",
+          "body_en": "Like every year, this year too on the occasion of 9 and 10 Muharram a great number of devoted people who came from the whole country made the blessed and holy hours of 9 and 10 Muharram precious at Tasbeeh Khana Lahore. A wide arrangement of langar was made at Tasbeeh Khana Lahore, in which from morning to night guests were served delicious dishes: 1. qorma, 2. biryani, 3. naan halwa, 4. mutanjan, 5. pakoras, 6. chana chaat, 7. cardamom sherbet, 8. sugar sherbet, 9. cold milk, 10. qulfa ice cream. The lovers of the family of the Messenger ﷺ ate the langar to their hearts' content and gave duas.\n\n### Comfort for travellers and the deserving\n- As every day, in the days of Muharram too the arrangement of food for the deserving and for travellers went on without a break under the Ubqari Trust.\n- In the hot and close season thousands of people benefit daily from the sabeel of cold sweet cardamom sherbet.\n\n### Providing clean water\nTo provide people with free clean water, water filtration plants were installed in different cities of the country, from which thousands of people benefit daily and give duas to Ubqari.\n\n### Ubqari with you on every occasion of joy and sorrow!\nThe Ubqari Khidmat-e-Khalq Foundation has become a means of supplying the needs of countless deserving families. On every occasion of joy and sorrow Ubqari provides the means of happiness for the deserving.\n\n### Come, you too become the support of the unsupported!\nThe way in which the foundation has served suffering humanity without distinction of colour and race in the following fields is its own example: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Three men are a person's friends: one who hates, a second who loves, and a third who has nothing to do with you, because the first teaches caution, the second love and the third self-confidence.",
+        "Footer: To end financial hardship and poverty, and to make the generations always rich and wealthy, join the accepted duas of Tasbeeh Khana in the blessed hours of 12 Rabi-ul-Awwal. (Details on page 57.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Karamati Tel (massage oil)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Commander of the Faithful Speaks with One in the Grave!",
+          "title_ur": "امیر المومنینؓ کا اہل قبر سے بات کرنا!",
+          "title_roman_ur": "Ameer-ul-Momineen (RA) Ka Ahl-e-Qabr Se Baat Karna!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_umar",
+            "grave",
+            "paradise",
+            "fear_of_allah",
+            "miracle"
+          ],
+          "summary_en": "Hazrat Umar (RA) asked a pious young man in his grave how he fared, and was answered.",
+          "body_en": "In the time of the Commander of the Faithful Hazrat Umar Farooq (RA) a pious young man was about to fall into some sin when suddenly, from the fear of Allah, he fainted and fell, and in that same state he died. Hazrat Umar (RA) went to the grave of this pious young man and said: Allah Almighty has promised, \"Wa liman khafa maqama Rabbihi jannatan\" (that is, for the person who feared standing in the presence of his Lord there are two gardens). O young man, tell, what is your state in the grave? The pious young man answered in a loud voice from inside the grave: O Commander of the Faithful, my Lord has granted me both these gardens. (Hujjatullah 'alal-'Alameen)",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Quran 55:46",
+              "arabic": "وَلِمَنْ خَافَ مَقَامَ رَبِّهٖ جَنَّتٰنِ",
+              "transliteration": "Wa liman khāfa maqāma Rabbihī jannatān",
+              "translation_en": "And for the one who feared standing before his Lord there are two gardens"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "How the Prophecy of Haider-e-Karrar (RA) Was Fulfilled!",
+          "title_ur": "حیدر کرارؓ کی پیشن گوئی کیسے پوری ہوئی!",
+          "title_roman_ur": "Haider-e-Karrar (RA) Ki Peshan-Goi Kaise Poori Hui!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_ali",
+            "fazala",
+            "yanbu",
+            "prophecy",
+            "martyrdom"
+          ],
+          "summary_en": "Ill at Yanbu, Hazrat Ali (RA) told visitors that he would not die of that illness but by the sword.",
+          "body_en": "Hazrat Fazala (RA) says: the Commander of the Faithful Hazrat Ali (RA) fell very severely ill at the place \"Yanbu\", so I went with my father to visit him in his illness. During the talk my father said: O Commander of the Faithful, at this time you are staying in the state of illness at such a place that if you died here, who except the rustics of the tribe of Juhayna would shroud and bury you? So my request is that you go to Madinah Munawwarah, because if this event took place there, your devoted Muhajireen and Ansar and other holy Companions would read your funeral prayer, and these holy beings would arrange your shroud and burial. Hearing this he said: be at ease, I will certainly not die in this illness. Listen! Death cannot at all come to me until, by the stroke of a sword, this forehead and beard of mine have been coloured with blood. (Izalat-ul-Khafa, Maqsad 2, p. 273)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Daughters of Sensible Mothers Always Rule!",
+          "title_ur": "حال دل: سمجھدار ماؤں کی بیٹیاں سدا راج کرتی ہیں!",
+          "title_roman_ur": "Hal-e-Dil: Samajhdar Maon Ki Betiyan Sada Raj Karti Hain!",
+          "author": "From the Editor's Pen",
+          "category": "editorial",
+          "tags": [
+            "hal_e_dil",
+            "daughters",
+            "mothers",
+            "housework",
+            "marriage",
+            "in_laws"
+          ],
+          "summary_en": "The editor on teaching daughters the skills of running a house along with their studies.",
+          "body_en": "*What I saw, heard and thought*\n\n### A unique thing that raised a stir and a storm\nHer tears were not stopping and her sobs kept growing. Pressing the hem of her garment in her mouth and hiding her face, that woman was weeping without a break. After some time, when her courage and strength supported her, she began to say: if I had not found Ubqari I would not have understood; my life would have gone in desolation and foolishness. Then, telling of the benefits and wonders of Ubqari, the wonders of its wazaif and tips and its blessings, this woman in the course of talk told a useful tip of her own. She finished what she had to say and left, but she left having raised inside me a stir, a storm and a tumult. What were her words? Come, I tell those words to you too; but I will tell them to every mother who wants to make her daughter happy, prosperous and healthy.\n\n### Unfading splendour, matchless wealth\nThose parents who want to make their daughters queens, and want their daughters to stay happy, prosperous and settled in their in-laws' house and not be ruined, their fortune, luck, destiny, honour and splendour to stay always at the height, the splendour of their life to go on growing, and sons, wealth and blessings to be so many that they do not tire even in giving them out to people: before telling the thing I am explaining it, so that you may remember that phrase and that matter. That phrase and matter is this:\n\n\"My mother and father used to say: first the work of the house, then study. If the work of the house is finished, then study; otherwise we have no need of study. In the in-laws' house study will not be looked at; your service, good management and work will be looked at.\"\n\n### Good management, skill and housekeeping\nReaders! This does not mean that you leave study or refuse educational degrees; but cast a look over your society. Domestic discord, growing divorces, violence, the doors of the house shut and locks put on, the parents' fights and after them the straying of the children: behind all these, where there are other factors and causes, one great cause and a very sensitive matter rests upon the woman's good management, skill and housekeeping.\n\n### The matter of a very great family\nThis is a thing which not everyone thinks of and to which not everyone gives attention. But there are very capable mothers who from the first day give their daughters this concern and this feeling. Then when those daughters go to other houses they do not become a maid, they become a queen. Yes, first the daughter has to be made a maid in the house. Come, I tell you of a very great family.\n\nHe began to say: my paternal aunt says, put a young daughter so much to the work of the house that even that which is not to be done, have her do it too. Those who do it are there to do it, but have her do even the work that others do not do. At night when she puts her head on the bed to sleep let her become senseless in sleep; let not the thoughts of youth trouble her, and let her have no chance at all to think the thoughts of straying.\n\n### Let parents decide today\nThe truth is just this; life is the name of these very feelings. From the first day one thing is said to the daughter, what she has to become when she grows up. It is not explained in her heart from the first day with what management and what skill she has to settle her own house when she goes to it. There are very few mothers who have this feeling. Most parents pass an unfeeling life and sow thorns for their daughters and children. Either the daughter goes to that house and takes up the temper of learning, or else she asks for a servant in the house. If there is no servant and she has not learnt either, then taunts and criticism, and an unlimited chain begins which either ends in divorce or else moment-to-moment discord; in this life passes and she goes into old age. Even then the parents do not feel their mistake; there is not even the feeling of what wrong the parents did to her. The blame is put on society or on people, that people wronged me.\n\nWhat do you think, what decision will parents make after today?",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

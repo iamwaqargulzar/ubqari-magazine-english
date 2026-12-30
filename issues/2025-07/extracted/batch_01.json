@@ -1,0 +1,249 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip: By the chilla of Surah Quraish in the month of Safar a contented life! Protection from all calamities and hardships, and matchless blessing in provision; stay green and flourishing the whole year! Details on page 65.",
+        "Right strip: Spend 11 and 12 Rabi-ul-Awwal at Tasbeeh Khana. Happiness-filled spiritual packages; let your generations be always rich, wealthy and prosperous. Keep in the heart whatever wish you have; Allah willing it will be fulfilled. Wide arrangement of langar!",
+        "Bottom strip: Beware! People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Shahi Mughal-e-Azam Moalij Atta (multigrain flour: barley, maize, gram, millet, sorghum, kalonji, ajwain, fennel and white cumin)",
+        "Ubqari Mashroob Imli Aloo Bukhara (tamarind and plum drink)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #230 (July 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 230 جولائی 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, July 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "july_2025",
+            "muharram",
+            "hizb_al_bahr"
+          ],
+          "summary_en": "Front cover of the July 2025 issue, with its twelve headline articles, the 9 and 10 Muharram gathering and the Hizb al-Bahr chilla of Safar.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 230. July 2025, Muharram al-Haram 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- How do wazaif work? Astonishing scientific disclosures\n- It only needed this wazifa to be done, and there were lines of marriage proposals\n- A tip that fills a failed married life with happiness\n- Magic on the colour blue! Whenever the clothes were worn there was fire!\n- A memory like a computer, abilities talked of everywhere! Know the secret\n- Moments spent with a white-haired witch!\n- A world recipe for weak sight and allergy of the eyes\n- A unique scene at the time of death, and a miracle of the Quran\n- If love of a non-mahram makes you helpless, read this\n- Three ingredients of Paradise! The secret of lasting youth and health\n- See with your own eyes the scene of magic turned back\n- A powerful tonic for growing taller\n\n### Announcements\n- **9 and 10 Muharram al-Haram:** in the accepted hours come to Tasbeeh Khana to gain fortune, luck and destiny. Wide arrangement of langar!\n- **The dam (blowing) of the Ism-e-Azam:** 9 and 10 Muharram al-Haram 2025 after the Fajr prayer, Tasbeeh Khana Lahore.\n- **The chilla of the dua Hizb al-Bahr:** 6 to 8 Safar al-Muzaffar, Tasbeeh Khana Lahore. A golden chance to become a perfect amil, without any payment! Like every year, this year too under the supervision of Sheikh-ul-Wazaif.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: White hair black: take fennel and kuza misri (crystal sugar) in equal weight and make a powder; eat half a small spoon after meals. An antidote for weakness of the brain, and turning white hair naturally black is a small wonder of this recipe. (Reference: Ubqari volume 4.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them.",
+        "Box: Ubqari Group of Media: the monthly Ubqari, the Ubqari web channel and the newspaper Crime Post. To subscribe to the YouTube channel scan the QR code on the page, or open this link: https://www.youtube.com/UbqariTasbeehKhana"
+      ],
+      "ads_skipped": [
+        "Ubqari Aini Surma; Ubqari Crangbeen; Ubqari Herbal Shampoo; Ubqari Thandak Powder; Ubqari Jaraseem Shifa Soap; Ubqari Araq Sugar Shifa Syrup"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Fennel and Crystal Sugar for White Hair and a Weak Brain",
+          "title_ur": "سفید بال کالے",
+          "title_roman_ur": "Safaid Baal Kaale",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "white_hair",
+            "brain_weakness",
+            "fennel",
+            "kuza_misri"
+          ],
+          "summary_en": "A margin remedy: powdered fennel and crystal sugar in equal weight, half a small spoon after meals.",
+          "body_en": "Take fennel and kuza misri (crystal sugar) in equal weight and make a powder. Eat half a small spoon after meals. It is an antidote for weakness of the brain, and turning white hair naturally black is a small wonder of this recipe. (Reference: Ubqari volume 4.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Crystal sugar",
+              "roman_ur": "Kuza misri",
+              "urdu": "کوزہ مصری"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, July 2025",
+          "title_ur": "فہرست مضامین، جولائی 2025",
+          "title_roman_ur": "Fehrist-e-Mazameen, July 2025",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "july_2025"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 20, number 1. July 2025, Muharram al-Haram 1447 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: Only 2 events of sadqa! (Hal-e-Dil)\n- 4: Blow on water 11 times and drink! Illness ended, problem solved\n- 5: A good soul showed me the door of Tasbeeh Khana\n- 6: Friendship with children! A neglected need\n- 7: A unique scene at the time of death, and a miracle of the Quran\n- 8: Treatment of despair, medicine for anger, and peace of heart!\n- 9: By a practice with soil the fire of hatred ended!\n- 10: Muharram al-Haram, a month of freedom from darkness, ill-fortune and the evil eye\n- 11: Spiritual wazaif of Hazrat Abu Sindi\n- 12: Severe heat! One chutney, a hundred benefits\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: Protein powder for hair! Make it at home!\n- 15: The slave of base desires! A shameful confession\n- 16: Ask me the address of one whose duas are accepted!\n- 17: Lack of home training, and divorce\n- 20: If love of a non-mahram makes you helpless, read this\n- 21: A tip that fills a failed married life with happiness\n- 22: How do wazaif work! Astonishing scientific disclosures\n- 23: You too become a specialist of bones and joints!\n- 24: Three ingredients of Paradise! The secret of lasting youth and health\n- 25: Proven for freedom from diseases of ear, nose and throat!\n- 26: The viewpoint of modern science about the evil eye\n- 27: Freedom from amils! Magicians and those who have magic done, helpless\n- 28: Moments spent with a white-haired witch!\n- 29: The curse of the oppressed! Generations became a sign of warning\n- 34: See with your own eyes the scene of magic turned back\n- 38: Come, let us make you a perfect amil!\n- 39: The Born Friend of the Jinn (serial)\n- 41: Business, car, jewellery all sold! Stumbling became fate\n- 42: A useful pastime for muscles, lungs and heart\n- 43: The sadqa of the month of July\n- 44: Jasmine! Not only fragrance, medicine and healing too\n- 45: Medicine by the pinch! The solution of all hidden diseases\n- 46: There is gold but no sleep! Come, find the solution!\n- 47: First the child, the very next day the wife passed away\n- 48: The fire of envy burnt the house! Happiness turned away\n- 50: A world recipe for weak sight and allergy of the eyes\n- 54: The benefactor of the poor, a great family of Bilaj! The age admits it even today\n- 55: Dreams, and the clear interpretation of Sheikh-ul-Wazaif\n- 58: The existence and working of the jinn! A former American president too admitted it\n- 60: Endless sorrows and pains solved at last by 7 pearls\n- 63: When worried by an incurable disease try this recipe\n- 65: If you want to be saved from dependence your whole life, begin this practice\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints: 0343-8710009\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Service of the Ubqari Khidmat-e-Khalq Foundation on Eid-ul-Adha",
+          "title_ur": "عید الاضحیٰ پر عبقری خدمت خلق فاؤنڈیشن کی خدمت",
+          "title_roman_ur": "Eid-ul-Adha Par Ubqari Khidmat-e-Khalq Foundation Ki Khidmat",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "foundation",
+            "charity",
+            "eid_ul_adha",
+            "qurbani",
+            "cattle_market",
+            "travellers"
+          ],
+          "summary_en": "Collective sacrifices in many cities in 2025, with meat taken to the doors of the deserving, and free food and water at the cattle market.",
+          "body_en": "Under the Ubqari Khidmat-e-Khalq Foundation the collective sacrifice of 2025 was arranged in the whole country, including Lahore, Karachi, Hyderabad, Peshawar, Rawalpindi, Multan, Quetta, Gilgit, Faisalabad, Lodhran, the Rohi desert, Mansehra, Sukkur, Ahmadpur Sharqia, Rahim Yar Khan, Kotli, Muzaffarabad, Palandri, Murree, Bhurban, Azad Kashmir, Khairpur Mirs, Jatoi, Pano Aqil, Qazi Ahmed, Khairpur Nathan Shah, district Dadu, Pir Jo Goth, Gambat, Ranipur, Moro, Naushahro Feroze, Shikarpur, Tando Allahyar, Kandiaro, Dadu, Sheikhupura, Kahror Pakka, Daira Din Panah, Kasur, Gojra, Okara, Gujranwala, Sargodha, Gujrat, Jaranwala, Kamoke, Khangarh, Taunsa Sharif, Mathra, Ghari Kandi, Jandanwala, Liaquatpur, Chakwal, Mailsi, Taxila, Sahiwal, Burewala, Wazirabad and Jhelum. There a great number of animals were sacrificed exactly according to the Shariah and the principles of hygiene. After the sacrifice the meat was carried to the doorstep of the respectable poor and the deserving, with full care for their self-respect.\n\n### Free facility for travellers in the cattle market\nPraise be to Allah! The Ubqari Khidmat-e-Khalq Foundation, on its great mission of serving humanity, was as always at the forefront this year too on the occasion of Eid-ul-Adha. Daily thousands of naan and maunds of halwa were prepared, and carried with honour and respect to the resting places of those who had come with cattle from different parts of the country. This went on without a break until the days of Eid. In the same way free water points were set up for the ease of the cattle and the traders. As a further convenience a large number of mobile charging sockets were fitted in the cattle market, so that the traders could charge their mobiles without payment. This was such a practical example of serving people as was making every tongue pray.\n\n### Come, you too become the support of the unsupported!\nThe way in which the foundation has served suffering humanity without distinction of colour and race in the following fields is its own example: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: The qualities of a believer: a believer is one who stays in the remembrance of Allah at all times and keeps thinking and reflecting on the creation of the earths and the heavens.",
+        "Footer: On 9 and 10 Muharram magnificent gatherings will be held at Tasbeeh Khana; accepted wazaif and practices will be done for gaining a splendid life, of whose acceptance there is no doubt. (There will be a wide arrangement of langar.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Dilan Syrup (old name Dil Shifa)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Unique Scene at the Funeral of a Prince of the Ahl-e-Bait (RA)!",
+          "title_ur": "شہزادہ اہل بیتؓ کے جنازے کا انوکھا منظر!",
+          "title_roman_ur": "Shehzada Ahl-e-Bait (RA) Ke Janaze Ka Anokha Manzar!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "abdullah_ibn_abbas",
+            "taif",
+            "funeral",
+            "white_bird",
+            "surah_fajr"
+          ],
+          "summary_en": "At the funeral of Hazrat Abdullah ibn Abbas (RA) a white bird entered the shroud, and an unseen voice recited from Surah Al-Fajr.",
+          "body_en": "The tabi'i and scholar of hadith Maymun bin Mihran tells: I was present in Taif at the funeral of Hazrat Abdullah ibn Abbas (may Allah be pleased with them both). When people stood for the funeral prayer, quite suddenly a white bird came with great speed and entered his shroud. After the prayer we people felt about and searched a great deal, but nothing at all was found of that bird, where it went and what became of it. When people had buried Hazrat Abdullah ibn Abbas (RA) and the earth had been levelled on the grave, all those present heard an unseen voice, that someone was reciting in a loud voice \"Ya ayyatuhan-nafsul-mutma'innah, irji'ee ila Rabbiki radiyatam mardiyyah\" (O soul that has found peace! Present yourself in the court of your Lord in such a way that you are pleased with the Lord and the Lord is pleased with you). (Mustatraf vol. 2 p. 281; Kanz-ul-Ummal vol. 16, and the margin of Kanz-ul-Ummal p. 73)",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Quran 89:27-28",
+              "arabic": "یٰۤاَیَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِیْۤ اِلٰی رَبِّكِ رَاضِیَةً مَّرْضِیَّةً",
+              "transliteration": "Yā ayyatuhan-nafsul-muṭma’innah, irji‘ī ilā Rabbiki rāḍiyatam marḍiyyah",
+              "translation_en": "O soul at peace, return to your Lord, well pleased and pleasing to Him"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Strange Karamat of a Companion of the Messenger ﷺ!",
+          "title_ur": "صحابی رسول ﷺ کی عجب کرامت!",
+          "title_roman_ur": "Sahabi-e-Rasool ﷺ Ki Ajab Karamat!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "khalid_bin_waleed",
+            "karamat",
+            "vinegar",
+            "wine",
+            "covering_faults",
+            "dua"
+          ],
+          "summary_en": "Hazrat Khalid bin Waleed (RA) prayed to have a soldier's sin covered, and the wine in the waterskin was found to be vinegar.",
+          "body_en": "Once people complained to Hazrat Khalid bin Waleed (RA): O commander of the army, some people in your army drink wine. He at once gave the order for a search. Those who searched found a skin of wine with a soldier; but when this skin was presented before him he, to keep the sin covered, made this dua in the court of Allah: O Allah, make this wine vinegar. So when people opened the mouth of the skin and looked, truly vinegar came out of it. Seeing this the soldier of the skin began to say: by God! This is the karamat of Hazrat Khalid bin Waleed (RA), otherwise the fact is just this, that I had filled this skin with wine.\n\nAmong the kinds of karamat is the change of essence, that is, to change the reality of a thing; the karamat given above is an example of it. The friends of Allah, whenever they wish, by Allah's command and by virtue of their accepted duas, change the reality of one thing and make it another. (Hujjatullah 'alal-'Alameen vol. 2, p. 867)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Only 2 Events of Sadqa!",
+          "title_ur": "حال دل: صدقہ کے صرف 2 واقعات!",
+          "title_roman_ur": "Hal-e-Dil: Sadqa Ke Sirf 2 Waqiat!",
+          "author": "From the Editor's Pen",
+          "category": "editorial",
+          "tags": [
+            "hal_e_dil",
+            "sadqa",
+            "sacrifice",
+            "cow",
+            "gallows",
+            "commando",
+            "forgiveness"
+          ],
+          "summary_en": "Two true events: a man saved from the gallows after his beloved cow was given away, and a commando whose bull was lost as he was saved.",
+          "body_en": "*What I saw, heard and thought*\n\n### The result of the company of bad people\nHe was poor, but his friendship was not with good people. He himself was not bad, but his company, friendship, sitting and rising were with bad people. A murder was done by them. In the murder case he too was involved along with them. They were influential; they made their arrangements and were released, and everything came upon him. I am writing this very true, eye-witnessed event. In reality there is very great advice and a lesson in it.\n\n### The noose of the gallows and the service of a cow\nHe had brought up a calf; it grew big, it became young, and now he was waiting for hanging. All had been released, all had come upon his neck. His mother came to meet him; she was old, she was weeping. She asked: what is your wish? He said: Mother! I have brought up that cow with great love, affection and fondness; I have great attachment to this cow. Apparently it seems that now these are the last days of life; the noose of the gallows is waiting for me! Do this: slaughter my beloved cow and distribute it among poor relatives. As soon as the mother went back she slaughtered that cow and distributed it among the poor and relatives. In the morning they put the noose of the gallows on his neck. After the appointed time they took him down; the breath was going. They admitted him to hospital; after several weeks he became healthy, but the neck had been stretched very much. When he was healthy and able to speak they asked: what happened? He said: that cow of mine saved me. When the noose was put on the neck and I was hanged, she was standing below, and my feet came upon her horns. As long as I hung there my feet stayed resting on them and firm. In other words, that cow which he gave as sadqa for Allah, and honoured people with, became a part of his life.\n\n### New life found by the sacrifice of an animal\nThe next event is of 1992. He began to say: on a commando mission I entered the enemy's country. We were seventeen people; all the rest were martyred, we two were left alive. I was sitting hidden up in a tree. I saw in a dream: \"A beautiful bull of mine, which I had brought up with great love, is going away somewhere.\" Then my eye opened. After much struggle I reached home nine days later and learnt that the bull was lost in those very days, and has not been found till today. In other words that bull became for me the means of saving life; it gave its own life, but my life was saved.\n\n### The sacrifice of overlooking and forgiving\nThe real thing is that Allah very much likes sacrifice, whether it is of life, of wealth, of feelings, or of overlooking and forgiving. Whatever the forms of sacrifice are, my Allah likes them very much. All command, all decree and all orders are with my Allah, and with the servant is all humility, lowliness and modesty. Just this thing pleases my Allah. When a servant spends his wealth, life and the things of his life for Allah and sacrifices them for Allah, Allah Pak grants him a hundred per cent reward for it. Allah Pak in exchange for his life saves life, in exchange for blood, blood; for flesh, flesh; for bones, bones; for eyes, eyes; for ears, ears; for joints, joints; for hands and feet, hands and feet, and protects too.\n\n### The feeling of remorse and the rain of gifts\nThe wealth, flesh and blood given to Allah never go to waste. My Allah asks for sacrifice; we give that little bit, but its reward, its good and its blessings my Lord grants very much more, and my Allah grants more than any limit; He sends a rain of gifts. This rain of gifts comes when the servant's feeling is true, when after giving to Allah there is no feeling of regret but there are both feelings, of happiness and of remorse. Happiness for this, that Allah, You accepted my wealth, life and time; and remorse for this, that if only there had been something better and more than this and I had given it to Allah and my Allah had accepted it. And the real thing is its acceptance; if He accepts, the work is done, and the real thing is to be beloved of Him.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

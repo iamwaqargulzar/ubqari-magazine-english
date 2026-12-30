@@ -1,0 +1,237 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip: Twelve and a half million Surah Ikhlas: the practice of eleven Thursdays and wish-filled laddoos begins! 11 September 2025: come and fill your lap with your wishes!",
+        "Bottom strip: Beware! People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Musk perfume"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #232 (September 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 232 ستمبر 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, September 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "september_2025",
+            "rabi_ul_awwal"
+          ],
+          "summary_en": "Front cover of the September 2025 issue, with its twelve headline articles, the 11 and 12 Rabi-ul-Awwal gathering and the November chilla of Durood Pak.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 232. September 2025, Rabi al-Awwal / Rabi al-Thani 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- The world's most dangerous magic ended by this blessed water\n- A tried practice to turn a stone heart to wax and control anger\n- Wrong decisions ruined me; had I not found Ubqari I would have died\n- One mistake that compels your husband to love!\n- A rain of blessings! The son is earning hundreds of thousands of rupees a month!\n- Every scheme of the enemy turned back! The wonder of only 13 letters\n- Tried medical and spiritual recipes for freedom from ear pain\n- To gain sight as sharp as an eagle's eat this flower!\n- Tormented the parents to the heart's content! Kicks from door to door became the fate\n- Digestion right, radiance on the face, strength in the body\n- A small piece of ginger, the enemy of obesity!\n- Draw a few lines, every kind of pain and disease ended!\n\n### Announcements\n- **11 and 12 Rabi-ul-Awwal, Tasbeeh Khana Lahore:** duas accepted, every wish fulfilled, Allah willing! Wide arrangement of delicious langar. The dam (blowing) of the Ism-e-Azam on the morning of 12 Rabi-ul-Awwal at Tasbeeh Khana Lahore: treasures of lasting good fortune, honour and wealth in the generations.\n- **The chilla of one and a quarter billion Durood Pak, 20 to 23 November 2025:** under the personal supervision of Sheikh-ul-Wazaif in special hours. What you ask for you will get, what you think of will happen, Allah willing. Wide arrangement of langar; details on the inner pages.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: Treatment of asthma: onion juice and honey one pao each (about 230 g each) and bicarbonate of soda five tolas (about 58 g); mix the three and keep. Using one spoon each morning and evening will heal the disease of asthma. (Reference: Ubqari volume 4.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them.",
+        "Box: Ubqari Group of Media: the monthly Ubqari, the Ubqari web channel and the newspaper Crime Post. To subscribe to the YouTube channel scan the QR code on the page, or open this link: https://www.youtube.com/UbqariTasbeehKhana"
+      ],
+      "ads_skipped": [
+        "Ubqari Aini Surma; Ubqari Herbal Shampoo; Ubqari Thandak Powder; Ubqari Akseer-ul-Badan; Ubqari pure Desi Ghee; Ubqari Gurdi; Ubqari Majoon Shifayabi; Ubqari Sattar Shifain; Ubqari Neem Soap (Herbal Glow)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Onion, Honey and Soda for Asthma",
+          "title_ur": "دمہ کا علاج",
+          "title_roman_ur": "Dama Ka Ilaj",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "asthma",
+            "onion",
+            "honey",
+            "baking_soda"
+          ],
+          "summary_en": "A margin remedy: onion juice, honey and bicarbonate of soda mixed, one spoon morning and evening.",
+          "body_en": "Onion juice and honey, one pao each (about 230 g each), and bicarbonate of soda five tolas (about 58 g). Mix the three and keep. Using one spoon each morning and evening will heal the disease of asthma. (Reference: Ubqari volume 4.)\n\n[Translator's note: five tolas is a lot of soda and it can be harmful, above all in heart, kidney or blood-pressure illness. Do not stop asthma medicine or an inhaler for it.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Bicarbonate of soda",
+              "roman_ur": "Soda bicarb",
+              "urdu": "سوڈا بائیکارب"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, September 2025",
+          "title_ur": "فہرست مضامین، ستمبر 2025",
+          "title_roman_ur": "Fehrist-e-Mazameen, September 2025",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "september_2025"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 20, number 3. September 2025, Rabi al-Awwal / Rabi al-Thani 1447 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: An old family ailment and a grieving mother! (Hal-e-Dil)\n- 4: A recipe many years old! Three doses, piles ended\n- 5: A struggle of life and death! The solution was found in a dream\n- 6: These words of Ubqari touched the heart and my destiny awoke\n- 7: See with waking eyes helplessness changing into good fortune\n- 8: The way to avoid nervousness and stay confident!\n- 9: The morning meal, a treasure of health and energy\n- 10: Put a glass of water in front of you! All problems solved\n- 11: Authentic spiritual wazaif of Hazrat Abu Farahim Shirazi\n- 12: 21 almonds and one tola of butter!\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: Women who tie a rubber band in the hair, buy a wig!\n- 15: Wrong decisions ruined me; had I not found Ubqari I would have died\n- 16: Take the secret of the acceptance of dua from a green chilli plant!\n- 17: One mistake that compels your husband to love!\n- 20: Did one easy practice and got a job! You do it too\n- 21: For God's sake put a bandish on my tongue!\n- 22: The treatment of a dangerous illness in two days\n- 23: A bandage of korr tumma! An incurable wound quite well in a few days\n- 24: One medicine, 21 benefits!\n- 25: When money worries make living hard!\n- 26: Draw a few lines, every kind of pain and disease ended!\n- 27: Tried medical and spiritual recipes for freedom from ear pain\n- 28: The result of refusing a jinn woman's unlawful wish\n- 29: Tormented the parents to the heart's content! Kicks from door to door became the fate\n- 34: Even the peel of arvi is not rubbish, it is a priceless medicine\n- 38: Come, let us make you a complete amil!\n- 39: The Born Friend of the Jinn (serial)\n- 41: The sadqa of the month of September\n- 42: The taweez granted by the saints among the jinn\n- 43: The knack of staying healthy and active in the machine age\n- 44: To gain sight as sharp as an eagle's eat this flower!\n- 45: A matchless practice to increase the taste of food\n- 46: A sentence of one moment, the regret of a whole life\n- 47: Do unique practices for 3 days and gain the heart's wishes\n- 48: I was reared in fondness; the mill of conditions ground me to powder\n- 50: The chilla of one and a quarter billion Durood Pak and the spring of prosperity in the house\n- 54: A dervish's recipe made an incurable patient a young wrestler\n- 55: Your dream and the clear interpretation of Sheikh-ul-Wazaif\n- 58: The dwelling of jinn in a famous hotel of America!\n- 60: The life-changing taweez! Effects, failures and torments removed\n- 63: This way of sleeping makes the heart, brain and nerves young\n- 65: 60 days, and be ready for a meeting with the jinn\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints: 0343-8710009\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation: Present Every Moment in the Service of Humanity!",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن (عبقری ٹرسٹ): انسانی خدمات میں ہر پل ہر وقت حاضر!",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): Insani Khidmaat Mein Har Pal Har Waqt Hazir!",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "foundation",
+            "charity",
+            "flood",
+            "khyber_pakhtunkhwa",
+            "ration",
+            "free_magazines"
+          ],
+          "summary_en": "The foundation's flood relief in Khyber Pakhtunkhwa and Gilgit-Baltistan, and free Ubqari magazines given out abroad.",
+          "body_en": "To encourage the crushed classes of society and to provide help and support in different fields of life, the Ubqari Khidmat-e-Khalq Foundation is striving in the whole world, Pakistan included. It is busy day and night in a practical struggle to free people from poverty, destitution, illness, unemployment, deprivation, natural disasters and crises.\n\n### The ruin of the recent flood in Pakistan and Ubqari Khidmat-e-Khalq\nBecause of the flood that came this year in the whole country, and in Khyber Pakhtunkhwa in particular, countless people were badly affected, and a great number suffered loss of life and property. In this hour of grief the Ubqari Khidmat-e-Khalq Foundation gave full financial support to distressed and worried families. In particular, truckloads of ration boxes of food and drink were taken to the flood-hit areas of Gilgit-Baltistan, Buner, Mingora, Swat and Swabi, from which countless families benefited, gave duas to Ubqari and expressed their good wishes.\n\n### Ubqari's services in the world, including America, Canada, Italy, France and Ireland\nRecently Ubqari magazines were delivered and given out free throughout the world, including America, England, Italy, Canada, Australia, France and Ireland, under the arrangement of the Ubqari Khidmat-e-Khalq Foundation, so that people living in foreign countries too can have their illnesses, worries, problems and pain removed by means of Ubqari. This effort of Ubqari was much praised in the whole world.\n\n### Come, you too become the support of the unsupported!\nThe way in which the foundation has served suffering humanity without distinction of colour and race in the following fields is its own example: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: The practice that stirs the world of talismans! Blow on the hand! All ailments, magic and illnesses turned to ashes! The spiritual chilla of one and a quarter billion Durood Pak, 20 to 23 November, Hajveri Mahal."
+      ],
+      "ads_skipped": [
+        "Ubqari Dilan Syrup (old name Dil Shifa)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Hidden Spring for a Thirsty Army!",
+          "title_ur": "پیاسے لشکر کے لیے غیبی چشمہ!",
+          "title_roman_ur": "Pyase Lashkar Ke Liye Ghaibi Chashma!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "uqba_bin_nafi",
+            "africa",
+            "spring",
+            "miracle",
+            "companions"
+          ],
+          "summary_en": "In Africa Hazrat Uqba bin Nafi (RA) prayed two rak'ats for his thirsty army, and his horse uncovered a spring.",
+          "body_en": "### A wonder of a warrior of the Messenger ﷺ\nDuring an expedition in Africa the army of Hazrat Uqba bin Nafi (RA) reached a place where water was not to be found far and wide. When thirst overcame the Islamic army and all the people, restless with thirst, began to writhe like fish out of water, Hazrat Uqba bin Nafi (RA) prayed two rak'ats and asked dua. His dua had not yet ended when his horse began to scrape the ground with its hoof. When he rose and looked, the earth had been moved away and a stone could be seen. As soon as he removed this stone a spring of water burst out at once from beneath it, and so much water began to flow that the whole army was satisfied, and all the animals too drank their fill. All the soldiers of the army also filled their waterskins, and leaving this spring flowing the army went on. (Mu'jam al-Buldan)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The King of Sainthood (RA) Joined the Slave's Cut Hand",
+          "title_ur": "شہنشاہ ولایت رضی اللہ عنہ نے غلام کا کٹا ہاتھ جوڑ دیا",
+          "title_roman_ur": "Shahenshah-e-Wilayat (RA) Ne Ghulam Ka Kata Haath Jor Diya",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_ali",
+            "salman_farsi",
+            "ibn_al-kawwa",
+            "slave",
+            "justice",
+            "miracle"
+          ],
+          "summary_en": "A slave whose hand was cut for theft still praised Hazrat Ali (RA), who prayed and joined the hand again.",
+          "body_en": "An Abyssinian slave, who loved the Commander of the Faithful Hazrat Ali Murtaza (RA) very much, once committed a theft through the ill luck of his deeds. People caught him and presented him at the court of the caliphate, and the slave confessed his crime. The Commander of the Faithful (RA), carrying out the command of the Shariah, had his hand cut off. When he set out for his home he met Hazrat Salman Farsi (RA) and Ibn al-Kawwa on the way. Ibn al-Kawwa asked: who cut off your hand? The slave said: \"The Commander of the Believers, the champion rider of the Muslims and the husband of Hazrat Fatima-tuz-Zahra (RA).\" Ibn al-Kawwa said in astonishment: \"He cut off your hand, and still you take his name with such honour and respect!\" The slave said: \"Why should I not praise him! He cut off my hand rightly and saved me from the torment of hell.\"\n\nHazrat Sayyidina Salman Farsi (RA) heard the talk of both and mentioned it to Hazrat Sayyidina Ali Murtaza (RA). He had that slave called, put his cut hand on the wrist, hid it with a handkerchief and began to read something. Just then a hidden voice came: \"Remove the cloth.\" When people removed the cloth, the slave's cut hand had joined with the wrist in such a way that there was not even a mark of the cut anywhere! (Tafseer Kabeer)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "An Old Family Ailment and a Grieving Mother",
+          "title_ur": "حال دل: پرانا خاندانی روگ اور دکھیاری ماں",
+          "title_roman_ur": "Hal-e-Dil: Purana Khandani Rog Aur Dukhyari Maa",
+          "author": "From the Editor's Pen",
+          "category": "editorial",
+          "tags": [
+            "hal_e_dil",
+            "toilet",
+            "bath",
+            "jinn",
+            "long_life",
+            "early_death",
+            "family"
+          ],
+          "summary_en": "The editor warns, with three accounts, that spending a long time in the toilet and bath shortens life.",
+          "body_en": "*What I saw, heard and thought*\n\n### A Hindu hakim's prediction!\nA very old magazine used to come out from Mochi Darwaza, Lahore, by the name of \"Al-Hakeem\". In an issue of it, probably of 1923, I read a thing in which there was a question: my brother spends much time in the toilet, in bathing and in relieving himself. In answer a Hindu hakim named Wazir Chand Nanda, a resident of Basholi, whose experiences used to be matchless, wrote that his life will not be long.\n\nI heard from an elder: the person who spends much time in bathing and relieving himself gets the age of the people of Paradise; and the age of the people of Paradise will be 33 years. \"The age of Paradise\" he said as a matter of respect; what he really wanted to say was that such a person's life is not long.\n\n### An important cause of deaths in young age\nI was sitting with a man of Allah when someone said: there are some people in our family whose lives are not long, and in their lives in a moment such a system forms that they come to an end; the people die. That elder at once said: do the people of your family spend much time in bathing and relieving themselves? They began to look at one another. A woman of great age was sitting there; she at once answered: you are telling the truth, it is just so.\n\n### The strange and dangerous trick of the jinn\nI read in a book that the jinn of the toilet make a person familiar with them, so that somehow the person stays in the toilet; and then the jinn of the toilet make the person so familiar with the place that they think staying in the toilet a means of peace for themselves. In this way those jinn begin to lick away that person's life and eat up a very great part of it.\n\n### Bedding and death in the toilet itself\nA gentleman used to come to me who stayed in the toilet one and a half days, two days, three days. If he ate at all, with difficulty, the food was given to him there. He did not come out from there. At first he used to go into the toilet for a little, then it became more, then slowly the time kept growing, until the toilet itself was his abode; every moment and every breath of his passed in it, until he died in that same state and did not find a long life.\n\n### An old family ailment and a grieving mother\nI remember that event until today. That young man was sitting before me quite lost, a sad story. His mother was saying: with us lives are not long; in the very prime of youth our young men die, and by their dying our generations become desolate and ruined; our youth ends. And now his age too has become the same, so his death is near.\n\nCan there be any solution of it? I asked: is there any such matter in your family? She said: we have heard that there was an ailment in our elders, that they took much time in relieving themselves and bathing: half an hour, three quarters of an hour, more than two hours. The elders used to say that jinn had attached themselves to them; the jinn gave them peace in the toilet, and growing and growing like this ate up their lives. Now our present men do not spend much time in the toilet and bathroom, but the ages are the same; that is, their lives are still short. May it somehow be possible that there be blessing in their lives.\n\nReaders! Think how much time you spend in the toilet and bathroom. Think for yourselves, look at your generations, look at them again and again, and look much. If this is happening then it is a bargain of much harm and loss.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

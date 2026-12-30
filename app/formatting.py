@@ -8,13 +8,23 @@ from typing import Any
 
 _BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 _ITALIC_RE = re.compile(r"(?<!\*)\*([^\*\n]+?)\*(?!\*)")
+_URL_RE = re.compile(r"https?://(?:(?!&(?:quot|lt|gt|#x27);)[^\s<>*])+(?<![.,;:!?)])")
 _CITE_RE = re.compile(r"\[([a-zA-Z0-9_-]{4,40})\]")
 
 
 def _format_inline(escaped_text: str) -> str:
     s = _BOLD_RE.sub(r"<strong>\1</strong>", escaped_text)
     s = _ITALIC_RE.sub(r"<em>\1</em>", s)
-    return s
+    return _link_escaped(s)
+
+
+def link_urls(text: str) -> str:
+    """Escape plain text and turn its http(s) addresses into links."""
+    return _link_escaped(html.escape(text))
+
+
+def _link_escaped(escaped: str) -> str:
+    return _URL_RE.sub(r'<a class="link" href="\g<0>" target="_blank" rel="noopener">\g<0></a>', escaped)
 
 
 def render_snippet_html(raw_snippet: str) -> str:

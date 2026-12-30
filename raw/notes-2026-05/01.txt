@@ -1,0 +1,224 @@
+=== 1 cover
+margin: Left strip: For the cutting of magic, jinn, evil spirits, the evil eye and blockages, have a spiritual operation for spiritual and physical illnesses done by Sheikh-ul-Wazaif before your eyes, on Thursday during the spiritual gathering, Tasbeeh Khana Lahore.
+margin: Right strip: Under the Ubqari Khidmat-e-Khalq Foundation, booking has begun for collective sacrifice on Eid al-Adha. Contact 0343-8710009, 0321-1118497.
+margin: Bottom strip: Beware. People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009 or 0321-1118497.
+ad: Ubqari Afza drink
+ad: Camel bone tasbeeh and lockets
+@@ Monthly Ubqari Lahore, Issue #240 (May 2026) | ماہنامہ عبقری لاہور شمارہ 240 مئی 2026 | Mahnama Ubqari Lahore, May 2026
+cat: cover
+tags: cover, may 2026
+sum: Front cover of the May 2026 issue, with its twelve headline articles, the first ten nights of Dhul Hijjah and the talismans promised for June 2026.
+body:
+Monthly Ubqari, Lahore. Issue 240. May 2026, Dhul Qadah / Dhul Hijjah 1447 Hijri. Price Rs. 50.
+
+For men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.
+
+### On the cover
+- An excellent formula for coolness, freshness and health in heat and hot winds
+- Falsa! A tiny fruit, a great gift of nature, a casket of coolness
+- A sure cure for a hardened addict! Tears of sorrow turned into joy
+- Doom for mosquitoes! Just bring these two things home
+- If you want to have 7 wishes granted like me, read this!
+- Thick, long, strong and shiny hair with homemade shampoo
+- A yellow face like a rose! Jaundice and lack of blood ended
+- A witch controlling a young daughter! Strange revelations
+- Black magic ended with a black bag! The magician disgraced and humiliated
+- Those who kept refusing came themselves with the proposal!
+- The best age for marriage and its benefits!
+- I made use of a special hour and got 7 sons!
+
+### Announcements
+The Ism-e-Azam blowing (dam) is on 3 May 2026 after Fajr prayer at Tasbeeh Khana Lahore.
+
+A rare treasure of talismans of the Lahoot, Malakoot and Jabaroot realms! For the first time in Ubqari's successful 20-year history, an astonishing gift for God's creatures who are worn out by grief, distressed by sorrow and sunk in sighs. Talismans! No wazifa, no hanging, no tying: problems are solved and needs fulfilled just by looking. In the June 2026 issue (details on the inside pages).
+
+The last solution to impossible problems and difficulties: the first 10 nights of Dhul Hijjah with Sheikh-ul-Wazaif, every night at 8 PM on Ubqari social media. Have all your heart's wishes granted.
+=== 2 ads_and_margin_note
+margin: Right margin (17): Do you want your sorrows removed? Do you want an ongoing charity for your generations and an end to your own sorrows? Then write your experiences of getting free of household troubles and send them to Ubqari. Surely you are not a miser? Send Ubqari your experiences in detail today.
+margin: Left margin (18): Sobbing, aching tears: do you like to see people sobbing and weeping? Certainly not. Then the pages of Ubqari are waiting for your writings; write now. By writing your spiritual and medical experiences and having them printed in Ubqari, help to end this cruelty.
+@@ Ubqari Khidmat-e-Khalq Foundation: Free Drinks and Daily Meals | عبقری خدمت خلق فاؤنڈیشن | Ubqari Khidmat-e-Khalq Foundation
+cat: charity_notice
+tags: charity, free food, sabeel, donation, collective sacrifice
+sum: The foundation reports a roadside stand of cold drinks and free daily meals in Lahore, and lists what different amounts of donation provide.
+body:
+### Cold, sweet drinks in the severe heat
+In this scorching heat a stand of cold, sweet drinks runs without a break on Lahore's busiest road. Travellers, strangers, passers-by and people of every class benefit from it.
+
+### Free food every day
+At Qurtuba Chowk, in the centre of the city of Lahore, deserving people and those who hide their poverty are fed free every day with respect and comfort. Countless people satisfy their hunger there.
+
+The foundation works day and night to free people from poverty, want, illness, unemployment, deprivation, natural disasters and crises, in a way that does not hurt their self-respect.
+
+Come! Take hold of the trembling hands of the hungry, the poor and the sick who hide their need.
+
+### A knock of happiness at the door of the deserving (amounts in rupees)
+- New clothes: 1,500
+- Food items (daily): 500 to 1,000
+- New utensils: 1,000 to 2,000
+- Medicines and so on: 500 to 2,000
+- Transport (for education): 500 to 2,000
+- New shoes: 1,000 to 2,000
+- Necessities of life: 2,000 to 5,000
+- Water filtration plant: 10,000 a month
+- Health and medical: 10,000 to 100,000, as you are able
+- Monthly ration distribution: 8,000 per family
+- Weddings (food and other expenses): 10,000 to 300,000, as you are able
+- For flood victims (house, tent): 10,000 to 1,000,000, as you are able
+- Dowry goods for the deserving: 10,000 to 300,000, as you are able
+- Warm bedding and clothes: 10,000 per family
+- For a deserving student: 10,000 to 100,000, as you are able
+- 2.5 per cent monthly: 2.5 per cent of monthly income
+- For orphans and the needy: 10,000 per family a month
+- Rehabilitation of disabled people: 50,000 to 200,000
+
+Thousands of families are waiting for you. One step you take can give peace to someone without peace and give the deserving their right.
+
+Registration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.
+=== 3 toc_and_metadata
+@@ Masthead, Subscription and Contact Details | عبقری لاہور مئی 2026 | Ubqari Lahore, May 2026
+cat: misc
+tags: masthead, contact, subscription
+sum: Publication details for the May 2026 issue: editor, volume and issue numbers, price, subscription and contact numbers.
+ar: quran_verse | Surah Ar-Rahman 55:76-77 | عَبْقَرِيٍّ حِسَانٍ ۝ فَبِاَيِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ | ‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i rabbikumā tukadhdhibān. | ...and beautiful, finely woven carpets. So which of the favors of your Lord would you deny?
+body:
+Editor: Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai (Ph.D., America).
+
+In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob and Hakim Muhammad Ramzan Chughtai.
+
+Sons: Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.
+
+A voice of the Centre for Spirituality and Peace, free of sectarian and political prejudice.
+
+Issue number 11, volume 20. May 2026, Dhul Qadah / Dhul Hijjah 1447 Hijri. Price Rs. 50. Annual membership including postage Rs. 1,440; abroad US$64 a year.
+
+### Contact
+- Suggestions and complaints, only on these numbers: 0343-8710009, 0321-1118497
+- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313
+- To order Ubqari books and medicines at home: 0304-1112261
+- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500
+- For medical and spiritual consultation with Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3
+- Phone hours: 9 AM to 6 PM Pakistan time
+- For evidence behind Ubqari's wazaif ("Akabir Par Aitmad"): facebook.com/akabirparaitmad
+
+Postal address: Office of Monthly Ubqari, Qurtuba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sundays.
+
+Muhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.
+
+The editor does not necessarily agree with the views of the articles' writers.
+@@ The Fifth Ubqari International Spiritual Conference in Turkey | پانچویں عبقری انٹرنیشنل ترکیہ روحانی کانفرنس! | Panchween Ubqari International Turkiye Rohani Conference
+cat: misc
+tags: turkey, istanbul, conference, tasbeeh khana
+sum: A report of the four-day conference in Istanbul, 16 to 19 April 2026, with meetings, group practices, a sea cruise and a farewell prayer.
+body:
+People from different countries of the world took part in the fifth Ubqari International Turkey Spiritual Conference, including Canada, America, Spain, Germany, Holland, Ireland, Finland, England, Austria, Australia, Dubai, Saudi Arabia, New Zealand, Italy, Pakistan and India.
+
+The conference began on the morning of Thursday 16 April 2026. Sheikh-ul-Wazaif gave special time to meet the sincere people who came, listened to their problems, gave them powerful practices and guided them. Powerful spiritual practices and packages for freedom from difficulties and problems were carried out entirely free, and the materials for them were given as gifts. After Maghrib prayer the Friday-night spiritual gathering began, which people around the world, including at Tasbeeh Khana Lahore, joined online. The powerful practice of the Dua of Hazrat Ali (RA), which covers 11 Thursdays, was also carried out, and there was a farewell prayer at the end of the gathering.
+
+On the morning of 17 April Sheikh-ul-Wazaif held individual meetings with the sincere people who came. After that, powerful practices were carried out for everyone present at the conference. Friday prayer was offered at the Taksim Mosque in Istanbul.
+
+On Saturday 18 April 2026 there were again individual meetings. Afterwards, aboard a sea cruise ship, spiritual packages were carried out for powerful magic and jinn, marriage problems, every kind of blockage and the granting of wishes. A special powerful taweez was written and put into the water.
+
+On Sunday 19 April Sheikh-ul-Wazaif led the farewell prayer and gave special spiritual gifts and prayers to all the spiritual travellers who came to the conference.
+@@ Table of Contents, May 2026 (Issue #240) | فہرست مضامین | Fehrist-e-Mazameen
+cat: toc
+tags: table of contents
+sum: The printed contents page of the May 2026 issue.
+body:
+- 3: Three causes of families breaking (Haal-e-Dil)
+- 4: Sure control of sugar! An end to weakness
+- 5: The wonder of spiritual connection! Every word spoken came true
+- 6: Illnesses of nursing babies: treatment, care and measures
+- 7: The conductor suddenly came under the bus and was crushed
+- 8: The wonders of staying awake late at night!
+- 9: Golden rules for staying healthy in the burning sun
+- 10: Short, accepted wazaif for finding great happiness on Eid al-Adha
+- 11: Weak eyes and tight muscles ended
+- 12: Falsa! A tiny fruit, a great gift of nature, a casket of coolness
+- 13: Letters from people tormented by magic, and the cure
+- 14: Nails are the mirror of your personality!
+- 15: The journey from the swamp of sins to a spiritual life!
+- 16: You are not ill, you are play-acting! The husband's words tore her heart
+- 17: The best age for marriage and its benefits
+- 20: Every calamity far away! Read one verse when putting on new clothes
+- 21: The death sentence was averted and the order for an honourable release was issued
+- 22: Rumi's experiences
+- 23: Medicine had no effect! A tip ended the illness from the root
+- 24: Gulqand! Nature's sweet gift and healing secret
+- 25: I cannot bear people's taunts and humiliation
+- 26: The envious are amazed! Why does magic not affect them?
+- 27: Bathe children and let them lick honey, and see the benefits for yourself
+- 28: A witch controlling a young daughter! Strange revelations
+- 29: Disobedience to parents! A young man's death, a lesson
+- 34: Thick, long, beautiful and shiny hair with homemade shampoo
+- 38: The letter "Jeem" for winning hearts: a special secret revealed
+- 39: A born friend of the jinn (serial)
+- 41: Freedom from starvation! Poverty gone, prosperity returned
+- 42: Heart and lungs always strong: a simple exercise
+- 43: Charity for the month of May
+- 44: Eat the meat of the sacrifice morning and evening to your heart's content
+- 45: Magical tips! A little attention, much ease
+- 46: An arm crushed in a lathe healed in 1 week
+- 47: The most powerful practice for breaking a blockage
+- 48: Suspicious, imagining and cruel in-laws! May Allah save us
+- 50: Both the goat and the price will be as you wish
+- 54: A yellow face like a rose! Jaundice and lack of blood ended
+- 55: Dreams and Sheikh-ul-Wazaif's clear interpretation
+- 56: Doom for mosquitoes! Just bring these two things home
+- 58: A deadly disease! Praying for death all the time
+- 60: The magical attacks of the envious turned back on them
+- 63: A unique treatment for patients troubled by gallstones
+=== 4 content
+margin: Header: The wazifa that makes the impossible possible. Close your fist, read Ya Azeezu 40 times and blow on the fist. On reaching the place you want, open the fist; your work will be done without bribe or recommendation.
+margin: Footer: She married and went to her new home, and hatred met her instead of love. Do not spend this journey of life in sorrow. To find comfort, join the practice of the Dua of Hazrat Ali (RA). (Excellent and ample langar arrangements.)
+ad: Ubqari Rohani Phakki
+@@ The Closed Fist: Ya Azeezu 40 Times | ناممکن کو ممکن بنانے والا وظیفہ | Namumkin Ko Mumkin Banane Wala Wazifa
+cat: wazifa
+tags: ya azeezu, need, work, difficulty
+sum: Read Ya Azeezu 40 times into a closed fist, blow on it, and open the fist on reaching the place where your work is.
+ar: asma_ul_husna | Header of magazine page 3 | یَا عَزِیْزُ | Yā ‘Azīzu | O Almighty, O Mighty One
+body:
+The wazifa that makes the impossible possible: close your fist, read Ya Azeezu 40 times and blow on the fist. On reaching the place you want, open the fist. The work will be done without bribe or recommendation.
+@@ An Astonishing Account of an Accepted Prayer by One of the Ten Promised Paradise | عشرہ مبشرہ صحابیؓ کی دُعا کی قبولیت کا حیرت انگیز واقعہ | Ashra Mubashra Sahabi (RA) Ki Dua Ki Qabooliyat Ka Hairat Angez Waqia
+cat: spiritual_account
+tags: saeed bin zaid, land, false claim, accepted prayer
+sum: A woman falsely accuses Hazrat Saeed bin Zaid (RA) of taking her land; his prayer against her comes true on that same land.
+body:
+A woman brought a claim against Hazrat Saeed bin Zaid (RA), one of the ten Companions given the good news of Paradise, in the court of Marwan bin al-Hakam, the governor of Madinah, saying that he had taken her land. When Marwan called for his answer he said: I have heard from the Messenger of Allah ﷺ that whoever takes even a hand-span of another's land will be made to wear a collar of seven earths on the Day of Judgment. How then is it possible that I would take anyone's land? On hearing this answer Marwan said: woman, go and take that land. Hearing this decision, Hazrat Saeed bin Zaid prayed: O Allah! If this woman is a liar, let her go blind and die on this same land. So after that the woman went blind. The narrator says: I saw that woman, that she had become blind, until one day she fell into a well on that same land and died, and that very well became her grave. The splendour of the acceptance of a man of Allah's prayer was seen. (Mishkat)
+@@ The Spiritual Surgery of a Severed Hand | کٹے ہوئے ہاتھ کی روحانی سرجری! | Katay Huay Haath Ki Rohani Surgery
+cat: spiritual_account
+tags: hazrat ali, salman farsi, severed hand, karamat
+sum: A servant whose hand was cut off for theft still praises Hazrat Ali (RA), who then restores the hand to his wrist.
+body:
+An Abyssinian slave once committed a theft. People caught him and brought him before the court of the Caliphate, and the slave also admitted his crime. Ameer-ul-Momineen Hazrat Ali (RA) had his hand cut off. When he set out for his home, he met Hazrat Salman Farsi (RA) and Ibn al-Karra on the way. Ibn al-Karra asked: who cut off your hand? The slave said: Ameer-ul-Momineen, the leader of the Muslims, the son-in-law of the Messenger ﷺ and husband of Batool. Ibn al-Karra said: Hazrat Ali cut off your hand, and still you take his name with such honour, respect and praise? The slave said: what of it? He cut off my hand rightly and saved me from the punishment of Hell. Hazrat Salman Farsi mentioned this to Ameer-ul-Momineen, who sent for the slave, placed his severed hand on his wrist, covered it with a cloth and began to read something. When the cloth was removed, the slave's severed hand had joined the wrist so well that there was no mark of a cut anywhere. (Tafsir Kabir)
+@@ Haal-e-Dil (Editorial): Three Causes of Families Breaking | حال دل (ایڈیٹر کے قلم سے): خاندان ٹوٹنے کے تین اسباب | Haal-e-Dil: Khandan Tootne Ke Teen Asbab
+cat: editorial
+author: Hakim Muhammad Tariq Mahmood Majzoobi Chughtai
+tags: family, divorce, quarrels, halal income, upbringing, children
+sum: After forty years of meeting troubled people, the editor names divorce, constant quarrels and doubtful income as what breaks families, and asks parents to make sacrifices for upbringing.
+body:
+What I saw, heard and thought.
+
+### The essence of my forty years
+I have been meeting people for more than forty years. Only the sorrowful come to me; why would the happy come? People come and tell their sorrow and grief and speak of their difficulties and worries. I have seen three causes in the breaking of families, and I say with great confidence that these causes have a very deep connection with a family breaking.
+
+1. Divorce of the mother and father.
+2. Household confusion, bickering and quarrelling all the time.
+3. Doubtful wealth and doubtful provision.
+
+These three causes break generations apart and take peace, provision, honour, dignity and splendour away from them. These three things also take away the generations' identity. When a family breaks, or a person breaks from within, its effect falls first of all on the children. I have seen drugs, gambling, alcohol and very great evils, but when I looked for their causes, behind them were the parents' quarrels, divorce or unlawful provision.
+
+### The blessings of halal provision: a ruffian's own story
+A ruffian (whom the Lord guided by His mercy) told me this: I tried to lead so many families and households astray. To this day my prey has never slipped from me, but there were some whom I could not make the target of my lust. When my eyes opened to sense and I received guidance, I looked into it and learned that behind them was halal provision, which was protecting the honour, chastity, modesty and shame of their generations, and the true spirit of purity was in their blood. Generations are never improved by education alone; they are always improved by upbringing. How many people have education but no upbringing, and are less than dust and specks; and how many people have I seen who have no education, or very little, but are mountains of upbringing. I found them very great: well-balanced members of society, who handle situations, hold people's hands, and scatter comfort and flowers among people in the valleys of grief and sorrow. I saw them with my own eyes, because they had upbringing.
+
+### Upbringing is tied to unpleasant things
+In one person's words, upbringing never comes from a curriculum, a syllabus, a university, a college or reading some book. Upbringing is received step by step, and every piece of it pricks the heart like a thorn. Upbringing is tied to things that are disagreeable, but the well-brought-up person is the one who is praised behind his back, because upbringing has certain manners of conduct, tone, regard, thought, style and love, and it is in these that upbringing lies.
+
+### Sacrificing your feelings to bring up children
+Come! From today do not give up education, but in a wise man's words, teach a hundred pages of education and one page of upbringing. Reading a hundred pages of education will never be bitter, heavy or disagreeable, and one page of upbringing will be very heavy and there will be much that is disagreeable in it. This is the crown of humanity and this is the height of true feeling. Keep a close eye on your children's upbringing. For this you will have to make sacrifices of your own and give up many of your own habits. If we say that friendships, coming home late at night, gatherings, barbecues and everything else should go on as well, and that the children should also be brought up, no. That same blood and sweat, that same zeal and feeling and that same time will have to be given to the children; then they will be brought up. Otherwise lives and homes will always keep breaking.
+@@ Alif Lam Meem: Preparing for the Talisman of June 2026 | ال م | Alif Laam Meem
+cat: wazifa
+tags: alif lam meem, talisman, honour, wealth, marriage, june 2026
+sum: The magazine asks readers to read "Alif Lam Meem" 7 times daily to benefit fully from a talisman it will print in June 2026.
+ar: quran_verse | Printed as separate letters; they open Surah Al-Baqarah 2:1 and other surahs | ال م | Alif Lām Mīm | Alif, Lam, Meem (separate letters whose meaning Allah knows best)
+body:
+For honour, wealth, good fortune, happiness, a successful married life and lasting good in the generations, a mysterious talisman from the world of the jinn is being published in the June 2026 issue of Ubqari. To gain the full benefits of this talisman, read "Alif Lam Meem" 7 times daily. The more people of the household do this practice, the greater its effect will be.

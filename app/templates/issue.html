@@ -44,7 +44,7 @@
       {% for mn in margin_notes %}
       <li>
         <span class="folio">{{ mn.mag_page if mn.mag_page is not none else '–' }}</span>
-        <p>{{ mn.note }}</p>
+        <p>{{ mn.note | link_urls | safe }}</p>
         <a class="util-btn" href="{{ base }}/read?p={{ mn.pdf_page }}">In magazine</a>
       </li>
       {% endfor %}

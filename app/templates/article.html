@@ -5,7 +5,7 @@
     <p class="meta"><a href="/editions/{{ issue.issue_id }}">{{ issue.month_label }}</a> / <a href="/editions/{{ issue.issue_id }}?section={{ article.category }}">{{ article.category_short }}</a> / page {{ article.mag_pages }}</p>
     <h1 class="{{ 'long' if article.title_en | length > 60 else '' }}">{{ article.title_en }}</h1>
     {% if article.title_ur %}<p class="ur" lang="ur" dir="rtl">{{ article.title_ur }}</p>{% endif %}
-    {% if article.title_roman_ur %}<p lang="ur-Latn"><em>{{ article.title_roman_ur }}</em></p>{% endif %}
+    {% if article.title_roman_ur %}<p class="roman" lang="ur-Latn">{{ article.title_roman_ur }}</p>{% endif %}
     {% if article.author %}<p>By {{ article.author }}</p>{% endif %}
   </div></header>
 
@@ -48,7 +48,7 @@
           <thead><tr><th>English</th><th>Roman Urdu</th><th>Urdu</th></tr></thead>
           <tbody>
             {% for kt in article.key_terms %}
-            <tr><td>{{ kt.term_en }}</td><td><em>{{ kt.roman_ur }}</em></td><td class="ur" lang="ur" dir="rtl">{{ kt.urdu }}</td></tr>
+            <tr><td>{{ kt.term_en }}</td><td>{{ kt.roman_ur }}</td><td class="ur" lang="ur" dir="rtl">{{ kt.urdu }}</td></tr>
             {% endfor %}
           </tbody>
         </table>

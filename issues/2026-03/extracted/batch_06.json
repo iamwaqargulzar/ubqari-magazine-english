@@ -1,0 +1,463 @@
+{
+  "batch_id": "batch_06",
+  "pdf_pages": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "pages": [
+    {
+      "pdf_page": 21,
+      "mag_page": 20,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Protecting honour: whoever protected the honour of his Muslim brother, Allah Almighty will keep the fire of Hell away from his face on the Day of Resurrection.",
+        "Footer: Spend Ramadan at Tasbeeh Khana this year, and by joining Sheikh-ul-Wazaif's sittings morning and evening gather such spiritual pearls as will adorn both your world and your Hereafter. (Excellent arrangements for sehri and iftar.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Sucha Manjan (tooth powder)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p20_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "By Noorani Water a Child Weak From Birth Became Healthy",
+          "title_ur": "نُورانی پانی سے پیدائشی کمزور بچہ صحت مند",
+          "title_roman_ur": "Noorani Pani Se Paidaishi Kamzor Bacha Sehatmand",
+          "author": "Ukasha Awan, Quetta",
+          "category": "wazifa",
+          "tags": [
+            "dua_acceptance",
+            "magic",
+            "need",
+            "thursday_night",
+            "weak_child",
+            "surah_sajdah",
+            "sajda",
+            "subbuhun_quddus",
+            "teeth",
+            "childlessness",
+            "durood"
+          ],
+          "summary_en": "Seven practices: acceptance of dua, magic, every need, a weak newborn, five words in sajda after Witr, tooth trouble, and a Durood for offspring.",
+          "body_en": "Respected readers, Assalam-o-Alaikum! I am writing some tested wazaif in your service; Allah willing you will benefit.\n\n### The secret of having dua accepted\nWhoever wishes to have some dua accepted should first read this dua 27 times, \"Allahummaghfir li wa li-walidayya...\", and then ask Allah Pak for his dua and need; it will be accepted. The one who reads this dua will be among those people whose duas are answered, because of whom provision is given to the people of the earth. (Majma az-Zawaid)\n\n### The effect of magic at once gone\nIf magic has been done on someone, write these words on a white china vessel, \"Ya Hayyu hina la hayya fi daymumati mulkihi wa baqa'ih\", and after them write Surah Al-Fatiha. Wash it with water and give it to the patient to drink for seven days. Allah willing the effect of magic will go. This practice is to be done for seven days without a break. Allah willing, however severe the magic may be, it will go.\n\n### Every kind of need\nIf there is some impossible work which is to be made possible, or a person wishes his need to be fulfilled as he desires, he should read these words with wudu 12 thousand times on Thursday night (the night between Thursday and Friday). Allah Almighty willing his need will be fulfilled as he wishes. The words are \"SubhanAllahil-Qadirul-Qahirul-Qawiyyul-Kafi\". If the purpose is not solved by doing the practice once, read it 12 thousand times again on the next Thursday night. Keep reading until the purpose is gained; Allah willing success will be granted.\n\n### A child weak from birth healthy\nIf a child is weak from birth, when 17 days have passed from its birth write these three verses of Surah Sajdah (7, 8, 9) on a glass vessel, wash them with rain water and make two parts of it. Mix one part in this child's food and store one part in a bottle. For seven days give the child some of it to drink and also rub it on its face. Allah willing the weakness will go and it will grow very well.\n\n### Great wonders from short words\nAfter Witr in the Isha prayer do two sajdas in this way, that in every sajda you read \"Subbuhun Quddusun Rabbul-mala'ikati war-ruh\" five times. Before that person rises from that place Allah Almighty will forgive him, will give the reward of one hundred Hajj and one hundred Umrahs, and he will get a reward equal to freeing one hundred slaves. Allah Almighty will send towards him one thousand angels who will begin to write good deeds for him. His dua will be accepted. On the Day of Resurrection his intercession for sixty people of Hell will be accepted, and when he dies he will be granted the death of martyrdom, Allah willing.\n\n### If the teeth are attacked by gosht-khora (gum disease)\nWhoever's gums are being eaten away should take a cloth and twist it hard, and along with it read this wazifa: \"Ya Allahu Ya Rahmanu Ya Rahimu innahum yakiduna kaydan wa akidu kaydan Muhammadur Rasulullah\". When the cloth has been well twisted let it go and pass the tongue over the teeth. Do so three times; Allah willing there will be relief.\n\n### The wish will surely be fulfilled\nIf someone is not having offspring, he should sit in the mosque after every Friday prayer and read the Durood Sharif above 111 times. After this he should put his head in sajda and make dua before Allah for good offspring. Allah Almighty willing the wish will surely be fulfilled. Besides this, whenever some sudden difficulty comes keep reciting this Durood Pak; Allah willing the difficulty will at once turn away.",
+          "arabic_blocks": [
+            {
+              "type": "dua",
+              "reference": "27 times, before asking one's need",
+              "arabic": "اَللّٰهُمَّ اغْفِرْ لِیْ وَلِوَالِدَیَّ وَلِلْمُؤْمِنِیْنَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِیْنَ وَالْمُسْلِمَاتِ",
+              "transliteration": "Allāhummaghfir lī wa li-wālidayya wa lil-mu’minīna wal-mu’mināti wal-muslimīna wal-muslimāt",
+              "translation_en": "O Allah, forgive me and my parents and the believing men and women and the Muslim men and women."
+            },
+            {
+              "type": "wazifa",
+              "reference": "Written with Surah Al-Fatiha on a white china plate, washed and drunk for 7 days, against magic",
+              "arabic": "یَا حَیُّ حِیْنَ لَا حَیَّ فِیْ دَیْمُوْمَةِ مُلْكِهٖ وَبَقَائِهٖ",
+              "transliteration": "Yā Ḥayyu ḥīna lā ḥayya fī daymūmati mulkihī wa baqā’ih",
+              "translation_en": "O Living when nothing else lives, in the permanence of His kingdom and His endurance"
+            },
+            {
+              "type": "wazifa",
+              "reference": "12,000 times on Thursday night, for any need",
+              "arabic": "سُبْحَانَ اللّٰهِ الْقَادِرُ الْقَاهِرُ الْقَوِیُّ الْكَافِیُ",
+              "transliteration": "Subḥānallāhil-Qādirul-Qāhirul-Qawiyyul-Kāfī",
+              "translation_en": "Glory be to Allah, the All-Powerful, the Subduer, the Strong, the Sufficient."
+            },
+            {
+              "type": "quran_verse",
+              "reference": "Surah As-Sajdah 32:7-9, written on glass and washed with rain water for a weak newborn",
+              "arabic": "الَّذِیْٓ اَحْسَنَ كُلَّ شَیْءٍ خَلَقَهٗ وَبَدَاَ خَلْقَ الْاِنْسَانِ مِنْ طِیْنٍ ۚ ثُمَّ جَعَلَ نَسْلَهٗ مِنْ سُلٰلَةٍ مِّنْ مَّآءٍ مَّهِیْنٍ ۚ ثُمَّ سَوّٰىهُ وَنَفَخَ فِیْهِ مِنْ رُّوْحِهٖ وَجَعَلَ لَكُمُ السَّمْعَ وَالْاَبْصَارَ وَالْاَفْئِدَةَ ؕ قَلِیْلًا مَّا تَشْكُرُوْنَ",
+              "transliteration": "Alladhī aḥsana kulla shay’in khalaqahū wa bada’a khalqal-insāni min ṭīn. Thumma ja‘ala naslahū min sulālatim mim mā’im mahīn. Thumma sawwāhu wa nafakha fīhi mir rūḥihī wa ja‘ala lakumus-sam‘a wal-abṣāra wal-af’idah, qalīlam mā tashkurūn",
+              "translation_en": "Who made good everything He created, and began the creation of man from clay; then made his offspring from an extract of humble fluid; then shaped him and breathed into him of His spirit, and gave you hearing, sight and hearts. Little do you give thanks."
+            },
+            {
+              "type": "wazifa",
+              "reference": "5 times in each of two sajdas after the Witr of Isha",
+              "arabic": "سُبُّوْحٌ قُدُّوْسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوْحِ",
+              "transliteration": "Subbūḥun Quddūsun Rabbul-malā’ikati war-rūḥ",
+              "translation_en": "Most Glorious, Most Holy, Lord of the angels and the Spirit"
+            },
+            {
+              "type": "wazifa",
+              "reference": "Read 3 times while twisting a cloth, for diseased gums and teeth (includes Surah At-Tariq 86:15-16)",
+              "arabic": "یَا اَللّٰهُ یَا رَحْمٰنُ یَا رَحِیْمُ اِنَّهُمْ یَكِیْدُوْنَ كَیْدًا ۙ وَّاَكِیْدُ كَیْدًا مُحَمَّدٌ رَّسُوْلُ اللّٰهِ",
+              "transliteration": "Yā Allāhu yā Raḥmānu yā Raḥīmu, innahum yakīdūna kaydaw wa akīdu kaydā, Muḥammadur Rasūlullāh",
+              "translation_en": "O Allah, O Most Merciful, O Most Kind. They plot a plot and I plan a plan. Muhammad is the Messenger of Allah."
+            },
+            {
+              "type": "durood",
+              "reference": "111 times after every Friday prayer in the mosque, for offspring; also in sudden difficulty",
+              "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰی سَیِّدِنَا مُحَمَّدٍ وَّعَلٰٓی اٰلِهٖ عَدَدَ اِنْعَامِ اللّٰهِ وَاِفْضَالِهٖ",
+              "transliteration": "Allāhumma ṣalli wa sallim wa bārik ‘alā sayyidinā Muḥammadiw wa ‘alā ālihī ‘adada in‘āmillāhi wa ifḍālih",
+              "translation_en": "O Allah, send blessings, peace and favour on our master Muhammad and on his family, to the number of Allah's bounties and His favours."
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p20_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imam-e-Azam's (RA) Kindness to a Singer",
+          "title_ur": "امام اعظمؒ کی گانا بجانے والے پر شفقت",
+          "title_roman_ur": "Imam-e-Azam Ki Gana Bajanay Walay Par Shafqat",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "imam_abu_hanifa",
+            "neighbour",
+            "kindness",
+            "repentance",
+            "kufa"
+          ],
+          "summary_en": "Imam Abu Hanifa (RA) went to the governor of Kufa to free his drunken neighbour, who then became one of the jurists of Kufa.",
+          "body_en": "Hazrat Imam Abu Hanifa (may Allah have mercy on him) had a neighbour who was a cobbler by trade, and he also used to sing. It was his daily habit that when night came he would busy himself with friends in play and amusement, and in his drunkenness he often read this couplet: \"People have lost me, and what a great man they have lost, one who would have been of use on the day of battle and of closing the breach.\" By his repeating it again and again all the neighbours came to know this couplet of his by heart. One day it happened that when he came out of the house he was in a state of drunkenness; the soldiers arrested him.\n\nThe next night, when Hazrat Imam Abu Hanifa (RA) did not hear his voice, he said, \"What has become of our neighbour, that today his voice did not reach us?\" People said, \"Hazrat, he was arrested yesterday.\" He said, \"Get up, come with me, we will try for our neighbour's release, because the neighbour's right is binding on us.\" So he stood up. Some people also went with him until they reached the court of the governor of Kufa. When the governor saw the Imam he stood up in respect, took the Imam's hand and with honour seated him in a high place. He asked, \"Hazrat, how is it that you have come?\" He said, \"Last night the police took a neighbour of ours; I have come about his release. Let him go and pardon his crime for my sake.\" The governor said, \"Your neighbour and as many people as are with him, I will deal with them just as you say. Hazrat, if you had sent some representative of yours, that too would have been enough.\" He said, \"May God give you a good reward.\"\n\nThe governor sent the jailer the message of release. So Imam Sahib's (RA) neighbour and all the rest were freed and brought to the governor. The governor said to them, \"I have let you go in respect of your Sheikh, Imam Abu Hanifa (RA), so thank him and make dua for him.\" They did so. The governor said, \"Now go.\" Hazrat Imam Sahib (RA) rose, and taking his neighbour's hand said, \"We have not lost you, have we?\" He said, \"No, my master and lord. After today you will not see me doing any such work as would trouble you.\" Afterwards he began to come and go in his gathering and learnt fiqh, until he was counted among the jurists of Kufa. (Jawahir Paray)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "mag_page": 21,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Cold and flu, a crooked or growing bone of the nose: paneer dodi, cinnamon and fennel, 1 chhatank each; grind fine and eat half a spoon with water morning and evening.",
+        "Footer: To find healing from incurable illnesses take part in the \"healing of the Throne\" practice of a few minutes in the special hours of blessed Ramadan. (Excellent free arrangements for sehri and iftar.)",
+        "Boxed note: A chance for direct questions and answers with Sheikh-ul-Wazaif: spend blessed Ramadan at Tasbeeh Khana, and in the gathering after the daily Tarawih prayer ask Sheikh-ul-Wazaif directly for the solution to your medical and spiritual problems. (Excellent langar arrangements.)",
+        "Boxed note: The Editor's acknowledgement: the Editor has always acknowledged, \"I am in need of correction at every moment. If a reference has been left out in some book of mine, if there is some lack, if the Editor has taken a reference from some book for his own book and has not been able to write it (because earlier institutions printed the books, and now Ubqari prints them itself), wherever any lack or mistake passes your eye, be sure to inform the institution, because this servant is in need of correction at every moment.\""
+      ],
+      "ads_skipped": [
+        "Ubqari Hamila Tonic (for expectant mothers)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p21_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Paneer Dodi, Cinnamon and Fennel for a Cold and the Bone of the Nose",
+          "title_ur": "نزلہ زکام، ناک کی ٹیڑھی، بڑھتی ہڈی",
+          "title_roman_ur": "Nazla Zukam, Naak Ki Tairhi, Barhti Haddi",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "cold",
+            "nose_bone",
+            "paneer_dodi",
+            "cinnamon",
+            "fennel"
+          ],
+          "summary_en": "Equal parts, half a spoon with water morning and evening.",
+          "body_en": "Take 1 chhatank each of paneer dodi, cinnamon and fennel, grind fine and eat half a spoon with water morning and evening.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Withania coagulans (Indian rennet)",
+              "roman_ur": "Paneer dodi",
+              "urdu": "پنیر ڈوڈی"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p21_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Come, Get a Bandish Placed! (Part 30): Block the Blockage on Daughters Waiting at Home for Marriage",
+          "title_ur": "آئیں بندش لگوائیں! (قسط نمبر 30): شادی کے انتظار میں گھر بیٹھی بیٹیوں کی بندش پر بندش لگا دیں",
+          "title_roman_ur": "Aayein Bandish Lagwayein! (Qist 30): Shadi Ke Intizar Mein Ghar Baithi Betiyon Ki Bandish Par Bandish Laga Dein",
+          "author": "N. B., Karachi (question)",
+          "category": "wazifa",
+          "tags": [
+            "bandish",
+            "marriage",
+            "envy",
+            "magic",
+            "ber_leaves",
+            "ya_sattar",
+            "letters"
+          ],
+          "summary_en": "\"Ya Sattar\" at least forty times for forty days on one, three or seven ber leaves, picturing the harm to be blocked, then the leaves in running water.",
+          "body_en": "Leave the so-called fake amils: gain your purpose sitting at home, entirely free. Do the crown practice of bandish yourself!\n\n**Question:** Respected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! May Allah grant you a long life with health! The problem is that an envious woman has not been leaving us alone for a long time. She has become the enemy of the whole house. We are tired of her tricks. She is continuously attacking us with magic. The whole day she keeps reading mantras and blowing, because of which the whole house is a victim of various problems. Every other day someone of the house or other is ill. Not one moment of peace is found. Along with health our finances too are growing worse; the house is not our own either, and we pay the rent with great difficulty. Hazrat Ji, put such a bandish on this woman that she leaves us alone and stops doing magic, because it is because of her magic that there are obstacles in my sons' business and my daughter's marriage. With passing time our problems are growing. May the marriage take place as soon as possible, because the age for marriage is passing and no signs are seen far and wide. (N. B., Karachi)\n\n**The practice:** Take one, three or seven leaves of the ber tree, and strongly picturing the things on which you wish to place a bandish (magic, problems and envy), read one tasbeeh of \"Ya Sattar\", or at least forty times, and blow. Do this practice for forty days without a break. After this put the ber leaves into some canal, river or the like.\n\n**The gift of the practice:** After forty days feed a hungry person one day's food, or in its place give money in charity according to means.\n\nReaders! If you too are a victim of such problems you have permission for this practice. This practice is the crown of bandish, and keeping your problems in view a new one will be published every month. Take part in this practice every month, and by doing a short practice place bandish on the evils that touch your dear ones and keep them safe from calamities, afflictions and troubles. The meaning of bandish is to tie some thing. This practice works in both good and evil. It is an extremely powerful and wonderful practice. If you are worried, a victim of some problem, or your problem is such as cannot be written here, write a letter today, and write your problem in detail with your own and your mother's name and your date, month and year of birth. If you want the practice about your problem by letter instead of the magazine, send with your letter a reply envelope with a postage stamp on it. Readers! Amils of this practice take whatever money they ask, but praise be to Allah, Ubqari will give it to you entirely free.",
+          "arabic_blocks": [
+            {
+              "type": "asma_ul_husna",
+              "reference": "One tasbeeh or at least 40 times daily for 40 days, blown on 1, 3 or 7 ber leaves",
+              "arabic": "یَا سَتَّارُ",
+              "transliteration": "Yā Sattāru",
+              "translation_en": "O Concealer (of faults)"
+            }
+          ],
+          "key_terms": [
+            {
+              "term_en": "Jujube tree",
+              "roman_ur": "Beri",
+              "urdu": "بیری"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p21_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Matchless Desi Treatment for Complications After Childbirth!",
+          "title_ur": "زچگی کے بعد پیچیدگیوں کا لاجواب دیسی علاج!",
+          "title_roman_ur": "Zachgi Ke Baad Pechidgiyon Ka Lajawab Desi Ilaj!",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "childbirth",
+            "ajwain",
+            "gur",
+            "dry_ginger",
+            "ghee",
+            "arq",
+            "nimkol",
+            "loose_motions",
+            "mustard_seeds",
+            "surah_saffat",
+            "worms",
+            "constipation",
+            "snakes"
+          ],
+          "summary_en": "Ajwain, gur and dry ginger fried in ghee for a week after birth, home-made rehydration water, and mustard seeds with \"Salamun ala Nuhin\" 40 times.",
+          "body_en": "Respected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! The tips and wazaif I am writing today through Ubqari are ones by virtue of which I found healing by Allah's grace and kindness. You too be sure to try them; Allah willing there will be benefit.\n\n### A matchless recipe for women\nAfter childbirth suitable food and care are very necessary for restoring women's health. My mother told me this tip; she has tried it again and again. If after the birth of the child the woman eats this recipe at breakfast for one week, all the problems after childbirth, such as weakness, tiredness and back pain, will be solved.\n\n**Huwash-Shafi, recipe:** ajwain, gur and dry ginger. Grind them, take one spoon of each and fry all these ingredients in desi ghee as needed. Eat it when cold. Besides this, by drinking the four arqs (fennel, mint, ajwain, rose) after childbirth the belly and weight do not increase. Whatever water the woman drinks through the day, she should put a little ajwain in it, boil it, and keep drinking that water the whole day.\n\n### Prepare healing nimkol at home\nFor stomach ache I make nimkol (rehydration water) at home myself. However upset the stomach may be, it becomes right. In a glass of water put half a spoon of sugar and one pinch of salt, and drink it from time to time; stomach ache and motions will become right.\n\n### Healing seeds of mustard\nHazrat Ji! Some months ago you had us do the practice with mustard seeds, in which one has to hold the breath and read \"Salamun ala Nuhin fil-alamin\" on mustard seeds. When the breath begins to break, take a breath and read again; in this same order this verse is to be read forty times in all. I did this practice. Many problems were solved by it. Poisonous creatures, snakes and scorpions used to come out in the house; they too ended. Besides this, the bodily benefit I had is that worms of my bowels used to trouble me very much. I had them treated too, but there was temporary benefit and then the worms would begin to bite again. Praise be to Allah, since I did this practice the worms have not troubled me, nor have I taken any medicine after it. One day after this practice there was much pain in my belly and it felt as if some road of the constipation of the belly had opened. Praise be to Allah, now my constipation too has become right without any tip or medicine.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah As-Saffat 37:79, 40 times on mustard seeds, holding the breath",
+              "arabic": "سَلٰمٌ عَلٰی نُوْحٍ فِی الْعٰلَمِیْنَ",
+              "transliteration": "Salāmun ‘alā Nūḥin fil-‘ālamīn",
+              "translation_en": "Peace be upon Nuh among all the worlds."
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "mag_page": 22,
+      "page_type": "content",
+      "margin_notes": [
+        "Header (5): Do you want to stand with Ubqari? Then write your medical and spiritual experiences and send them to the address of the office of Monthly Ubqari, Lahore.",
+        "Footer: If you want a life of honour, wealth and well-being do not lose this chance at all; the one who spends Ramadan at Tasbeeh Khana will never see decline of honour and wealth in life, Allah willing. (Excellent arrangements for sehri and iftar.)",
+        "Boxed note: The good of hundreds of thousands by one tip: Readers! If you have tried or heard of any tip, spiritual or medical, for a disease of animals or crops, or have plants at home, or keep birds or any pet animal at home, be sure to send your tested tips. Write the name of the disease and the medicine clearly so that others too can recognise it easily. By one small tip of yours hundreds of thousands will benefit, which will be a continuing charity for you until the Day of Resurrection. Do not be neglectful in this."
+      ],
+      "ads_skipped": [
+        "Ubqari Fishari tablets",
+        "Ubqari Janwar Shifa (for animals)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p22_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Solution to Impossible Problems Hidden in Moonlight (Rumi's Experiences, Part 73)",
+          "title_ur": "چاند کی روشنی میں پوشیدہ ناممکن مسائل کا حل (تجربات رومی، قسط نمبر 73)",
+          "title_roman_ur": "Chand Ki Roshni Mein Posheeda Na-Mumkin Masail Ka Hal (Tajurbaat-e-Rumi, Qist 73)",
+          "author": "Rumi Ahmadpuri",
+          "category": "wazifa",
+          "tags": [
+            "moon",
+            "ayyam_e_beez",
+            "surah_shams",
+            "fasting",
+            "calendar",
+            "blockage",
+            "livelihood"
+          ],
+          "summary_en": "On the three white nights, looking continuously at the full moon, read Surah Ash-Shams eleven times.",
+          "body_en": "Readers, Assalam-o-Alaikum! A question arises: why did the Lord Almighty, through our master ﷺ, choose the moon for dates and the calendar of the coming Ummah?\n\nMany people ask this question: the sun and other stars were present, but was it only the moon that could carry out this duty? From the beginning the moon is taken as a sign of peace. Even before the time of the Messenger of Allah ﷺ it was counted a seal and mark of peace; and when the Master of both worlds ﷺ chose the moon for the calendar, historians write that because Islam is the religion of peace the moon was chosen. Because of the moon's pull the waves of the sea are affected. The wise write that on the 13th, 14th and 15th dates of the moon in particular, just as because of the moon the waves of the seas surge, so the hearts of people surge too, and crimes and sins increase. This is why among nafl fasts there is virtue in the fasts of the white days (Ayyam-e-Beez), which the Prophet ﷺ took care to keep in his blessed life. The fast stops sins. In the Shariah there are virtues of fasting in these days. The moon is the sign of night having come. If the moon did not appear over the globe many regions of the world could not know whether night has come or not, because in those regions of Russia and Europe the sun does not set for up to 6 months, by which it is hard to fix day and night. The moon is present everywhere and the sun is not present everywhere. In the world there are also many regions where in some the sun does not rise for 6 months and in some for several months, by which the sun's calendar stops; but contrary to this the moon comes out at its fixed time.\n\n### A new and unique world of secrets\nI am writing a tested practice of the moon, by which a ray of hope is seen even in problems that are not being solved. Whoever is tired of endless problems, is tangled in quarrels at every moment, has been broken by the blockage of provision, and by bearing losses has ended from within and become hopeless: let that person do this practice with certainty and see its wonder with their own eyes in a few months. When the moon becomes completely round, in those days, looking continuously at the moon, read Surah Ash-Shams 11 times, and until it is read keep the practice going and do not pause. Do this practice 3 days in the month, that is, on the nights of the white days. Then when you look continuously at the moon, by only looking a new world of secrets will open within you. Allah willing the command of the Lord will prevail and problems will be solved in a snap of the fingers. Just try it and see, and then write to Monthly Ubqari.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p22_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Increase the Sweetness of Fruit, Try a Desi Recipe",
+          "title_ur": "پھلوں کی مٹھاس بڑھائیں، دیسی نسخہ آزمائیں",
+          "title_roman_ur": "Phalon Ki Mithas Barhayein, Desi Nuskha Aazmayein",
+          "author": "A., Lahore",
+          "category": "veterinary_remedy",
+          "tags": [
+            "farming",
+            "crops",
+            "wudu_water",
+            "cow",
+            "buffalo",
+            "goat",
+            "placenta",
+            "mango_leaves"
+          ],
+          "summary_en": "Making wudu at the tube well so its water reaches the crops, and mango leaves for an animal that has not passed the afterbirth.",
+          "body_en": "In the economy of any farming country the farmer has the place of the backbone. Waving crops in the fields are not only a sign of the country's self-sufficiency but the fruit of the farmer's toil by night and day, which he carries out silently for economic strength. To gather the blessing Allah Pak has put in land and cattle, it is necessary to have the right knowledge and experience. I am writing some precious experiences as an offering to the sincere people joined to Ubqari. I am fully certain that, Allah willing, farmers and cattle keepers will gain immense benefit from them.\n\n### Good produce, the crop will not be spoiled\nIf the water of wudu is put on plants or crops, the crop will not be spoiled and there is good produce. Such farmer brothers as complain of damage or shortage in the crop should take care to do this. It is entirely safe and useful for the growth of the crop. Its easy method is: make wudu at the tube well whose water goes to the crops, so that that very water goes and reaches the crops. Allah willing the crop will be splendid.\n\n### The afterbirth stuck! A danger to the animal's health\nIf a cow, buffalo or goat does not pass the afterbirth after giving birth, feed it mango leaves. Within a few days it will throw out the afterbirth. A cow or buffalo should generally drop the afterbirth within 3 to 8 hours after giving birth, because if it does not come out within 12 to 24 hours it can become a cause of deadly infection or barrenness for the animal.\n\n[Translator's note: if the afterbirth has not come out in 24 hours call a vet the same day.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Afterbirth (placenta)",
+              "roman_ur": "Jair",
+              "urdu": "جیر"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p22_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Sure End to All Household Tangles",
+          "title_ur": "تمام گھریلو اُلجھنوں کا یقینی خاتمہ",
+          "title_roman_ur": "Tamam Gharelu Uljhanon Ka Yaqeeni Khatma",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "rohani_manzil",
+            "bhurban_murree",
+            "ya_fattah",
+            "salat_ul_tasbeeh",
+            "household_problems"
+          ],
+          "summary_en": "\"Ya Fattah\" one and a quarter lakh times, and Salat-ul-Tasbeeh, during a stay at Rohani Manzil, Bhurban, Murree.",
+          "body_en": "At Rohani Manzil, Bhurban, Murree, strongly picturing your purpose, worry, magic and jinn, household tangles, business blockages, job, childlessness, the straying of children, or whatever other worry or difficulty there is, read \"Ya Fattah\" one and a quarter lakh times through the whole day, with or without wudu (women in every state). Read one round of one and a quarter lakh of this wazifa, or three, five, seven, eleven or however many. Besides this read Salat-ul-Tasbeeh. At Rohani Manzil, Bhurban, Murree, stay for one day, 3 days, 5 days, 7 days, 11 days, 21 days, 41 days or 70 days and do the practices above. Your every purpose and every wish will be fulfilled, and worries and problems like magic and jinn will be solved, Allah willing.",
+          "arabic_blocks": [
+            {
+              "type": "asma_ul_husna",
+              "reference": "One and a quarter lakh times, once or an odd number of rounds",
+              "arabic": "یَا فَتَّاحُ",
+              "transliteration": "Yā Fattāḥu",
+              "translation_en": "O Opener"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "mag_page": 23,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Powerful milk: while pouring one glass in a stream into another empty glass read \"Ya Shakooru\" 40 times; it will be milk with more strength than even 5 kilos of milk.",
+        "Footer: If you have been drowned for years under the burden of debt and no way of paying is seen, spend Ramadan at Tasbeeh Khana, after which you will never be in debt. (Excellent arrangements for sehri and iftar.)",
+        "Boxed note: Only for those who wish to meet Sheikh-ul-Wazaif: yes, it is possible! Send your name with city, complete address (district, tehsil, province), mobile numbers (at least three) and details of your post, profession and business by WhatsApp or message to the number printed on the page. It is quite possible that Sheikh-ul-Wazaif comes to your city and calls you for a meeting, or comes to your house to make dua."
+      ],
+      "ads_skipped": [
+        "Ubqari Sattar Shifayein"
+      ],
+      "entries": [
+        {
+          "entry_id": "p23_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Powerful Milk: Ya Shakooru",
+          "title_ur": "طاقتور دودھ: یَا شَكُوْرُ",
+          "title_roman_ur": "Taqatwar Doodh: Ya Shakooru",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "milk",
+            "strength",
+            "ya_shakoor"
+          ],
+          "summary_en": "Forty times while pouring milk in a stream from glass to glass.",
+          "body_en": "While pouring one glass in a stream into another empty glass read \"Ya Shakooru\" 40 times. It will be milk with more strength than even 5 kilos of milk.",
+          "arabic_blocks": [
+            {
+              "type": "asma_ul_husna",
+              "reference": "40 times while pouring",
+              "arabic": "یَا شَكُوْرُ",
+              "transliteration": "Yā Shakūru",
+              "translation_en": "O Most Appreciative"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p23_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Sweet Toffee of Youth, Beauty and Full Strength",
+          "title_ur": "جوانی، خوبصورتی اور بھرپور طاقت کی میٹھی ٹافی",
+          "title_roman_ur": "Jawani, Khoobsurti Aur Bharpoor Taqat Ki Meethi Toffee",
+          "author": "Rukhsana Aurangzeb, Peshawar",
+          "category": "herbal_remedy",
+          "tags": [
+            "gur",
+            "digestion",
+            "gas",
+            "bloating",
+            "grandfather",
+            "long_life",
+            "jinn",
+            "cats"
+          ],
+          "summary_en": "A toffee-sized piece of gur after every meal, with memories of a grandfather who never needed a doctor.",
+          "body_en": "Respected Hazrat Hakim Sahib, Assalam-o-Alaikum! You have several times told in the Ubqari magazine the benefits of eating a toffee-sized piece of gur after a meal. I had seen this habit in the elders of my house but did not know the benefits. After hearing it from you I tried it and found many benefits. I had trouble of gas; after a meal my belly swelled up, that is, it filled with a kind of wind, and there was pain and trouble in the belly. I began to eat a toffee-sized piece of gur after a meal and I became well. Three or four people had this trouble of stomach diseases, gas and wind in particular. I told them all and they became completely well. They say, \"Now it is our habit that after every meal we surely eat gur.\"\n\n### The secret of my father's tall height and red and white face\nI have seen my father, that from the beginning he was sure to eat gur after every meal. I always saw his face red and white; his long red ears in particular, as if blood were flowing from the ears. A strong, powerful body and tall height; I always saw him healthy. In spite of old age his stomach was so healthy that he eats everything. Besides this, I had seen my respected grandfather: tall and very healthy, and by healthy is not meant fat but strong. His face was so red and white that, mashaAllah, it seemed full of blood. Noor was plain on his face. He was a hakim. Among desi foods he used gur very much. He was extremely honoured and pious. In the time when people travelled for Hajj by camel, it is heard that respected grandfather performed that Hajj. There was a big tray made of wood. In it was a large china bowl which we Pathans call a kasa. In it was a simple gravy of soft meat, or vegetable, and bread baked in the tandoor of the house. In a small plate, that is a saucer, was salt, and in one ground black pepper. Grandmother used to bring it to grandfather's room. There was no water vessel in it; that is, he drank water very long after the meal. After the dua of the meal he would taste a little salt with his finger, then soften the bread in the gravy and first put it out for the cats. Respected grandfather would first give to them and then begin to eat himself.\n\nLater we came to know; respected father told us that these were not cats in Baba's room but were all jinn. The children of the jinn who used to cry, our elder used to blow on them and teach them the Quran, but he did not tell his secrets to anyone. He too kept medical secrets buried in his breast and took them to the grave, so much so that he did not tell any one of his three sons.\n\n### The foundation of grandfather's long and healthy life\nI come back to my subject. When grandfather had eaten he always cleaned the plate with a morsel and ate it. He would rub those same hands on his face and make dua, and then at the end he was sure to eat gur. Because of gur grandfather's health was always right until the last. He was not ill until his last breath; mashaAllah he had a very long life. Yet his whole life he did not go to a doctor or hospital, so much so that he did not even take medicine for a headache. At every moment zikr, recitation and prayer; he was very pious. May Allah Pak grant him Jannat-ul-Firdaus, ameen. Sheikh-ul-Wazaif Sahib, I am extremely thankful to you, because only after hearing from you the benefits of gur did I learn the secret of grandfather's and father's use of gur after meals, after which I included it in my regular habits.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p23_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Magical Recipe Present in the Kitchen for Diseases of the Lungs",
+          "title_ur": "پھیپھڑوں کی بیماریوں کا کچن میں موجود جادوئی نسخہ",
+          "title_roman_ur": "Phephron Ki Bimariyon Ka Kitchen Mein Maujood Jadui Nuskha",
+          "author": "Name not clearly legible",
+          "category": "herbal_remedy",
+          "tags": [
+            "lungs",
+            "cough",
+            "phlegm",
+            "cold",
+            "back_pain",
+            "honey",
+            "ajwain",
+            "black_pepper",
+            "paan_root",
+            "liquorice"
+          ],
+          "summary_en": "Honey with ajwain, black pepper, betel root and liquorice, one to two spoons at bedtime with no water afterwards.",
+          "body_en": "Respected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! May the Generous Allah keep your grace going until the Day of Resurrection! Ameen! Because of Ubqari Allah Almighty showed great kindness; from the wazaif and tips published in it there was much benefit. Today, in the service of readers, I am writing the experience of such a recipe as I found beneficial every time I tried it.\n\n4 years ago I read in the Ubqari magazine a tested tip for treating disease of the lungs, phlegm, catarrh, cold and back pain. In our house two women had back pain. My own lungs were affected because of pneumonia, and the children of a relative had a complaint of cold, flu and cough. By this tip, mashaAllah, the whole house found healing. Now in the neighbourhood too, if someone comes and says that the cough does not get well in any way, then on the very first day of using this recipe there is 80 per cent relief by Allah's grace and kindness.\n\nLast week a relative of ours came to the house. They had had a cough for quite a long time. They said, \"I have taken medicine from many places but there is no relief.\" I said, \"I have Ubqari's recipe.\" They said, \"Give me just that.\" I said, \"At bedtime at night eat a dose of one spoon with tea; after this do not drink water.\" The next day they came to the house, smiled and said, \"I slept the whole night in peace; in the morning, praise be to Allah, I also did my recitation; I felt much relief.\" On the second day I gave them the same recipe again. MashaAllah, on the third day there was no need at all to use the recipe and they were completely well. To whomever I gave this recipe, by Allah's kindness there is benefit from the very first dose.\n\n### Huwash-Shafi, recipe\n- Honey: 500 grams\n- Desi ajwain: 50 grams\n- Black pepper: 50 grams\n- Root of paan: 50 grams\n- Ground liquorice powder: 20 grams\n\nMake all the things into a very fine powder, add honey and mix well. Use one to two spoons at bedtime at night.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Betel root (galangal)",
+              "roman_ur": "Paan ki jarr",
+              "urdu": "پان کی جڑ"
+            },
+            {
+              "term_en": "Liquorice",
+              "roman_ur": "Mulethi",
+              "urdu": "ملٹھی"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

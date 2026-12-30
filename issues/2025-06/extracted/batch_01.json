@@ -1,0 +1,244 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip: The final solution of impossible problems and difficulties: spend the first ten nights of Zil-Hajj with Sheikh-ul-Wazaif and find all wishes, daily at 8 at night on Ubqari social media.",
+        "Bottom strip: Beware! People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Sharbat Elaichi (cardamom drink)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #229 (June 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 229 جون 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, June 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "june_2025",
+            "zil_hajj",
+            "muharram",
+            "aulia_e_jinnat",
+            "dhooni"
+          ],
+          "summary_en": "Front cover of the June 2025 issue, with its twelve headline articles and the second naqsh of the saints among the jinn for burning in the house.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 229. June 2025, Zil-Hajj 1446 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### The second naqsh: the smoke (dhooni) granted by the saints among the jinn\nA special gift to the Ubqari magazine (on page 42 of this same issue). Only separate the naqsh from the magazine and burn it in the house! For driving out poverty, illness, household quarrels, doubts, whisperings and ill omen from the house, coming down from generation to generation; for the helpless, the powerless and the compelled, those bitten by magic, harassed by jinn and eaten by the evil eye.\n\n### On the cover\n- Economic hardship ended! The meat of the sacrifice made us rich\n- An army of spiritual creatures wiped out the worst magic\n- The cruelty of a merciless chaudhry and the curse of a disabled man! Generations were ruined\n- A tried recipe for asthma, allergy and manly strength! Astonishing results\n- The magic clay pot! Certain healing from liver, stomach and incurable illnesses\n- The madness of making jinn obedient! The result, a death of warning\n- Sugar controlled by ginger and mint! Tried by countless people\n- He was famous as unfit, and found such success that all were astonished\n- Try this recipe on an empty stomach and find son after son!\n- The precious treasure found from the pyramids of Egypt, you too take it!\n- If children are caught by the evil eye be sure to do this practice\n- Dance, song and music arranged, and then divorce\n\n### Announcements\n- **9 and 10 Muharram al-Haram:** in the accepted hours come to Tasbeeh Khana Lahore to gain destiny, fortune and luck.\n- **The dam (blowing) of the Ism-e-Azam:** 9 and 10 Muharram al-Haram 2025 after the Fajr prayer, Tasbeeh Khana Lahore.\n- **Sheikh-ul-Wazaif's coming to Karachi:** Sunday 28 December 2025, 1 pm (Gosha Durood o Salam).",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: An antidote of poison: if a poisonous animal bites, cut a colocynth (kor tumma), mix mustard oil in it and apply on the affected place; the effect of the poison will end. (Reference: Ubqari volume 11.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them.",
+        "Box: Ubqari Group of Media: the monthly Ubqari, the Ubqari web channel and the newspaper Crime Post. To subscribe to the YouTube channel scan the QR code on the page, or open this link: https://www.youtube.com/UbqariTasbeehKhana"
+      ],
+      "ads_skipped": [
+        "Ubqari Aini Surma (coming soon); Ubqari Crangbeen; Ubqari Herbal Shampoo; Ubqari Thandak Powder; Ubqari Jaraseem Shifa Soap; Ubqari Talbeena"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Colocynth and Mustard Oil on a Poisonous Bite",
+          "title_ur": "زہر کا تریاق",
+          "title_roman_ur": "Zehar Ka Tiryaq",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "poison",
+            "bite",
+            "colocynth",
+            "kor_tumma",
+            "mustard_oil"
+          ],
+          "summary_en": "A margin remedy: a cut colocynth with mustard oil on the place of a poisonous bite.",
+          "body_en": "If a poisonous animal bites, cut a colocynth (kor tumma), mix mustard oil in it and apply on the affected place; the effect of the poison will end. (Reference: Ubqari volume 11.)\n\n[Translator's note: a snake or scorpion bite is an emergency. Keep the person still and go to a hospital that has antivenom.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Colocynth (bitter apple)",
+              "roman_ur": "Kor tumma",
+              "urdu": "کوڑ تمہ"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, June 2025",
+          "title_ur": "فہرست مضامین، جون 2025",
+          "title_roman_ur": "Fehrist-e-Mazameen, June 2025",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "june_2025"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 19, number 12. June 2025, Zil-Hajj 1446 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: The experienced who test glances! (Hal-e-Dil)\n- 4: The secret of progress in business! Only read this Name\n- 5: Know how attentions, favour and blessings are found\n- 6: Why are the children of the modern age alone and worried?\n- 7: Joined hands before the Quran! The doors of fortune opened\n- 8: Useful ways of increasing the abilities of the brain\n- 9: Skills for staying peaceful and healthy in the season of heat\n- 10: Become wealthy overnight! The special practice of Eid-ul-Adha\n- 11: Healing wazaif of Hazrat Ahmad bin Asim Antaki\n- 12: The fruit of Swat, a delicious treatment of countless illnesses!\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: Make the eyes beautiful and attractive!\n- 15: The extreme of a life full of filth\n- 16: An accepted plea for kindness and grace in the hour of trial\n- 17: Dance, song and music arranged, and then divorce\n- 20: Darkness and difficulties ended by luminous practices\n- 21: Put a lock on the enemy's plot\n- 22: Which tree is healthy to eat? Know\n- 23: A tried recipe for asthma, allergy and manly strength!\n- 24: The magic clay pot! Certain healing from liver, stomach and incurable illnesses\n- 25: The spiritual smoke of the saints among the jinn! Obstacles and failures burn to ash\n- 26: Treatment of bitter and incurable diseases by sweet paan!\n- 27: A son living in Britain is earning crores, but how? Know\n- 28: The madness of making jinn obedient! The result, a death of warning\n- 29: The cruelty of a merciless chaudhry and the curse of a disabled man! Generations were ruined\n- 34: The precious treasure found from the pyramids of Egypt, you too take it!\n- 38: Come, let us make you a perfect amil!\n- 39: The Born Friend of the Jinn (serial)\n- 41: The sadqa of the month of June\n- 42: The special naqsh granted by the saints among the jinn\n- 43: Home exercises for finding a strong and powerful body\n- 44: Ways of making the meat of the sacrifice healthy and delicious\n- 45: Practices for plenty of provision in the house\n- 46: The useful experiences of a doctor from Canada!\n- 47: The old tree, the shadow of jinn and the illness that does not end\n- 48: Children became the torment of life! For God's sake save me\n- 50: Those who earned crores longed for a roti!\n- 54: Long prostrations, long duas and a king of generosity!\n- 55: Dreams, and the clear interpretation of Sheikh-ul-Wazaif\n- 58: The frightening house of London! An unforgettable event\n- 60: There was not even the thought of such ease and successful life\n- 63: Freedom from barrenness by fenugreek seed!\n- 65: By the blessed practice of the golden lattices all deprivations ended\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints: 0343-8710009\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): A Truck of Goods for South Punjab",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن: جنوبی پنجاب میں ضروریات زندگی کے سامان سے بھرا ٹرک تقسیم",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation: Janoobi Punjab Mein Zarooriyat-e-Zindagi Ke Saman Se Bhara Truck Taqseem",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "foundation",
+            "charity",
+            "taunsa_sharif",
+            "dera_ghazi_khan",
+            "langar",
+            "cold_drink",
+            "qurbani"
+          ],
+          "summary_en": "A truck of clothes, bedding and food given out in Taunsa Sharif, cold drinks and langar in the summer heat, and thanks for shares in the collective sacrifice.",
+          "body_en": "Under the Ubqari Khidmat-e-Khalq Foundation, last month a truck filled with the goods needed for life was given out among the deserving and those who hide their need in Taunsa Sharif, Dera Ghazi Khan, a city of South Punjab. In it clothes, bedding, food and drink, and things useful in daily life were given out. People praised this effort of Ubqari very much; the sorrowful, worried, ruined and self-respecting poor expressed duas and good wishes for the Ubqari Khidmat-e-Khalq Foundation.\n\n### Coolness and comfort in the burning and scorching heat\nIn scorching heat and severe sun, thousands of travellers, passers-by, labourers and self-respecting poor passing Qurtaba Chowk, main Ferozepur Road, are being given a cold sweet drink without a break, and in the langar the best and healthy food.\n\n### Thanks for the trust in Ubqari!\nLike every year, this time too on the occasion of Eid-ul-Adha countless sincere friends from the whole world took part eagerly in the Ubqari waqf collective sacrifice. Ubqari will carry this trust of yours to the truly deserving, the detail of which, Allah willing, will be published next month in the Ubqari magazine.\n\n### Come, you too become the support of the unsupported!\nThe way in which the foundation has served suffering humanity without distinction of colour and race in the following fields is its own example: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Honour and rank: if you wish people well they will hold you their chief; if you speak the truth and keep sincerity in intention and deed too, you will be counted a true man.",
+        "Boxed note: Only for those who wish to meet Sheikh-ul-Wazaif! Yes, it is possible! Send now by WhatsApp or message your name with city and full address (district, tehsil, province), mobile numbers (at least three), and your post, profession and business in detail, to the number printed on the page. It is quite possible that Sheikh-ul-Wazaif may come to your city and call you for a meeting, or come to your house for dua. Do not waste this golden chance.",
+        "Footer: On 9 and 10 Muharram magnificent gatherings will be held at Tasbeeh Khana; accepted wazaif and practices will be done for gaining a splendid life, of whose acceptance there is no doubt. (There will be a wide arrangement of langar.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Dilan Syrup (old name Dil Shifa)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "An Unseen Voice About the Burial Place of Siddiq-e-Akbar (RA)!",
+          "title_ur": "صدیق اکبرؓ کے مدفن کے بارے میں غیبی آواز!",
+          "title_roman_ur": "Siddiq-e-Akbar (RA) Ke Madfan Ke Bare Mein Ghaibi Awaz!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_abu_bakr",
+            "hazrat_aisha",
+            "burial",
+            "rauza",
+            "unseen_voice",
+            "dream"
+          ],
+          "summary_en": "While the Companions differed over where to bury Hazrat Abu Bakr (RA), a voice was heard: join the beloved with the beloved.",
+          "body_en": "Hazrat Aisha Siddiqa (may Allah Almighty be pleased with her) says that after the passing of the Commander of the Faithful Hazrat Abu Bakr (RA) a difference arose among the noble Companions (RA), where should he be buried? Some people said that he should be buried in the graveyard of the noble martyrs, and some wanted his blessed grave to be made in Jannat-ul-Baqi; but my heart's wish was just this, that he should be laid in the earth in this very chamber of mine in which is the luminous grave of the Noble Prophet ﷺ. This talk was going on when suddenly sleep overcame me, and in a dream I heard this voice, that a speaker is saying: join the beloved with the beloved. Having woken from the dream I spoke of this voice to the people, and many people said, we too have heard this voice, and within the Prophet's Mosque this voice came into the ears of many people. After this all the noble Companions (RA) agreed that his pure grave should be made within the Rauza of Madinah. In this way he was buried beside the Noble Prophet ﷺ and was honoured with the special nearness of his beloved. (Shawahid-un-Nubuwwah, page 150)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Companion of the Messenger ﷺ More Daring Than 40 Men",
+          "title_ur": "40 آدمیوں سے بڑھ کر جانباز صحابی رسول ﷺ",
+          "title_roman_ur": "40 Aadmiyon Se Barh Kar Janbaz Sahabi-e-Rasool ﷺ",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_ali",
+            "khaybar",
+            "door",
+            "shield",
+            "karamat"
+          ],
+          "summary_en": "At Khaybar Hazrat Ali (RA) used a leaf of the fort's gate as a shield; forty men together could not lift it afterwards.",
+          "body_en": "Whoever becomes Allah's, Allah becomes theirs; with them is Allah's special help. In the battle of Khaybar, when a fierce battle began to take place, the shield of Hazrat Ali (RA) was cut and fell. In the ardour of jihad he (RA) went forward, tore up the gate of the fort of Khaybar, and making one leaf of it a shield stopped the enemies' swords on it. This leaf was so heavy that at the end of the battle even forty men together could not lift it. (Karamat-e-Sahaba (RA))",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Experienced Who Test Glances!",
+          "title_ur": "حال دل: نظریں پرکھنے والے تجربہ کار!",
+          "title_roman_ur": "Hal-e-Dil: Nazrein Parakhne Wale Tajurba Kaar!",
+          "author": "From the Editor's Pen",
+          "category": "editorial",
+          "tags": [
+            "hal_e_dil",
+            "travel",
+            "moderation",
+            "health",
+            "thrift",
+            "contentment",
+            "caution"
+          ],
+          "summary_en": "What travel teaches: knowledge, a moderate temper, health, thrift, and the skill of judging people by their glance, walk and speech.",
+          "body_en": "*What I saw, heard and thought*\n\nLife has passed in journeys, and continuous journey upon journey; a person learns only by travel. Come, today I present in your service what I have learnt from travel.\n\n### The special temper of those who travel\nWhoever travels, first of all their information increases and their information becomes wide; because one is study and one is observation. Study is of one person's book; surely it gives benefit; but observation, which is founded on facts, is far more beneficial than it. Study is a thing heard, observation is a thing seen. One who travels often becomes of moderate temper; from their temper the severity of sect, colour, race, province, language and region ends. The reason is that they have to deal with person after person, they have to meet each single person, and every person meets them with their own temper and nature. Here within them a power of endurance goes on growing in an unfelt way.\n\n### The words of an old experienced person\nOne old and experienced person told me: those people who travel, whichever field of life they belong to, are often of moderate temper, cool nature and peace-loving; and opposite to this, those who are shut up and confined in one life of their own, whose morning and evening pass in the same place, are severe, bitter and very narrow in view. There are very few who stay shut up in their life and yet in whose life moderation and coolness are born.\n\n### A means of freedom from incurable illnesses\nTravel is a means of health. The climate of a person who is a traveller changes. Before, a patient who was very seriously affected was made to travel to change the climate. By travel food, climate, new faces, new dialects and new languages are found, and this travel is very much the best for human life. In the time of the English, centres of recovery for patients of TB used to be made very far away and in the mountains, so that people travelling from far might reach there; where making them travel was the aim, there the healthy climate too gave them benefit.\n\n### Extravagance, thrift, contentment and caution\nA traveller often keeps from extravagance; there are very few who become spendthrift. I have often seen travellers keeping from extravagance, because travel asks for wealth and money at every step, and even if a person is extravagant, how long can they be so? Not at all; and thus the traveller keeps from extravagance. Within them thrift, contentment and caution are born.\n\n### The experienced who test clean and unclean glances\nA traveller is very cautious too, because in life they have to deal with number one and number two people, that is, every good and bad person. Among them are such people too whose glance is clean, and such too whose glances are unclean, whose eye is on wealth and life, whose eye is on honour. The traveller by their experiences tests these three things: glances, ways of walking and words. What is their walk? What are their words? And what is their glance?\n\nI have seen those people who often stay in travel very cautious, because in life they have seen much rise and fall, ups and downs; for this reason they always stay cautious.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

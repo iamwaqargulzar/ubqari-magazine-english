@@ -1,0 +1,269 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip: For the cutting of magic, jinn, evil spirits, the evil eye and blockages, have a spiritual operation for spiritual and physical illnesses done by Sheikh-ul-Wazaif before your eyes, on Thursday during the spiritual gathering, Tasbeeh Khana Lahore.",
+        "Right strip: Under the Ubqari Khidmat-e-Khalq Foundation, booking has begun for collective sacrifice on Eid al-Adha. Contact 0343-8710009, 0321-1118497.",
+        "Bottom strip: Beware. People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Afza drink",
+        "Camel bone tasbeeh and lockets"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #239 (April 2026)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 239 اپریل 2026",
+          "title_roman_ur": "Mahnama Ubqari Lahore, April 2026",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "april_2026"
+          ],
+          "summary_en": "Front cover of the April 2026 issue, with its eleven headline articles and the eleven-Thursday practice against black afflictions.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 239. April 2026, Shawwal / Dhul Qadah 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- From a life full of fashion, adornment and sins, a journey to the spiritual world\n- An unbelievable experience of camel bone! The magic was shattered to pieces\n- A recipe full of wisdom! Treatment of throat problems without taking medicine\n- Sticks, punches, shoves and slaps were routine! But what happened suddenly?\n- An old lady's successful tip! Healthy for 30 years\n- Knacks that make the life partner mad with love!\n- A body light as a flower and a unique formula for beauty\n- The sigh of a thirsty elder! A cheerful village became a sign of warning\n- Strength like steel! A sure and cheap cure for lack of blood\n- The daughter's fortune shone! Marriage into a prosperous home\n- A young Saudi's experience that turns a beggar into a rich man!\n\n### Announcements\nThe Ism-e-Azam blowing (dam) is on 3 May 2026 after Fajr prayer at Tasbeeh Khana Lahore.\n\nA treatment for every black affliction, illness and black thing: \"Kaali Dunya, Kaalay Log, Kaalay Rog!\" (Black World, Black People, Black Diseases). The practice begins on 9 April 2026 at Tasbeeh Khana Lahore. Details on page 19.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Right margin: Meeting Sheikh-ul-Wazaif. The only number for a token to meet Sheikh-ul-Wazaif and for information about meetings is 0322-4688313.",
+        "Left margin: Complete solution for bad breath: keeping a few seeds of kalonji in the mouth ends bad breath. (Reference: Ubqari volume 11.) To gain secrets even more astonishing than this, read the old files of Ubqari and gift them."
+      ],
+      "ads_skipped": [
+        "Ubqari Herbal Shampoo",
+        "Ubqari Stomach Ulcer Course",
+        "Ubqari Tan Chust Tonic",
+        "Ubqari Thandak Powder",
+        "Ubqari Foladi Tonic (old name Fitness Folad Tonic)",
+        "Ubqari Rose Water with Glycerin",
+        "Ubqari Group of Media (monthly Ubqari, web channel, Crime Post newspaper)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Kalonji for Bad Breath",
+          "title_ur": "منہ کی بدبو کا مکمل حل: کلونجی",
+          "title_roman_ur": "Munh Ki Badbu Ka Mukammal Hal: Kalonji",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "bad_breath",
+            "kalonji",
+            "mouth"
+          ],
+          "summary_en": "A few kalonji seeds kept in the mouth to end bad breath.",
+          "body_en": "Keeping a few seeds of kalonji in the mouth ends bad breath. (Reference: Ubqari volume 11.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Nigella seeds",
+              "roman_ur": "Kalonji",
+              "urdu": "کلونجی"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Imprint and Table of Contents, April 2026",
+          "title_ur": "فہرست مضامین، اپریل 2026",
+          "title_roman_ur": "Fehrist-e-Mazameen, April 2026",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "contents",
+            "imprint",
+            "contact",
+            "april_2026"
+          ],
+          "summary_en": "The magazine's imprint, editor, prices, contact numbers and the list of articles with page numbers.",
+          "body_en": "In memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob (may Allah have mercy on him) and Hakim Muhammad Ramzan Chughtai (may Allah have mercy on him).\n\n**Editor:** Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai, PhD (America). **Sons:** Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA centre of spirituality and a spokesman of peace; free of sectarianism and political prejudice.\n\nVolume 20, number 10. April 2026, Shawwal / Dhul Qadah 1447 Hijri. Price Rs. 50. Yearly membership by post Rs. 1,440; abroad US$ 64 a year.\n\n### Contents (magazine page numbers)\n- 3: The last and strange wish of a man condemned to hang! (Hal-e-Dil)\n- 4: Strength like steel! A sure and cheap cure for lack of blood\n- 5: The daughter's fortune shone! Marriage into a prosperous home\n- 6: Give the child the mobile for 2 hours daily\n- 7: The pot turned and someone threw the gold bangles into the house\n- 8: The decision to make the hardest life delightful\n- 9: Hear the voice of the heart! Stay healthy\n- 10: The practice in Dhul Qadah for becoming one whose prayers are accepted!\n- 11: Tested spiritual wazaif of Hazrat Ahmad bin al-Hawari (RA)\n- 12: Melon! Natural cleaning of the kidneys, protector of heart and liver\n- 13: Letters writhing and burning from magic, and the treatment\n- 14: Miraculous benefits of eating a raw egg on an empty stomach!\n- 15: From a life full of fashion, adornment and sins, a journey to the spiritual world\n- 16: A small illness that makes living impossible\n- 17: Knacks that make the life partner mad with love!\n- 20: You too gain the good fortune of Hajj! Only the first Kalima\n- 21: A clean, clear, attractive face with a salty tip\n- 22: Rumi's experiences\n- 23: Bathe the child with goat's milk!\n- 24: One tip! Five astonishing benefits!\n- 25: Close the fist; the work will be done as soon as you open it\n- 26: This girl is ill, divorce her!\n- 27: A weapon of the Throne for facing enemies, magic and envy\n- 28: Foreign benefits of desi ajwain! A lively, splendid stomach\n- 29: The sigh of a thirsty elder! A cheerful village became a sign of warning\n- 34: Qahwa of 5 grams of kachnar! Obesity a guest of a few days\n- 38: Those who wish for treasures of wealth must read this!\n- 39: The Born Friend of the Jinn (serial)\n- 41: The progress in business you wish for! Poverty and bad circumstances ended\n- 42: The knack of keeping the body's organs strong and active for life\n- 43: The charity of April\n- 44: Motia (jasmine)! Protector of the heart, guardian of the skin, peaceful sleep\n- 45: The solution to many problems such as mental weakness and toothache\n- 46: Make this halwa and eat it, and age will begin to grow less\n- 47: The affliction of childlessness ended by three days' practice\n- 48: An egotistic husband gave depression and disgrace as gifts!\n- 50: The spinning wheel turned: first the evil eye, then the blockage broke and the problem was solved\n- 54: A personality loved across religion, colour, race and nation\n- 55: Dreams and the clear interpretations of Sheikh-ul-Wazaif\n- 58: Those who want to be free of glasses, pay attention\n- 60: A wazifa! Successful operation of a diabetic's heart\n- 63: Blocked arteries of the heart opened without an operation\n- 64: A spacious house, blessed business, a rain of favours\n\nThe editor need not agree with the writer of an article.\n\n### Contact\n- Suggestions and complaints, only on these numbers: 0343-8710009, 0321-1118497\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- Medical and spiritual advice from Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Telephone hours: 9 in the morning to 6 in the evening, Pakistani time\n- Akabir Par Aitmad (for the proofs of Ubqari's wazaif): facebook /akabirparaitmad\n- Postal address: Office of Monthly Ubqari, Qurtaba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sunday.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77, printed at the head of the page",
+              "arabic": "عَبْقَرِیٍّ حِسَانٍ ۚ فَبِاَیِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān",
+              "translation_en": "...beautiful fine carpets. Then which of the favours of your Lord will you both deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "An End to Quarrels and Misfortune in the House: Five Reader Experiences",
+          "title_ur": "گھر سے جھگڑے اور نحوست کا خاتمہ",
+          "title_roman_ur": "Ghar Se Jhagray Aur Nahoosat Ka Khatma",
+          "author": "Mazhar, Lahore; Muzammil; Khadija Nazeer, Okara; Muhammad Sheraz, Lahore; Syed Zeeshan, Karachi",
+          "category": "reader_testimonial",
+          "tags": [
+            "distribution",
+            "quarrels",
+            "illness",
+            "jinn",
+            "livelihood",
+            "promotion"
+          ],
+          "summary_en": "Five readers on handing out copies of Ubqari every month: quarrels, a bowel illness, jinn, livelihood and a stalled promotion.",
+          "body_en": "**An end to quarrels and misfortune in the house:** Respected Hazrat Hakim Sahib, Assalam-o-Alaikum! There was much fighting, quarrelling and misfortune in my house. We began to distribute the Ubqari magazine every month. Quarrels and misfortune left the house and there was blessing and mercy. (Mazhar, Lahore)\n\n**Healing from a dangerous illness:** My elder brother had an illness of the bowels. No treatment made a difference to him; his state was getting worse day by day. With the intention of his healing we began to distribute the Ubqari magazine; his health is getting better. (Muzammil)\n\n**An end to magic and jinn:** Jinn were attacking our house. Seeing it in the Ubqari magazine we began wazaif and distributing the magazine every month. Since we began this practice the attacks of magic and jinn have ended. (Khadija Nazeer, Okara)\n\n**A rain of provision:** I had a problem of livelihood. I began many works and failed in all. I distributed the Ubqari magazine every month as I was able. Means of livelihood were made, it became an excellent source of income, and provision began to pour like rain. (Muhammad Sheraz, Lahore)\n\n**Promotion in rank:** I am a government employee and my promotion was stopped. On my wife's advice I distributed Ubqari magazines every month. In only a little time such an astonishing system was made that after many years I was appointed to a high post. (Syed Zeeshan, Karachi)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Honour and rank. Whoever seeks honour and rank should read Ya Maliku abundantly after every prayer with Durood Sharif first and last; Allah willing his rank and position will increase.",
+        "Footer: Such blows of low magic that have laid happiness waste and ruined life: stop despairing. Join the practice of \"Kaali Dunya, Kaalay Log, Kaalay Rog\" at Tasbeeh Khana on 9 April and gain freedom. (Excellent langar arrangements.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Majoon Murad"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ya Maliku for Honour and Rank",
+          "title_ur": "عزت و مرتبہ: یَا مَالِكُ",
+          "title_roman_ur": "Izzat o Martaba: Ya Maliku",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "ya_maliku",
+            "honour",
+            "rank"
+          ],
+          "summary_en": "A header tip: Ya Maliku read abundantly after every prayer for honour and rank.",
+          "body_en": "Whoever seeks honour and rank should read \"Ya Maliku\" abundantly after every prayer with Durood Sharif first and last. Allah willing his rank and position will increase.",
+          "arabic_blocks": [
+            {
+              "type": "asma_ul_husna",
+              "reference": "Abundantly after every prayer, with Durood Sharif first and last",
+              "arabic": "یَا مَالِكُ",
+              "transliteration": "Yā Māliku",
+              "translation_en": "O Owner, O Master"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Dua Through Hazrat Abbas (RA) and the End of the Drought",
+          "title_ur": "حضرت عباسؓ کے وسیلے سے دعا اور قحط سالی کا خاتمہ",
+          "title_roman_ur": "Hazrat Abbas Ke Waseelay Se Dua Aur Qahat Saali Ka Khatma",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_umar",
+            "hazrat_abbas",
+            "rain",
+            "drought",
+            "istisqa",
+            "wasila"
+          ],
+          "summary_en": "Hazrat Umar (RA) prays for rain through the Prophet's ﷺ uncle Hazrat Abbas (RA), and rain falls at once.",
+          "body_en": "When a severe famine fell in the time of Hazrat Umar's (RA) caliphate, and the Arab world was suffering from the calamity of drought, the Commander of the Faithful went out of Madinah to the open plain for the prayer for rain. In that full gathering, at the time of dua, he held the arm of Hazrat Abbas (RA) and prayed in this way: \"O Allah! Before, when we people suffered from famine, we used to pray for rain making Your Prophet ﷺ our means, and You used to give us rain. But today we pray making the uncle of Your Prophet ﷺ our means; so give us rain.\" At that very moment so much rain fell that people returned to their homes walking in water up to their knees, and in joy and devotion people began to kiss his blessed cloak, and some people began to pass their hands over his blessed body. (Dala'il an-Nubuwwah)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Crowd of Angels Around the Body of a Companion of the Prophet ﷺ!",
+          "title_ur": "صحابی رسول ﷺ کی میت کے گرد فرشتوں کا ہجوم!",
+          "title_roman_ur": "Sahabi-e-Rasool Ki Mayyat Ke Gird Farishton Ka Hujoom!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_saad_bin_muaz",
+            "angels",
+            "companions"
+          ],
+          "summary_en": "The Prophet ﷺ steps carefully through an empty tent because it is crowded with angels around Hazrat Saad bin Muaz (RA).",
+          "body_en": "It is related from Hazrat Salamah bin Aslam bin Harish (RA) that when the Prophet ﷺ came into the tent of Hazrat Saad bin Muaz (RA) no man was present there. Yet the Noble Prophet ﷺ went into the tent taking long steps, as if stepping over people, stayed a little while near his body and came out. I said: O Messenger of Allah! I saw that you entered the tent with long steps, stepping over, though no person was present in the tent. He ﷺ said: there was such a crowd of angels in the tent that there was no place to set a foot, so I set my feet down taking care to avoid the angels' wings. (Hujjatullah ala al-Alameen)",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e04",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Last and Strange Wish of a Man Condemned to Hang! (Hal-e-Dil)",
+          "title_ur": "پھانسی کے مجرم کی آخری اور عجب خواہش! (حالِ دل)",
+          "title_roman_ur": "Phansi Ke Mujrim Ki Aakhri Aur Ajab Khwahish! (Hal-e-Dil)",
+          "author": "From the editor's pen",
+          "category": "editorial",
+          "tags": [
+            "hal-e-dil",
+            "honesty",
+            "hard_work",
+            "children",
+            "upbringing",
+            "fraud"
+          ],
+          "summary_en": "The editor on the love of ease in the new generation: a young man's sudden car, and a thief who bit off his mother's ear at the gallows.",
+          "body_en": "**What I saw, heard and thought**\n\n### A fast-spreading disease of the modern age in the world\nIn the human body seventy per cent is matter that dissolves and thirty per cent is hard, that is, bones. Whichever way you incline your nature it inclines that way. One thing is always very important: if you take your nature towards striving, sacrifice and hard work, it is moulded to that; otherwise the love of ease goes on growing in the temperament. In the present age one disease is spreading very fast, especially in the new generation, and that is the love of ease: taking everything with extreme ease and not valuing it.\n\n### Sudden wealth! Earned by hard work or fraud\nA family comes to me. Their young son used to work somewhere. There he did some mischief in the dealings and caused a loss of lakhs. He brought a new car of a good model and stood it before his mother. The mother asked: son, where has this car come from? He said: I have a job, and with money earned from this same job I have bought this car. The mother was old and experienced. She said: son, by the salary you have, this car cannot be so easy. After all, what is this secret of wealth you have, by which you have got such an expensive car? In the end she looked into it, but even before the inquiry the secret opened, and it opened in this way: the people he worked for came to the door themselves. He had cheated us, and cheated us of so many lakhs.\n\n### What is the need for hard work in ease and comfort?\nWith great difficulty he was let off. I made him sit in front of me and asked: why did you do this? He told me: the whole world is going towards ease, so the means of income should be such that there is comfort and ease in them; what need is there of hard work? The son said this so seriously and with such confidence that he was convincing me one hundred per cent that I too should walk these same ways and roads, that these are the ways and these alone are the true ways. I was astonished at his life and thinking. Then I felt: is there someone behind him?\n\nWhen I probed a great deal it came out that there is a friend whose line this is. He had been working there from before and was causing the owners loss, and the owners had no knowledge of it. He it was who set him on these ways. To my knowledge he is still going along the same way today, only looking for a chance; as soon as he gets a chance he strikes for something crooked.\n\n### The painful scene of the last meeting with the old mother!\nMy mother, may Allah have mercy on her, used to tell an event: a thief was being hanged. It was the last moment and he was asked: any wish? He said: let me meet my old mother. His mother was called. He said: I have something to say in my mother's ear. When the mother's ear came near the son he seized the ear in his teeth and bit it. There was screaming and crying, but he did not let go until he had separated the ear from the body. He was already getting the punishment of hanging; what more punishment was there to get?\n\nHe was asked why he had done this. He said: once I went to the neighbours' house. The hen had laid an egg; it is the hen's nature to hide and lay its egg somewhere. I brought the egg. My mother hid the egg. She did not teach me manners, nor correct me, but silently hid the egg. My daring grew, and as daring grew I became a robber, and today I am at this point that I am a very big robber and at last I am standing on the gallows. He said: all this is the doing of this mother. If my mother had stopped me on the first day I would never have done this.\n\n### Teach your generations this lesson from the first day, or else...\nReaders, give time to your generations. My repeated request and appeal is: keep an eye on their every word and act and bring them towards correction with love and affection, not with harshness. If you do not, these generations will grow up and become a stain for the country and nation, a blot for the family and a worthless thing for the generations. From the first day teach them one lesson, and that lesson is to work hard, with honesty; let them earn little if it must be, but with honesty. This is not the lesson of one day; it is the work of every day, again and again.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

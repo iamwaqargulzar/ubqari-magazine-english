@@ -20,8 +20,10 @@ tags: ["audio", "nine_kaaf", "qr_code", "rizq", "surah_duha"]
 **Roman Urdu:** *Surah Wad-Duha Ka 9 Kaaf Wala Amal! Sirf Sunein Aur Malamaal Ho Jayein!*
 **Category:** Wazaif, Duas & Spiritual Practices | **Magazine Page:** 16 (PDF p. 17)
 
-> **Summary:** A notice for the recorded nine-kaaf practice of Surah Ad-Duha, to be listened to 1, 3, 5 or 7 times a day; the QR code is on the printed page.
+> **Summary:** A notice for the recorded nine-kaaf practice of Surah Ad-Duha, to be listened to 1, 3, 5 or 7 times a day; with the link to the recording.
 
 ## Full English Translation
 
-This practice is a treasure of wonders, powerful for making wealth fall like rain, for gaining the heart's wishes and for having illnesses and worries solved in moments, and tested by hundreds of thousands. The benefits of listening to this practice are countless. People who cannot do it because of some compulsion, or women in their special days, can gain all the blessings by listening to it. To listen, scan the QR code with a mobile. Listen to this practice 1, 3, 5 or 7 times a day.
+This practice is a treasure of wonders, powerful for making wealth fall like rain, for gaining the heart's wishes and for having illnesses and worries solved in moments, and tested by hundreds of thousands. The benefits of listening to this practice are countless. People who cannot do it because of some compulsion, or women in their special days, can gain all the blessings by listening to it. To listen, scan the QR code with a mobile, or open this link: https://www.youtube.com/watch?v=IhaHNUlIc88
+
+ Listen to this practice 1, 3, 5 or 7 times a day.

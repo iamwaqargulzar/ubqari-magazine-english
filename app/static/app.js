@@ -361,7 +361,7 @@
         .join("");
 
       const marginHtml = (pg.margin_notes || []).length
-        ? `<div class="marginalia"><b>In the margin</b>${pg.margin_notes.map((m) => `<p>${escapeHtml(m)}</p>`).join("")}</div>`
+        ? `<div class="marginalia"><b>In the margin</b>${pg.margin_notes.map((m) => `<p>${escapeHtml(m).replace(/https?:\/\/[^\s<>*]+(?<![.,;:!?)])/g, '<a class="link" href="$&" target="_blank" rel="noopener">$&</a>')}</p>`).join("")}</div>`
         : "";
 
       // Running head copied from the print edition: issue box, title, page box.

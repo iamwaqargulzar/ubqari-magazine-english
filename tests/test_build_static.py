@@ -35,7 +35,7 @@ def test_static_site_has_every_page_and_no_server_only_links(tmp_path):
         assert f'<link rel="canonical" href="https://ubqari.iamwaqargulzar.com{path}"' in text, path
         assert 'content="index, follow' in text and 'property="og:image" content="https://' in text, path
         data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])
-        assert data["@graph"] and "null" not in json.dumps(data) and '.comNone' not in text, path
+        assert data["@graph"] and ": null" not in json.dumps(data) and '.comNone' not in text, path
     for name in ("search", "saved", "404"):
         assert 'content="noindex, follow"' in (tmp_path / f"{name}.html").read_text()
     assert "Disallow" not in (tmp_path / "robots.txt").read_text()

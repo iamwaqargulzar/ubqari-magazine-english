@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 from app.chat import ChatService, RateLimitExceeded
 from app.config import Settings, load_settings
 from app.db import ARABIC_TYPE_LABELS, CATEGORY_LABELS, CATEGORY_SHORT, NEED_PRESETS, KBStore
-from app.formatting import render_prose_html, render_snippet_html
+from app.formatting import link_urls, render_prose_html, render_snippet_html
 
 APP_DIR = Path(__file__).resolve().parent
 _SAFE_SEGMENT_RE = re.compile(r"^[a-zA-Z0-9._-]+$")
@@ -83,6 +83,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     templates = Jinja2Templates(directory=str(APP_DIR / "templates"))
     templates.env.filters["prose_html"] = render_prose_html
+    templates.env.filters["link_urls"] = link_urls
     templates.env.filters["snippet_html"] = render_snippet_html
 
     def base_ctx(request: Request, **extra: Any) -> dict[str, Any]:

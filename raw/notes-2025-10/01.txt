@@ -43,6 +43,7 @@ ad: Ubqari Gurdi
 ad: Ubqari Majoon Shifayabi
 ad: Ubqari Sattar Shifain
 ad: Ubqari Neem Soap (Herbal Glow)
+margin: Box: Ubqari Group of Media. The QR code opens the Ubqari YouTube channel: https://www.youtube.com/UbqariTasbeehKhana
 ad: Ubqari Group of Media social media and WhatsApp promotion
 @@ Mash Daal Paste for a Clear, Bright Face | حسن نکھارنے کا نسخہ | Husn Nikharne Ka Nuskha
 cat: herbal_remedy

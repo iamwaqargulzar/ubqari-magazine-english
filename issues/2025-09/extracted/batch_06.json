@@ -1,0 +1,411 @@
+{
+  "batch_id": "batch_06",
+  "pdf_pages": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "pages": [
+    {
+      "pdf_page": 21,
+      "mag_page": 20,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Worried by the envious? Take the spiritual cloth! Entirely free! As soon as it touches the body you are prosperous; the envious and the magician ruined and destroyed! 20 to 23 November, Hajveri Mahal."
+      ],
+      "ads_skipped": [
+        "Ubqari Baby Tonic"
+      ],
+      "entries": [
+        {
+          "entry_id": "p20_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Did One Easy Practice and Got a Job! You Too Do It",
+          "title_ur": "ایک آسان عمل کیا اور نوکری مل گئی! آپ بھی کیجئے",
+          "title_roman_ur": "Aik Aasan Amal Kiya Aur Naukri Mil Gai! Aap Bhi Kijiye",
+          "author": "Rubina Bashir, Islamabad",
+          "category": "reader_testimonial",
+          "tags": [
+            "job",
+            "surah_yaseen",
+            "mubeen",
+            "surah_quraish",
+            "zamzam",
+            "eyesight",
+            "surah_qadr",
+            "breast_milk",
+            "broken_appliances",
+            "delivery",
+            "surah_inshiqaq"
+          ],
+          "summary_en": "Neighbourhood women's experiences: blurred sight, a husband's job, a mother's milk, broken appliances and an easy delivery.",
+          "body_en": "We have benefited greatly from Ubqari. The whole household is attached to Ubqari, and every Thursday the live dars of Sheikh-ul-Wazaif is listened to at home with care. Often the women of the neighbourhood too come to the house and listen to the dars. The women tell the benefits of the practices and I note them down.\n\nOne woman told her own experience: her eyes saw blurred. She read \"Bismillahir-rahmanir-raheem\" on Zamzam water and put 2 or 3 drops in her eye. She did this for 3 days; all praise is for Allah, the blurring ended.\n\n### Did the practice once and got the job\nOne woman told her experience: her husband's job was not being arranged. She did the special practice of Surah Yaseen, the method of which is that at every \"Mubeen\" of Surah Yaseen you have to read Surah Quraish 11 times. She did this practice only once, and all praise is for Allah, her husband got a job in a good place and is still in service there.\n\n### The problem of lack of milk solved\nA son was born to one woman, but the mother's milk was little, because of which the child's food was not enough. She began to blow Surah Qadr 11 times on water and drink it. All praise is for Allah, there was much benefit from this; the milk increased and there was never such a complaint again.\n\n### Broken things quite right again\nIf anything in the house breaks down, it becomes right by reading \"Innallaha ala kulli shay'in qadeer\" a few times and blowing on it. One woman told her experience that her fridge had broken down. She read these words a few times and blew, and her fridge became right at that very time.\n\nAnother woman told her experience that her UPS had broken down. She had it repaired many times but after a month it would break down again. This time when it broke down again she did not have it repaired, because there is much expense on it. Whenever she looked at the UPS she would read \"Innallaha ala kulli shay'in qadeer\" and blow. She did so for one month; when she had it checked again there was not so much expense; it was quite right, only the button was bad.\n\n### The delivery became easy\nFor ease in delivery there is much benefit from reading the verses of Surah Inshiqaq given above. There is a woman known to us whose time of delivery had come near. The doctor told her that an operation would have to be done, and the woman was also in much pain. I told her this wazifa: read these verses in abundance. She read them in abundance and, all praise is for Allah, by the blessing of it the delivery was normal and there was no need of an operation. All this is the grace of Ubqari Tasbeeh Khana.",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": "Read over Zamzam water, 2 or 3 drops of which were put in the eye",
+              "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ",
+              "transliteration": "Bismillāhir-raḥmānir-raḥīm",
+              "translation_en": "In the name of Allah, the Most Merciful, the Most Kind"
+            },
+            {
+              "type": "quran_verse",
+              "reference": "Part of several verses, for example Surah Al-Baqarah 2:20, a few times, blown on a thing that has broken down",
+              "arabic": "اِنَّ اللهَ عَلٰی كُلِّ شَیْءٍ قَدِیْرٌ",
+              "transliteration": "Innallāha ‘alā kulli shay’in qadīr",
+              "translation_en": "Surely Allah has power over everything"
+            },
+            {
+              "type": "quran_verse",
+              "reference": "Surah Al-Inshiqaq 84:4-5, in abundance, for ease in delivery",
+              "arabic": "وَ اَلْقَتْ مَا فِیْهَا وَ تَخَلَّتْ ۙ وَ اَذِنَتْ لِرَبِّهَا وَ حُقَّتْ",
+              "transliteration": "Wa alqat mā fīhā wa takhallat, wa adhinat li-rabbihā wa ḥuqqat",
+              "translation_en": "And it casts out what is in it and becomes empty, and it obeys its Lord, as it must"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p20_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Slave Made the King a Faqir!",
+          "title_ur": "غلام نے بادشاہ کو فقیر بنادیا!",
+          "title_roman_ur": "Ghulam Ne Badshah Ko Faqeer Bana Diya!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "ibrahim_bin_adham",
+            "slave",
+            "obedience",
+            "surrender",
+            "king"
+          ],
+          "summary_en": "A slave who had no wish of his own taught Hazrat Ibrahim bin Adham (RA) what being Allah's slave means.",
+          "body_en": "Hazrat Ibrahim bin Adham (RA), in the time of his kingship, was sitting holding court. There were lines of the poor, the destitute and the needy. Each came and told their need, and he fulfilled it. They went away happily giving duas to the king.\n\nMeanwhile a trader came and said: may the star of the king's fortune always shine. I have some slaves; if Your Majesty, out of kindness to a traveller, would take the trouble to look at them, it will be a great favour. The king ordered that the slaves be presented. The trader was very happy, at once went out and came back with several slaves. Turn by turn he would present each slave and tell his good qualities. When Hazrat Ibrahim bin Adham (RA) had seen all the slaves he asked the trader: have you any other slave besides these? The trader said: Your Majesty, there is only one more slave, he is not fit for Your Majesty, that is why I did not present him. Hazrat Ibrahim bin Adham (RA) said: present him too. When that slave was presented before him he bowed his head with respect, greeted the king and stood with folded hands. The king asked him: what is your name? He answered: a slave may be called by whatever name Your Honour likes. Then he asked: what do you eat? He said: whatever the master feeds me by his own will, that will be my favourite food. He asked: if you have any wish tell me, so that it can be fulfilled. The slave smiled and said: Your Majesty, I am a poor slave; neither the choice is mine nor the will is mine, so I have no right to give place to any wish in my heart or to express any wish.\n\nOn hearing the slave's words Hazrat Ibrahim bin Adham (RA) cried out and fell unconscious. After a while when he came to his senses he saw that the slave was standing in the same way with folded hands. He thought in his heart: O Ibn Adham, a thousand pities on you! You too claim to be the slave of your God, but your rank is lower even than this slave, who has handed over all his choices to his master. Your Master is the Master of all masters, and you are called His slave, yet you keep all the choices with yourself.\n\nThe matter is true. In whatever state the master keeps the slave, he should stay happy, because the master is pleased with that very slave who carries out his orders and does not refuse to accept anything. The works the master has entrusted to him he should do without any excuse, with full honesty and trust, full diligence and devotion, so that his master stays pleased with him. No master likes to see his slave shirking, careless, disobedient, unmannerly and insolent. And if we too bow our necks before the true obedience of our Master, then every success will kiss our feet and every destination will be seen eager to welcome us.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "mag_page": 21,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Stop! Are you poor and in want? 20 November is the day of changing your destiny! The key to laps full of rizq, entirely free! For the whole life! The spiritual chilla of one and a quarter billion Durood Pak, 2025.",
+        "Boxed note: The Institution Needs Your Correction. The editor has always confessed: I am in need of correction at every moment. If a reference was left out in some book of mine or there was some lack, or the editor took a reference from some book for his own book and could not write it (because before this institutions printed the books and now Ubqari prints them itself), wherever any lack or mistake comes before you, be sure to inform the institution, because this servant is in need of correction at every moment.",
+        "Boxed note: The History-Making Decision of the Hajveri Silsila! Such a great step by Sheikh-ul-Wazaif and Allama Lahooti Purasrari for the good of Allah's creation as will make history! For the people taking part in the chilla of one and a quarter billion Durood Pak, 20 to 23 November 2025, such a spiritual system is being made that whoever is present in that hour at Hajveri Mahal, their generations until the Last Day deserve congratulation!"
+      ],
+      "ads_skipped": [
+        "Ubqari Quwwati Goliyan"
+      ],
+      "entries": [
+        {
+          "entry_id": "p21_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "For God's Sake Put a Bandish on My Tongue! It Has Ruined Me: Come, Have a Bandish Put (Part 25)",
+          "title_ur": "خدارا میری زبان پر بندش لگا دیں! اس نے مجھے برباد کردیا: آئیں بندش لگوائیں! (قسط نمبر 25)",
+          "title_roman_ur": "Khudara Meri Zuban Par Bandish Laga Dein! Is Ne Mujhe Barbad Kar Diya: Aayein Bandish Lagwayein! (Qist 25)",
+          "author": "Name withheld",
+          "category": "wazifa",
+          "tags": [
+            "bandish",
+            "bitter_tongue",
+            "husband",
+            "marriage",
+            "ya_saboor",
+            "red_chilli",
+            "sadqa"
+          ],
+          "summary_en": "Four whole red chillies with Ya Saburu 41 times daily for four weeks, one burnt each Wednesday, to stop a bitter tongue.",
+          "body_en": "**Leave the so-called fake amils: gain your purpose sitting at home, entirely free. Do the crown practice of bandish yourself!**\n\nRespected Sheikh-ul-Wazaif, Assalam-o-Alaikum! It has been about twenty-five years since my marriage, but alas, to this day harmony of mind with my husband could not be born. Our life passed under one roof, but the distance between the hearts never lessened.\n\nI have to say with regret that my tongue is very sharp. At most times I say bitter and harsh things. My words scorch his heart like fire, and then his anger grows so much that the peace of the house is ruined. I feel helpless in this matter. Because of a bitter tongue I am deprived to this day of my husband's love, the loss of which not only I but my children too have to suffer. My request to you is to put such a bandish on my tongue that the hateful, bitter sentences coming from it change into softness and love and my relations with my husband become good. I will always be grateful to you. (Name withheld)\n\n**The practice:** take four whole red chillies and over them read \"Ya Saburu\" forty-one times with Durood Pak once before and after. During this imagine the things on which you want to put the bandish. Do this practice daily. Every Wednesday, imagining the purpose, burn one chilli on the fire. That is, do this practice for four weeks without a break. If on Wednesday you forget to burn the chilli, do it the next day. After completing the four weeks' practice give 40, 140 or 440 rupees in sadqa to some deserving person, and gift the reward of this practice to Hazrat Abdullah bin Umar (RA) and to the household of the Holy Prophet ﷺ (his pure wives, daughters, sons, sons-in-law, grandsons and granddaughters are included, RA). This practice can be done in every state.\n\nReaders! If you too are a victim of such problems you have permission for this practice. This is the crown practice of bandish, which will be printed new every month keeping your problems in view. Join in this practice every month, and by doing a short practice put bandishes on the evils of your dear ones and keep them safe from calamities, misfortunes and afflictions. Bandish means to tie something. This practice works in both good and evil; it is an extremely powerful and wonderful practice. If you are worried, a victim of some problem, or your problem is such as cannot be written here, write a letter today and write your problem in detail with your own name, your mother's name and date of birth, month and year. If you want the practice for your problem by letter instead of in the magazine, send with your letter a reply envelope with a postage stamp on it. Readers! The amils of this practice take whatever sum they ask, but all praise is for Allah, Ubqari will give it to you entirely free.",
+          "arabic_blocks": [
+            {
+              "type": "asma_ul_husna",
+              "reference": "41 times daily over four whole red chillies, with Durood Pak once before and after",
+              "arabic": "یَا صَبُوْرُ",
+              "transliteration": "Yā Ṣabūr",
+              "translation_en": "O Most Patient"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p21_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Pill the Size of a Pea! It Increases Peace of Mind and Memory",
+          "title_ur": "مٹر کے برابر گولی! ذہنی سکون اور یادداشت بڑھائے",
+          "title_roman_ur": "Matar Ke Barabar Goli! Zehni Sukoon Aur Yaddasht Barhae",
+          "author": "Ghulam Muhammad, Lodhran",
+          "category": "herbal_remedy",
+          "tags": [
+            "memory",
+            "brain",
+            "students",
+            "brahmi",
+            "almonds",
+            "honey",
+            "long_pepper"
+          ],
+          "summary_en": "Pills of brahmi, sweet flag, gul mundi, almonds and honey, one each morning with milk, for memory and mental tiredness.",
+          "body_en": "In today's age mental pressure, tiredness, inattention and weakness of memory are becoming a common problem. Whether children or adults, students or people working in offices, everyone is seen complaining of mental weakness and bad memory. In such a situation, if some natural recipe comes to hand that strengthens the brain, brightens the memory and increases the mental abilities out of the ordinary, it is no less than a blessing. I have brought for you a very tried recipe by the regular use of which there is an astonishing increase in the strength of the brain, and the memory becomes so sharp that a subject once read is known by heart.\n\n### Ingredients\n- Brahmi booti, 100 grams\n- Vach (vach Nagori), 20 grams\n- Gul mundi, 20 grams\n- Misri (sugar crystals), 50 grams\n- Filfil daraz (long pepper), 5 grams\n- Black pepper, 5 grains\n- Sweet almond kernels, 20\n\nGrind all these ingredients fine and sieve. Now mix pure honey into them and make pills the size of a pea. Keep these pills carefully in a dry and safe place.\n\n### How to use\nUse one pill in the morning on an empty stomach with milk. In the winter take it with lukewarm milk, and in the summer with cold or plain milk. This recipe consists purely of herbs; there is no chemical or harmful element in it. Use it with steadiness and feel the difference yourself in a few days.\n\nThe countless benefits of this recipe play an astonishing part in bettering the health of the brain. It removes weakness of the brain and brings improvement in memory. It is very useful for students especially, because mental briskness and sharpness of memory are extremely important in preparing for examinations. This recipe ends the habit of forgetting, and will prove an effective treatment for problems such as mental confusion, tiredness and irritability. By continual use there comes a clear improvement in the work of the brain, and intelligence too increases.\n\n[Translator's note: sweet flag (vach) is not considered safe to eat in many countries; ask a doctor first, and do not give it to children or in pregnancy.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Water hyssop",
+              "roman_ur": "Brahmi booti",
+              "urdu": "برہمی بوٹی"
+            },
+            {
+              "term_en": "Sweet flag root",
+              "roman_ur": "Vach Nagori",
+              "urdu": "وچ ناگوری"
+            },
+            {
+              "term_en": "East Indian globe thistle",
+              "roman_ur": "Gul mundi",
+              "urdu": "گل منڈی"
+            },
+            {
+              "term_en": "Long pepper",
+              "roman_ur": "Filfil daraz",
+              "urdu": "فلفل دراز"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "mag_page": 22,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Keep an old shoe! In the chilla you will get 12 black things on which a practice has been done; as soon as they are put on the shoe all tangles, diseases and worries suddenly end! Entirely free! The spiritual chilla of one and a quarter billion Durood Pak, 21 November to 24 November (so printed on this page; other pages give 20 to 23), Hajveri Mahal.",
+        "Boxed note: Attention, keepers of animals! \"Janwar Shifa\" is matchless for removing loose motions, not eating fodder, not chewing the cud, and wasting in animals. The animal will be fat, fresh and healthy; it has no side effect. A sure treatment for all diseases of all domestic animals."
+      ],
+      "ads_skipped": [
+        "Ubqari Chot Shifa"
+      ],
+      "entries": [
+        {
+          "entry_id": "p22_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Centuries-Old Recipe for Having Duas Accepted! Tajurbat-e-Roomi (Part 67)",
+          "title_ur": "دُعائیں قبول کروانے کا صدیوں پرانا نسخہ! تجربات رومی (قسط نمبر 67)",
+          "title_roman_ur": "Duaein Qabool Karwane Ka Sadiyon Purana Nuskha! Tajurbat-e-Roomi (Qist 67)",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "accepted_dua",
+            "saad_bin_abi_waqqas",
+            "surah_ikhlas",
+            "jubair",
+            "travel",
+            "five_surahs",
+            "six_bismillah"
+          ],
+          "summary_en": "Gift one tasbeeh of Surah Ikhlas daily to Hazrat Saad bin Abi Waqqas (RA), and read five surahs with six Bismillahs on a journey.",
+          "body_en": "Readers, Assalam-o-Alaikum! *Mustajab-ud-da'waat* means those whose duas are not turned back and are accepted in the court of the Lord of Majesty. In our society there are very few people whose duas are always accepted. There is a great need of these blessed persons in this atmosphere, because abundance of disobedience is the real cause of duas not being accepted. After the blessed life of the Master of the cloak ﷺ, among many Companions of the Messenger ﷺ, Hazrat Saad bin Abi Waqqas (RA) was one whose duas Allah did not turn back. There is a narration of Bayhaqi that the Holy Prophet ﷺ said: \"O Allah! Accept the dua of Saad when he makes dua to You.\"\n\nSayyiduna Saad bin Abi Waqqas (RA) was one of the ten Companions given glad tidings of Paradise, whose dua and curse hit the mark like an arrow. A person living in Kufa sent false words and wrong reports by letter to Madinah Munawwarah in order to trouble Hazrat Saad (RA). Hazrat Saad (RA) cursed him: \"O Allah! Lengthen his age, increase his neediness and involve him in trials.\"\n\nThose who tell of it tell that he wandered in the roads and lanes and was caught in trials. When anyone asked him he would say: Hazrat Saad's (RA) curse is upon me. If we had been there we would surely have had a person like Hazrat Saad (RA), whose duas were always accepted, make duas for ourselves and for the Ummah; certainly he must have made many duas to Allah for us too.\n\nIf you too want acceptance of duas, gift one tasbeeh of Surah Ikhlas daily to Hazrat Saad bin Abi Waqqas (RA). Allah willing, that same way of asking duas will be born in you and you will be included among those people whose duas are always accepted.\n\nIn past days I was in a foreign country. I had to set out for a certain place and a taxi was not to be had. I took to reading the five surahs with six Bismillahs. I had read it only once when a taxi came out of a lane and stopped in front of me. I got in and reached my destination. Hazrat Jubair (RA) says that the Holy Prophet ﷺ said to me: \"O Jubair! Would you like that when you go on a journey your condition be the best of all and your provision (food) also be the most of all?\" I said: yes, Messenger of Allah! May my mother and father be sacrificed for you ﷺ. He ﷺ said: \"Read Surah Al-Kafirun, Surah An-Nasr, Surah Al-Ikhlas, Surah Al-Falaq and Surah An-Nas; read Bismillahir-rahmanir-raheem at the beginning of every surah and also at the end.\" Hazrat Jubair (RA) says: although I was rich and wealthy, when I used to go on a journey I was in the poorest state of all and with the least provision. When the Holy Prophet ﷺ taught me these surahs I became the most prosperous and the one with the most provision, and my state stayed so through the whole journey. (Hayat-us-Sahaba, volume 3)\n\nThe message of Tasbeeh Khana (the world centre of spirituality and peace), \"the certainty of getting, becoming and being saved by practices\", is true and right.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p22_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Treatment of a Dangerous Disease in Two Days: the Milk Seller's Secret Revealed",
+          "title_ur": "دو دن میں خطرناک بیماری کا علاج، دودھ فروش کا راز فاش",
+          "title_roman_ur": "Do Din Mein Khatarnak Bimari Ka Ilaj, Doodh Farosh Ka Raaz Faash",
+          "author": "Raheela, Hazara",
+          "category": "veterinary_remedy",
+          "tags": [
+            "foot_and_mouth",
+            "cattle",
+            "buffalo",
+            "goat",
+            "fish_heads",
+            "livestock"
+          ],
+          "summary_en": "Lukewarm water in which fish heads were boiled, poured on the mouth and feet of animals with foot-and-mouth disease.",
+          "body_en": "Readers, Assalam-o-Alaikum! Munh khur (foot-and-mouth) is a very dangerous infectious disease that spreads fast, which affects cow, buffalo, goat, sheep and other cattle. In this disease blisters form on the animal's mouth, tongue and lips, while swelling and wounds appear in the hooves, because of which the animal begins to avoid eating and drinking. As a result not only does the animal's health become bad but milk production is also severely affected. For the treatment of this disease I have a matchless and easy tip by the use of which you can be saved from expensive medicines and the animal becomes healthy in days.\n\nThis recipe my brother got from a milk seller who had many animals. One day my brother went as usual to his haveli to get milk and felt a sharp smell of fish there. On looking here and there he saw two big fish hanging. When my brother asked about them the milk seller told him: my animals had been caught in the disease of foot-and-mouth. I had them treated a great deal but there was no benefit. The animals had left their food and become very weak. Then I took advice from a sincere person and he told this recipe: take the heads of fish and boil them well in water; cool this water a little, then pour this lukewarm water on the animal's mouth and feet. The milk seller told that I did just this and all my animals became completely healed in two days. When they were freed from the pain the animals again began to eat fodder, and now, as Allah willed, all are healthy.\n\nWe too keep some cattle in the house. My brother told us this useful secret. We not only tried this tip ourselves but told other cattle keepers too; whoever used it benefited.\n\n[Translator's note: foot-and-mouth spreads very fast between herds. Keep sick animals apart and call a vet.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Foot-and-mouth disease",
+              "roman_ur": "Munh khur",
+              "urdu": "منہ کھر"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p22_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Message of Prosperity for Landowners",
+          "title_ur": "زمیندار حضرات کے نام خوشحالی کا پیغام",
+          "title_roman_ur": "Zamindar Hazraat Ke Naam Khushhali Ka Paigham",
+          "author": null,
+          "category": "misc",
+          "tags": [
+            "farming",
+            "animals",
+            "crops",
+            "write_to_ubqari",
+            "sadqa_jariya"
+          ],
+          "summary_en": "The magazine asks readers to send tried tips for animals, crops, plants and birds.",
+          "body_en": "Readers! If you have tried or heard any tip, spiritual or medical, for a disease of animals or crops, or if you have put plants in the house, or keep birds or any pet animal at home, then be sure to send your tried tips. Write the name of the disease and the name of the medicine clearly so that others too can recognise them easily. By one small tip of yours hundreds of thousands will benefit, which will become a continuing sadqa for you until the Last Day. Do not be careless in this.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p22_e04",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Never Waste Your Old Things Thinking Them Useless!",
+          "title_ur": "اپنی پرانی اشیاء کو ناکارہ سمجھ کر ضائع ہرگز نہ کیجئے!",
+          "title_roman_ur": "Apni Purani Ashya Ko Nakara Samajh Kar Zaya Hargiz Na Kijiye!",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "ubqari_trust",
+            "used_things",
+            "clothes",
+            "furniture",
+            "zakat",
+            "sadqa",
+            "old_books"
+          ],
+          "summary_en": "Ubqari Khidmat-e-Khalq collects used clothes, furniture and household goods for the needy, and old books and antiques.",
+          "body_en": "Where Ubqari is doing the work of serving the suffering people of humanity by means of its spiritual and bodily departments, there for years the Ubqari institution's department \"Ubqari Khidmat-e-Khalq\" has been passing on things brought by people, for example used clothes, dishes, shoes, furniture, quilts, their zakat, sadqa and gifts, and besides this all things of household use, to poor, destitute and deserving people. Do not waste your used old things thinking them useless; certainly they are the goods of some deserving person's happiness. People of other cities should book the things by truck or train to the \"Ubqari\" office Lahore. Thank you! After sending the goods inform us on the number below. (No number is printed under this notice in this issue.)\n\n**Note:** those people who because of some compulsion cannot bring antiques or books to the Ubqari office Lahore should send a message on the number of Taleenaar (printed in the magazine); we ourselves will arrange to collect them. If you bring them yourself it will be a great good fortune for you. Deliver your cash and goods only to the office of the Ubqari Trust; do not give them to any local agency.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "mag_page": 23,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: No waiting, no wazaif! A special sweet thing on which a practice has been done; as soon as it is put in the mouth all bitterness and stubborn diseases end! Entirely free! The spiritual chilla of one and a quarter billion Durood Pak, 2025.",
+        "Boxed note: An Ocean of Wealth! The Least Thing of All. The least thing that the one who takes part in the hour of 20 to 23 November 2025 at Hajveri Mahal will get will be oceans of wealth; then think what will be got in the highest degree."
+      ],
+      "ads_skipped": [
+        "Ubqari Desi Antibiotic Shifa"
+      ],
+      "entries": [
+        {
+          "entry_id": "p23_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Digestion Right, the Face Bright, Strength in the Body: Take Care, Do Not Tell This Recipe to Anyone!",
+          "title_ur": "ہاضمہ درست، چہرہ پُررونق، جسم میں طاقت: خیال کیجئے یہ نسخہ کسی کو نہ بتائیے گا!",
+          "title_roman_ur": "Hazma Durust, Chehra Pur-Raunaq, Jism Mein Taqat",
+          "author": "Abdullah Jan, Bannu",
+          "category": "herbal_remedy",
+          "tags": [
+            "stomach",
+            "diarrhoea",
+            "digestion",
+            "ispaghol",
+            "fenugreek",
+            "fennel",
+            "cardamom",
+            "intestines"
+          ],
+          "summary_en": "A grocer's family powder of nine ingredients that ended three months of loose motions and weakness.",
+          "body_en": "Respected Sheikh-ul-Wazaif, Assalam-o-Alaikum! All praise is for Allah! From the unfathomable depths of my heart I am thankful that among the countless blessings of Allah Almighty one great blessing is Ubqari too, which every month comes into my hands and grants spiritual peace to the heart and healing to the body. For a long time there was a wish in my heart to write my story for the readers of Ubqari, but today the Generous Lord has granted the ability for this good deed.\n\nFor the past three months I had been a victim of a very painful and tormenting disease of the belly. The peace of life ended, the taste of food was snatched away, digestion was spoiled, and bodily weakness grew beyond bounds. Yellow face, black circles round the eyes, a heavy heart, irritation in temper, and at all times the feeling of weakness was dominant. Even ordinary work would tire me. Four or five motions came in the day. Whatever I ate and drank was without effect, as if the body was rejecting every thing. My respected father is himself connected with the field of medicine. He tried everything that was possible to his knowledge. Desi recipes, doctors' treatment and tests too were done, but from nowhere was any hope of healing to be seen. It seemed as if the disease had taken root.\n\n### Take care... do not tell this secret to anyone\nThen one day I met a grocer (pansari) who is also our relative. When I told him my problem he gave me a very valuable and tried recipe. This recipe was a family secret with him. He said with emphasis: this recipe will become a means of healing for you, but remember! Keep this recipe limited to yourself. If you like you can also make it and sell it and earn money, but do not give it to anyone else. I took the paper, prepared the medicine and began to use the recipe. Before my eyes my health began to move towards betterment and the disease kept lessening. By using this recipe continually for some time, today my digestion is right, there is strength in the body, brightness on the face, and my temper is pleasant.\n\nKeeping up Ubqari's tradition of breaking miserliness, I decided that I will not hide it but make it common for Allah's creation. This recipe has the rank of an elixir for all diseases of the belly, especially loose motions, upset stomach, weakness of the intestines and diseases of digestion.\n\n### Huwash-Shafi\n- Raal safed, 2 tola (about 23 grams)\n- Karanjwa, 4 tola (about 47 grams)\n- Ispaghol, 4 tola (about 47 grams)\n- Methi dana, 4 tola (about 47 grams)\n- Gond katira, 2 tola (about 23 grams)\n- Bihi dana, 2 tola (about 23 grams)\n- Small cardamom, 1 tola (about 12 grams)\n- Fennel, 2 tola (about 23 grams)\n- Bicarb (baking soda), 1 tola (about 12 grams)\n\nGrind these ingredients and make a powder.\n\n**How to use:** use two big spoons morning and evening with lukewarm water continually for some time and find healing.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "White sal resin",
+              "roman_ur": "Raal safed",
+              "urdu": "رال سفید"
+            },
+            {
+              "term_en": "Fever nut",
+              "roman_ur": "Karanjwa",
+              "urdu": "کرنجوہ"
+            },
+            {
+              "term_en": "Fenugreek seed",
+              "roman_ur": "Methi dana",
+              "urdu": "میتھی دانہ"
+            },
+            {
+              "term_en": "Tragacanth gum",
+              "roman_ur": "Gond katira",
+              "urdu": "گوند کتیرا"
+            },
+            {
+              "term_en": "Quince seed",
+              "roman_ur": "Bihi dana",
+              "urdu": "بہی دانہ"
+            },
+            {
+              "term_en": "Baking soda",
+              "roman_ur": "Bicarb",
+              "urdu": "بائیکارب"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p23_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Bandage of Kortumma! An Incurable Wound Quite Well in a Few Days",
+          "title_ur": "کوڑتمہ کی پٹی! لاعلاج زخم چند دنوں میں بالکل ٹھیک",
+          "title_roman_ur": "Kortumma Ki Patti! La-Ilaj Zakhm Chand Dinon Mein Bilkul Theek",
+          "author": "Safia Kiran, Attock",
+          "category": "herbal_remedy",
+          "tags": [
+            "boil",
+            "wound",
+            "toe",
+            "infection",
+            "kortumma",
+            "colocynth",
+            "amputation"
+          ],
+          "summary_en": "Half a bitter apple (kortumma) tied on morning and evening healed an infected toe that was to be cut off.",
+          "body_en": "Respected readers! Allah Almighty has created on the earth for His creation countless such things as seem common, but in reality astonishing healing is hidden in them. In modern treatment human reason sometimes forgets those natural blessings which for centuries have been the tried treasures of our elders. Today I am presenting to you one such true event that saved us from a very great loss.\n\n### The toe will have to be cut\nA painful boil appeared on the big toe of my husband's foot. At first we took it for an ordinary wound, but slowly the boil went on growing. Not only did the swelling increase, but there began to be severe pain in walking too. Burning, pain and smarting in the foot made life difficult. When we went to the doctors, on hearing the diagnosis the ground slipped from under our feet. The doctor said in clear words that this infection has now become dangerous; the toe will have to be cut by an immediate operation. These words were no less than a doomsday for us. One small wound had snatched the peace of life. Along with bodily pain, mental worry and fear gripped heart and mind. My husband's worry, the expense of treatment, mental pressure, household matters and many problems suddenly fell on us.\n\n### The secret in an elderly woman's breast\nIn such difficult circumstances Allah Almighty granted a means. A pious elderly woman of the neighbourhood, who is no longer in this world (may Allah grant her a high place in Jannat-ul-Firdous), came to our house. In the course of talk I told her my problem, and she told a simple recipe whose effect changed everything.\n\nShe said: in the hilly areas a herb is found which is called kortumma. It is like a melon, the size of a lemon, and is found in thorny bushes. This herb has a tried healing for different kinds of boils and wounds.\n\n### This herb saved us\nWe got this herb from a pansari's shop. My husband took the name of Allah and tried this recipe. Within a few days the boil began to end. The wound dried, the swelling lessened too and then the pain ended completely. That toe which according to the doctors had to be cut became completely well. The doctors too were astonished to see it. They asked again and again: how did this happen? This is the power of Allah and the wonder of the natural treatment made by Him. Today many years have passed; all praise is for Allah, this problem never came again. We learnt that the things our elders used were not mere desi tips but the tried secrets of thousands of people.\n\n**The complete recipe:** cut a kortumma in two pieces through the middle, then tie one piece in the morning and the other in the evening on the boil or wound by means of a bandage. By doing so in only a few days the boil will end by itself, Allah willing.\n\n[Translator's note: an infected toe can be dangerous, above all in diabetes. Do not put off or refuse a doctor's treatment for this remedy. Kortumma is poisonous if eaten.]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Bitter apple (colocynth)",
+              "roman_ur": "Kortumma",
+              "urdu": "کوڑتمہ"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

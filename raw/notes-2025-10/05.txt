@@ -39,9 +39,11 @@ A person should set out on God's path without any reservation. On occasions of s
 @@ The Nine-Kaaf Practice of Surah Ad-Duha! Just Listen and Become Wealthy! | سورہ والضحیٰ کا 9 کاف والا عمل! صرف سنیں اور مالا مال ہو جائیں! | Surah Wad-Duha Ka 9 Kaaf Wala Amal! Sirf Sunein Aur Malamaal Ho Jayein!
 cat: wazifa
 tags: surah duha, nine kaaf, audio, rizq, qr code
-sum: A notice for the recorded nine-kaaf practice of Surah Ad-Duha, to be listened to 1, 3, 5 or 7 times a day; the QR code is on the printed page.
+sum: A notice for the recorded nine-kaaf practice of Surah Ad-Duha, to be listened to 1, 3, 5 or 7 times a day; with the link to the recording.
 body:
-This practice is a treasure of wonders, powerful for making wealth fall like rain, for gaining the heart's wishes and for having illnesses and worries solved in moments, and tested by hundreds of thousands. The benefits of listening to this practice are countless. People who cannot do it because of some compulsion, or women in their special days, can gain all the blessings by listening to it. To listen, scan the QR code with a mobile. Listen to this practice 1, 3, 5 or 7 times a day.
+This practice is a treasure of wonders, powerful for making wealth fall like rain, for gaining the heart's wishes and for having illnesses and worries solved in moments, and tested by hundreds of thousands. The benefits of listening to this practice are countless. People who cannot do it because of some compulsion, or women in their special days, can gain all the blessings by listening to it. To listen, scan the QR code with a mobile, or open this link: https://www.youtube.com/watch?v=IhaHNUlIc88
+
+ Listen to this practice 1, 3, 5 or 7 times a day.
 === 18 content
 margin: Header: A spiritual sheet with a powerful practice on it! As soon as you pass it over your forehead, misfortune ends and your fortune shines! Completely free. (20 to 23 November, Hajveri Mahal; generous arrangement of langar.)
 ad: Ubqari Baras Phulbehri Course

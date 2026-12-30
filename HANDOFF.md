@@ -11,19 +11,20 @@
 |---|---|
 | Repository | Done. One public repository, only `main`, clean history |
 | Publishing | Works. A push to `main` runs the tests, builds and deploys (`.github/workflows/publish.yml`) |
-| Editions | October, November and December 2025 are published. December is approved by the owner. October is waiting for the owner's review |
-| Web address | **Blocked on DNS.** `ubqari.iamwaqargulzar.com` does not resolve yet, so GitHub has no certificate and HTTPS is off |
-| Search visibility | On-page work is done (see section F). Search Console is not set up, because it needs the live address |
+| Editions | Published: June to December 2025 and January, March, April, May 2026. December is approved by the owner; everything else waits for the owner's review |
+| Still to translate | May, April, March, February, January 2025 (PDFs are in `raw/`). See which `raw/notes-<YYYY-MM>/NN.txt` files already exist: finished batches are kept there, and a month without `issues/<YYYY-MM>/issue.json` is not built. February and June to December 2026 were not found on ubqari.org |
+| Web address | Done. DNS is live, GitHub has the certificate and HTTPS is enforced (2026-12-30) |
+| Search visibility | On-page work is done (see section F). Search Console is not set up yet: the owner has to add and verify the site |
 
-**Finish the web address**
-1. Check the record: `dig +short @bob.ns.cloudflare.com ubqari.iamwaqargulzar.com CNAME` must print `iamwaqargulzar.github.io.` The record must be **DNS only** (grey cloud) or GitHub cannot issue the certificate.
-2. Turn on HTTPS once GitHub has the certificate (before that it answers "The certificate does not exist yet"): `gh api -X PUT repos/iamwaqargulzar/ubqari-magazine-english/pages -F https_enforced=true`
-3. Open the live home page, a topic page, an article, the reader and Search.
-4. Help the owner add the site in Google Search Console and submit `https://ubqari.iamwaqargulzar.com/sitemap.xml`.
+**Next: Google Search Console.** Help the owner add `https://ubqari.iamwaqargulzar.com/`, verify it and submit `https://ubqari.iamwaqargulzar.com/sitemap.xml`.
 
-Until DNS works, test the published site directly on GitHub: `curl --resolve ubqari.iamwaqargulzar.com:80:185.199.108.153 http://ubqari.iamwaqargulzar.com/`
+**Checking DNS from the owner's computer:** that network intercepts plain DNS, so `dig` gives old answers whatever server is named. Use `curl "https://8.8.8.8/resolve?name=ubqari.iamwaqargulzar.com&type=CNAME"` or `gh api repos/iamwaqargulzar/ubqari-magazine-english/pages/health` instead. To open the site while local DNS is stale: `curl --resolve ubqari.iamwaqargulzar.com:443:185.199.108.153 https://ubqari.iamwaqargulzar.com/`
 
-**Then the next month:** September 2025, back to January, one at a time, and only after the owner has reviewed October.
+**Then the next month:** the newest unfinished month of 2025, back to January. Follow `docs/monthly-workflow.md` (steps, style, QR codes, open checks). Commit a month only when all 17 batches exist and the tests pass.
+
+**Owner's wishes:** every printed QR code becomes a working link in the text; fonts must stay easy to read.
+
+**For the owner to decide:** whether the published back-cover scans of October and December 2025 (`diagram_pages/page_68.jpg`) should stay.
 
 **Rules from the owner:** commit only as the owner, with no agent names or attribution lines; keep a single `main` branch; keep PDFs, bank details and the old history out of the repository. Before the first push of a new month, search its files for account and phone numbers of the magazine's agents.
 
@@ -64,7 +65,7 @@ Until DNS works, test the published site directly on GitHub: `curl --resolve ubq
 - **Diacritic-insensitive Arabic search:** Verified that SQLite `unicode61 remove_diacritics 2` does not strip Arabic *tashkeel*, so `app/text_norm.py` normalizes Arabic/Urdu into a dedicated auxiliary FTS column (`normalized_ar`). Unvoweled queries like `يا قهار` match `يَا قَهَّارُ`, while `arabic_blocks` and snippets keep 100% verbatim diacritized Arabic.
 
 ### C. Web App & Two-Page Magazine Reader (`app/`)
-- **Design direction (important!):** The user dislikes generic SaaS/AI looks (bubbly cards, pill badges, stat chips, fake emerald/gold boxes, floating chat buttons), and asked for a site that really stands out. The earlier cream-paper/thin-serif/clay version was replaced on 2026-12-30. The look now comes from the magazine's own cover and inside pages: teal field, navy pennant, vermilion, eight-point star lattice, arched white list, boxed "strip" running heads. Fonts: Rakkas (headlines), Alegreya (text), Alegreya Sans (interface), Gulzar (Urdu), Amiri (Arabic). Avoid letterspaced uppercase labels, numbered sections, arrows in button text and stat chips.
+- **Design direction (important!):** The user dislikes generic SaaS/AI looks (bubbly cards, pill badges, stat chips, fake emerald/gold boxes, floating chat buttons), and asked for a site that really stands out. The earlier cream-paper/thin-serif/clay version was replaced on 2026-12-30. The look now comes from the magazine's own cover and inside pages: teal field, navy pennant, vermilion, eight-point star lattice, arched white list, boxed "strip" running heads. Fonts: Source Serif 4 bold (headlines), Source Sans 3 (text, transliteration, interface), Gulzar (Urdu), Amiri (Arabic). The owner found Rakkas and Alegreya hard to read; transliteration must be upright, in the full ink colour, never pale italic. Avoid letterspaced uppercase labels, numbered sections, arrows in button text and stat chips.
 - **Motion:** star lattice on the home cover (canvas, `initLattice`) and the reader's 3D page turn (`turnLeaf`). Both respect `prefers-reduced-motion`.
 - **Shared template partials:** `_head`, `_cover` (3D closed book), `_rows`, `_arabic`, `_lightbox`.
 - **Flagship Two-Page Spread Magazine Reader (`/editions/{issue_id}/read`):**
@@ -95,7 +96,7 @@ Until DNS works, test the published site directly on GitHub: `curl --resolve ubq
 - **32 / 32 pytest tests passing** (`.venv/bin/pytest -v`), including regression tests from a full whole-branch code review.
 
 ### F. Public site and search visibility
-- `scripts/build_static.py` crawls the app and writes `_site/`: all pages, `sitemap.xml` (584 URLs), `robots.txt`, `llms.txt`, `search-index.json` and `404.html`. `app/static/static-site.js` runs Search and the Arabic filters in the browser.
+- `scripts/build_static.py` crawls the app and writes `_site/`: all pages, `sitemap.xml` (all pages), `robots.txt`, `llms.txt`, `search-index.json` and `404.html`. `app/static/static-site.js` runs Search and the Arabic filters in the browser.
 - `app/templates/_seo.html` holds canonical links, share previews and structured data. Article pages show their Roman Urdu title, for searches such as "khansi ka totka".
 - The README is written for visitors first. Add each new month to its table. The GitHub description, website link and 20 topics are set.
 - Known difference: browser search matches all words, not the exact phrase, so a few searches return more results than the Python server.
@@ -125,7 +126,7 @@ ubqari-magazine-english/
 │       └── diagram_pages/page_*.jpg    # 7 high-res Naqsh/diagram scan pages
 ├── kb/
 │   ├── ubqari_kb.sqlite                # Multi-edition SQLite + FTS5 database (compiled)
-│   ├── articles/<YYYY-MM>/             # 525 Obsidian/Notion-ready Markdown files
+│   ├── articles/<YYYY-MM>/             # Obsidian/Notion-ready Markdown files
 │   ├── INDEX.md / arabic_compendium.md / margin_notes.md
 │   └── november_2025_kb.json / viewer.html (legacy, local only: they contain bank details, so git ignores them)
 ├── .github/workflows/publish.yml       # Test, build and publish on every push to main
@@ -172,10 +173,10 @@ uv venv --python 3.12 && uv pip install -r requirements-dev.txt
 
 ## 4. Open Next Steps for the Next Agent
 
-1. **Web address, HTTPS and Search Console:** see "Start here" at the top.
+1. **Search Console:** see "Start here" at the top.
 2. **Coolify** is optional and only needed for Ask.
 3. **Adding future monthly Ubqari editions:**
-   - The user wants all of 2025 added. PDFs come from the publisher's own pages (`https://www.ubqari.org/magazine/ubqari-magazine-<month>-2025`), about 366 MB together. **All downloaded to `raw/<YYYY-MM>.pdf`** (git-ignored). December and October are done; once the user has reviewed October, continue with September back to January. Google Drive file IDs:
+   - The user wants all of 2025 added. PDFs come from the publisher's own pages (`https://www.ubqari.org/magazine/ubqari-magazine-<month>-2025`), about 366 MB together. **All downloaded to `raw/<YYYY-MM>.pdf`** (git-ignored). Google Drive file IDs:
      - 2025-01: `1vOgrq7D1RvPEWsTc8B4U0krxhF74M1QZ`
      - 2025-02: `1ytg-kQaKUOPm1usM-qhK-Fmm15GX5Pwd`
      - 2025-03: `1YNvnWkLl6rW6Ahg6rf40Isw--NyOu7U0`
@@ -187,6 +188,11 @@ uv venv --python 3.12 && uv pip install -r requirements-dev.txt
      - 2025-09: `1tp9mZHEdXsqggQ-gJKfvdnuhszQnzsbV`
      - 2025-10: `1srHSHXKYIh5HiBlDlxmKTM7kgEH433CN`
      - 2025-12: `1UFQPPwk0HUwD9jQP_TeTbcwFLo9-Hiwp`
+   - **2026:** January, March, April and May are also downloaded to `raw/<YYYY-MM>.pdf` (68 pages each) and translated. February and June to December 2026 were not found on ubqari.org. Google Drive file IDs:
+     - 2026-01: `1SxuQfQBd1Q2B1-SvGZLik8uvRta-V2Mv`
+     - 2026-03: `1r8XeEBR2D5QhTdkyEPGnEALYaThS6mZV`
+     - 2026-04: `1cuL9phZdgbmXYpXjFWgcoEM0SBWJUyhZ`
+     - 2026-05: `1b75cP6Xa_jhPby51ZsmUDrdbwG0-9SdA`
    - Download the monthly PDF from `https://www.ubqari.org/magazine/<slug>`, render to 200 DPI JPGs, extract into `issues/<YYYY-MM>/extracted/batch_*.json` using the same schema as `issues/2025-11/extracted/`, copy diagram scan pages into `issues/<YYYY-MM>/diagram_pages/`, create `issues/<YYYY-MM>/issue.json` (plus optional `cover.jpg`), run `.venv/bin/python scripts/build_kb.py`, and run `.venv/bin/pytest -v`.
 4. **Optional Deferred Minors (from whole-branch code review — polish only, not blockers):**
    - `scripts/search_kb.py` throws FTS5 syntax error on whitespace-only CLI queries (reuse `sanitize_fts_tokens`).
@@ -199,4 +205,4 @@ uv venv --python 3.12 && uv pip install -r requirements-dev.txt
 
 ## 5. Copy-Paste Prompt for the Incoming Agent
 
-> Read `HANDOFF.md` and `README.md` fully first. Then check whether the DNS record for `ubqari.iamwaqargulzar.com` is live. If it is, turn on HTTPS, check the live site and help me with Google Search Console. If it is not, tell me what is still missing. After that, ask me about the October review before starting September 2025.
+> Read `HANDOFF.md`, `docs/monthly-workflow.md` and `README.md` fully first. Then continue with the newest unfinished month of 2025, and publish each month when it is complete. Help me finish Google Search Console if it is not set up yet.
