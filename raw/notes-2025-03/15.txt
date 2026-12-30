@@ -132,7 +132,7 @@ Lines begin to appear on the fingers of the human body when a person reaches fou
 margin: Header: A practice for being saved from quarrels and court cases: to be saved from unjust cases and quarrels recite Surah Al-Ma'un eleven times daily for 30 days.
 margin: Footer: The bandish of provision: a running business suddenly became dust, wealth slipped from the hands like sand; there is a hard bandish of magic or the effect of a poisonous evil eye; this naqsh is its best solution. (The naqsh is on magazine page 42.)
 ad: Ubqari Hamila Tonic (for pregnancy)
-@@ A Delicious, Health-Giving Drink for Blessed Ramadan (Conclusion) | بقیہ: رمضان المبارک کا لذیذ اور صحت بخش مشروب | Ramazan-ul-Mubarak Ka Lazeez Aur Sehat Bakhsh Mashroob (Baqiya)
+@@ The Delicious and Health-Giving Drink of Ramadan-ul-Mubarak (Conclusion) | بقیہ: رمضان المبارک کا لذیذ اور صحت بخش مشروب | Ramazan-ul-Mubarak Ka Lazeez Aur Sehat Bakhsh Mashroob (Baqiya)
 cat: herbal_remedy
 tags: lemon, children, teething, dysentery, stomach pain, vomiting, churan, ramadan
 sum: The end of the article: lemon for growing children, for stomach pain and vomiting, and a lemon churan.
@@ -148,7 +148,7 @@ For growing children its use, from five to seven drops according to age, makes t
 By the fragrance of lemon every kind of smell, even the smell of fish, goes by rubbing it on. If three masha (about 3 grams) of dried lemon peel and three large cardamoms are boiled in one and a half pao (about 350 grams) of water, sweetened, and drunk sip by sip, the pain of the belly goes. Keep the seeds of the lemon safe. If they are ground and one ratti (about 0.12 gram) of them, mixed in pomegranate water or sharbat, is licked two or three times, every kind of vomiting stops. Put lemons in one seer (about 930 grams) of water with sonth, large cardamom, amla rind and white cumin (the amount in chhatank is misprinted and cannot be read with certainty), cover the vessel, and when the water dries dry them in the sun, then sieve and fill a bottle. This will be an excellent churan for the belly.
 
 [Translator's note: opium is a dangerous and addictive poison; the amount printed is left out on purpose. Dysentery needs a doctor and plenty of fluids. Honey must never be given to a child under one year.]
-@@ Why Is Your Child, at an Innocent Age, Enamoured of the Colourful World? (Conclusion) | بقیہ: آپ کا بچہ معصوم عمر میں رنگین دنیا کا دلدادہ کیوں؟ | Aap Ka Bacha Masoom Umar Mein Rangeen Dunya Ka Dildada Kyun? (Baqiya)
+@@ Why Is Your Child Fond of the Colourful World at an Innocent Age? (Conclusion) | بقیہ: آپ کا بچہ معصوم عمر میں رنگین دنیا کا دلدادہ کیوں؟ | Aap Ka Bacha Masoom Umar Mein Rangeen Dunya Ka Dildada Kyun? (Baqiya)
 cat: guidance
 tags: children, parenting, school, self respect, anger
 sum: The end of the article: talk with children after school, guard their self-respect, and do not take out anger on them.
@@ -161,7 +161,7 @@ and give trust, so that they may think themselves close to you.
 After the child comes from school ask questions about school and try to know what their performance was the whole day. Make friends with them, give importance to their words. Talk about what kind of difficulty they are having during studies, and then advise them in a good manner for its remedy.
 
 Do not take out your anger on children. If you are very angry over something, try to stay normal with your children, because it is often seen that when children come to the father and mother to ask something, they are both worried with some tangle of their own and take out all the anger on the child, and sometimes even raise a hand. This is such an act as by it your children shrink in fear. Their self-respect is wounded, and you will feel that the child who used to come running to you over everything has gone far from you. One wrong manner of yours will make them a victim of an inferiority complex. Take care of this too, that you do not scold or rebuke your child before everyone, because the child feels this an insult to themselves. While explaining to the child do not use hard words, so that the child may feel that even in anger their father and mother are not using wrong words; then they themselves too will avoid using wrong and unseemly language in anger.
-@@ A Healthy Sehri, a Matchless Iftar: Make Ramadan Memorable (Conclusion) | بقیہ: سحری صحت مند، افطار لاجواب! رمضان بنائے یادگار | Sehri Sehatmand, Iftar Lajawab! Ramazan Banaye Yaadgar (Baqiya)
+@@ A Healthy Sehri, a Matchless Iftar! Make Ramadan Memorable (Conclusion) | بقیہ: سحری صحت مند، افطار لاجواب! رمضان بنائے یادگار | Sehri Sehatmand, Iftar Lajawab! Ramazan Banaye Yaadgar (Baqiya)
 cat: guidance
 tags: ramadan, sehri, iftar, tahajjud, shopping, last ten nights, sadqa, laylatul qadr
 sum: The end of the article: light iftar, time for worship before and after sehri, less shopping, and worship and charity in the last ten nights.
@@ -179,7 +179,7 @@ Make a list of necessary shopping, buy it in one or two days and put it aside. G
 In the last ten days be sure to worship at night continually for at least one hour. In this way, whenever Shab-e-Qadr is, the worship of a thousand nights will be written in your record of deeds. Every night set some money aside with the intention of sadqa, even if it is ten rupees, on the last odd night, or give sadqa at once daily. In this way you can earn the reward of giving money in sadqa for a thousand nights.
 
 In short, in the light of the Wise Quran, blessed Ramadan is a means of having us forgiven, which is a few counted days but like an ocean. To take out pearls from it, to catch fish, or only to wet our feet: this depends on us. May Allah Almighty favour us all with the mercies, blessings and happiness of this blessed month, ameen.
-@@ If This Fruit Is Not on the Iftar Spread, Ramadan Is Not Healthy (Conclusion) | بقیہ: افطار دسترخوان پر یہ پھل نہیں تو صحت مند رمضان نہیں | Iftar Dastarkhwan Par Yeh Phal Nahin To Sehatmand Ramazan Nahin (Baqiya)
+@@ Without This Fruit on the Iftar Table There Is No Healthy Ramadan (Conclusion) | بقیہ: افطار دسترخوان پر یہ پھل نہیں تو صحت مند رمضان نہیں | Iftar Dastarkhwan Par Yeh Phal Nahin To Sehatmand Ramazan Nahin (Baqiya)
 cat: herbal_remedy
 tags: melon, melon seeds, face, pimples, sleep, sharbat, cucumber seeds
 sum: The end of the article: a melon-seed face paste, a sweet rice for complexion and sleep, and a cooling drink of seeds.
@@ -190,7 +190,7 @@ grind it in moong lentil or gram flour and make a paste of it, then thin this pa
 
 ### A refreshing drink
 Take melon seeds, a few munaqqa raisins, a few dry cucumber seeds and pumpkin-seed kernels, all in equal weight, grind them, mix in shakkar and make a sharbat, and drink one glass of it on an empty stomach. By this the heat of the heart, brain and stomach will go; the temper will be cheerful the whole day and freshness will be felt.
-@@ In Ramadan Restore the Charm and Beauty of the Skin by Household Tips (Conclusion) | بقیہ: رمضان میں جلد کی دلکشی و رعنائی گھریلو ٹوٹکوں سے بحال | Ramazan Mein Jild Ki Dilkashi o Raanai Gharelu Totkon Se Bahaal (Baqiya)
+@@ The Beauty and Charm of the Skin in Ramadan Restored by Home Tips! (Conclusion) | بقیہ: رمضان میں جلد کی دلکشی و رعنائی گھریلو ٹوٹکوں سے بحال | Ramazan Mein Jild Ki Dilkashi o Raanai Gharelu Totkon Se Bahaal (Baqiya)
 cat: herbal_remedy
 tags: skin, face, cucumber, potato, cornflour, almond oil, lemon, ramadan
 sum: The end of the article: cucumber and potato juice, and a face paste of cornflour, almond oil and lemon.
@@ -201,7 +201,7 @@ body:
 
 ### Cornflour and almond oil
 In two tablespoons of cornflour put two teaspoons of almond oil, mix in a few drops of lemon juice and make a mixture. Apply this paste on the face for fifteen to twenty minutes, then wash it with lukewarm water and dry the skin.
-@@ A Common Habit That Ruins Business and Home (Conclusion) | بقیہ: کاروبار تباہ، گھر برباد کرنے والی عام سی عادت | Karobar Tabah, Ghar Barbaad Karne Wali Aam Si Aadat (Baqiya)
+@@ The Common Habit That Ruins the Business and the Home (Conclusion) | بقیہ: کاروبار تباہ، گھر برباد کرنے والی عام سی عادت | Karobar Tabah, Ghar Barbaad Karne Wali Aam Si Aadat (Baqiya)
 cat: guidance
 tags: anger, health, mind, peace
 sum: The closing lines of the article on anger.
@@ -209,7 +209,7 @@ body:
 (Continued from an earlier page.)
 
 (when you) gain control over anger, you not only make your health better but also give your mind peace.
-@@ Ramadan: the Month of Pardon, Forgiveness, Deliverance and Blessing (Conclusion) | بقیہ: رمضان بخشش، مغفرت، نجات اور برکت کا مہینہ | Ramazan Bakhshish, Maghfirat, Nijaat Aur Barkat Ka Mahina (Baqiya)
+@@ Ramadan! The Month of Pardon, Forgiveness, Freedom and Blessing (Conclusion) | بقیہ: رمضان بخشش، مغفرت، نجات اور برکت کا مہینہ | Ramazan Bakhshish, Maghfirat, Nijaat Aur Barkat Ka Mahina (Baqiya)
 cat: wazifa
 tags: ramadan, laylatul qadr, nafl, twenty seventh night, istighfar, surah qadr, surah ikhlas, surah yaseen, surah waqiah
 sum: The end of the article: the nafl prayers and recitations given for the 23rd, 25th, 27th and 29th nights of Ramadan.

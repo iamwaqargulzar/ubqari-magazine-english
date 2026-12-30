@@ -20,7 +20,7 @@
 
 **Checking DNS from the owner's computer:** that network intercepts plain DNS, so `dig` gives old answers whatever server is named. Use `curl "https://8.8.8.8/resolve?name=ubqari.iamwaqargulzar.com&type=CNAME"` or `gh api repos/iamwaqargulzar/ubqari-magazine-english/pages/health` instead. To open the site while local DNS is stale: `curl --resolve ubqari.iamwaqargulzar.com:443:185.199.108.153 https://ubqari.iamwaqargulzar.com/`
 
-**Then the next month:** the February 2025, then January 2025. Follow `docs/monthly-workflow.md` (steps, style, QR codes, open checks). Commit a month only when all 17 batches exist and the tests pass.
+**Then the next month:** February 2025, then January 2025. Follow `docs/monthly-workflow.md` (steps, style, QR codes, open checks). Commit a month only when all 17 batches exist and the tests pass.
 
 **Owner's wishes:** every printed QR code becomes a working link in the text; fonts must stay easy to read.
 

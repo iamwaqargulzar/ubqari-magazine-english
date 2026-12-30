@@ -4091,7 +4091,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Astaghfirullāhal-‘Aẓīmal-ladhī lā ilāha illā Huwal-Ḥayyul-Qayyūmu wa atūbu ilayh*
 - **Meaning:** I ask forgiveness of Allah the Magnificent, besides Whom there is no god, the Ever-Living, the Sustainer, and I turn to Him in repentance
-- **Appears in:** [Ramadan: the Month of Pardon, Forgiveness, Deliverance and Blessing (Conclusion)](articles/2025-03/158-ramadan-the-month-of-pardon-forgiveness-deliverance-and-blessing.md) (March 2025 (Issue #226), Mag p. 59)
+- **Appears in:** [Ramadan! The Month of Pardon, Forgiveness, Freedom and Blessing (Conclusion)](articles/2025-03/158-ramadan-the-month-of-pardon-forgiveness-freedom-and-blessing-con.md) (March 2025 (Issue #226), Mag p. 59)
 
 ### 162. (In the prayer, on standing from ruku, after "Sami'allahu liman hamidah")
 
@@ -5436,7 +5436,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Bismillāh. Subḥānallāh. Yā Allāh.*
 - **Meaning:** In the name of Allah. Glory be to Allah. O Allah.
-- **Appears in:** [The Month of Shawwal! Read This Wird Only 70 Times and Have Your Needs Granted (Conclusion)](articles/2025-04/144-the-month-of-shawwal-read-this-wird-only-70-times-and-have-your.md) (April 2025 (Issue #227), Mag p. 59)
+- **Appears in:** [The Month of Shawwal! Read This Wird Only 70 Times and Have 70 Needs Granted (Conclusion)](articles/2025-04/144-the-month-of-shawwal-read-this-wird-only-70-times-and-have-70-ne.md) (April 2025 (Issue #227), Mag p. 59)
 
 ### 165. (100 times daily)
 

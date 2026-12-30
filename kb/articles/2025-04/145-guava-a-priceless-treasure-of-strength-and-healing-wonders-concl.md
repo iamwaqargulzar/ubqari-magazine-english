@@ -2,7 +2,7 @@
 id: apr2025_145
 issue_id: 2025-04
 issue: "April 2025 (Issue #227)"
-title_en: "Guava! A Priceless Treasure of Strength and Its Healing Wonders (Conclusion)"
+title_en: "Guava! A Priceless Treasure of Strength and Healing Wonders (Conclusion)"
 title_ur: "بقیہ: امرود! طاقت کا بے بہا خزانہ اور شفائی کمالات"
 title_roman_ur: "Amrood! Taqat Ka Be-Baha Khazana Aur Shifai Kamalaat (Baqiya)"
 category: herbal_remedy
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["bleeding_gums", "guava", "guava_leaves", "gums", "mouth_rinse", "teeth"]
 ---
 
-# Guava! A Priceless Treasure of Strength and Its Healing Wonders (Conclusion)
+# Guava! A Priceless Treasure of Strength and Healing Wonders (Conclusion)
 
 **Urdu Title:** بقیہ: امرود! طاقت کا بے بہا خزانہ اور شفائی کمالات
 **Roman Urdu:** *Amrood! Taqat Ka Be-Baha Khazana Aur Shifai Kamalaat (Baqiya)*

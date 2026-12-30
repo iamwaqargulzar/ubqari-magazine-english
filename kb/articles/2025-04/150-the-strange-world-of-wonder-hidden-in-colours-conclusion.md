@@ -2,7 +2,7 @@
 id: apr2025_150
 issue_id: 2025-04
 issue: "April 2025 (Issue #227)"
-title_en: "The Unique World of Wonder Hidden in Colours! (Conclusion)"
+title_en: "The Strange World of Wonder Hidden in Colours! (Conclusion)"
 title_ur: "بقیہ: رنگوں میں چھپا حیرت کا انوکھا جہاں!"
 title_roman_ur: "Rangon Mein Chhupa Hairat Ka Anokha Jahan! (Baqiya)"
 category: guidance
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["aura", "blue_light", "cellophane", "colour_therapy", "coloured_oil", "coloured_water", "hair", "sunlight"]
 ---
 
-# The Unique World of Wonder Hidden in Colours! (Conclusion)
+# The Strange World of Wonder Hidden in Colours! (Conclusion)
 
 **Urdu Title:** بقیہ: رنگوں میں چھپا حیرت کا انوکھا جہاں!
 **Roman Urdu:** *Rangon Mein Chhupa Hairat Ka Anokha Jahan! (Baqiya)*

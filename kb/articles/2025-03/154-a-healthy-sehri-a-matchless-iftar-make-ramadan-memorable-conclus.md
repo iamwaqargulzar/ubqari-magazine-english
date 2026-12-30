@@ -2,7 +2,7 @@
 id: mar2025_154
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "A Healthy Sehri, a Matchless Iftar: Make Ramadan Memorable (Conclusion)"
+title_en: "A Healthy Sehri, a Matchless Iftar! Make Ramadan Memorable (Conclusion)"
 title_ur: "بقیہ: سحری صحت مند، افطار لاجواب! رمضان بنائے یادگار"
 title_roman_ur: "Sehri Sehatmand, Iftar Lajawab! Ramazan Banaye Yaadgar (Baqiya)"
 category: guidance
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["iftar", "last_ten_nights", "laylatul_qadr", "ramadan", "sadqa", "sehri", "shopping", "tahajjud"]
 ---
 
-# A Healthy Sehri, a Matchless Iftar: Make Ramadan Memorable (Conclusion)
+# A Healthy Sehri, a Matchless Iftar! Make Ramadan Memorable (Conclusion)
 
 **Urdu Title:** بقیہ: سحری صحت مند، افطار لاجواب! رمضان بنائے یادگار
 **Roman Urdu:** *Sehri Sehatmand, Iftar Lajawab! Ramazan Banaye Yaadgar (Baqiya)*

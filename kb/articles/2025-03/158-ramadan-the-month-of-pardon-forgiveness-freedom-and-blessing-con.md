@@ -2,7 +2,7 @@
 id: mar2025_158
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "Ramadan: the Month of Pardon, Forgiveness, Deliverance and Blessing (Conclusion)"
+title_en: "Ramadan! The Month of Pardon, Forgiveness, Freedom and Blessing (Conclusion)"
 title_ur: "بقیہ: رمضان بخشش، مغفرت، نجات اور برکت کا مہینہ"
 title_roman_ur: "Ramazan Bakhshish, Maghfirat, Nijaat Aur Barkat Ka Mahina (Baqiya)"
 category: wazifa
@@ -14,7 +14,7 @@ arabic_blocks_count: 1
 tags: ["istighfar", "laylatul_qadr", "nafl", "ramadan", "surah_ikhlas", "surah_qadr", "surah_waqiah", "surah_yaseen", "twenty_seventh_night"]
 ---
 
-# Ramadan: the Month of Pardon, Forgiveness, Deliverance and Blessing (Conclusion)
+# Ramadan! The Month of Pardon, Forgiveness, Freedom and Blessing (Conclusion)
 
 **Urdu Title:** بقیہ: رمضان بخشش، مغفرت، نجات اور برکت کا مہینہ
 **Roman Urdu:** *Ramazan Bakhshish, Maghfirat, Nijaat Aur Barkat Ka Mahina (Baqiya)*

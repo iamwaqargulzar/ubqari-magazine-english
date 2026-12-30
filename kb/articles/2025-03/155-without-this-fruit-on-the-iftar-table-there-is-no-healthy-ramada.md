@@ -2,7 +2,7 @@
 id: mar2025_155
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "If This Fruit Is Not on the Iftar Spread, Ramadan Is Not Healthy (Conclusion)"
+title_en: "Without This Fruit on the Iftar Table There Is No Healthy Ramadan (Conclusion)"
 title_ur: "بقیہ: افطار دسترخوان پر یہ پھل نہیں تو صحت مند رمضان نہیں"
 title_roman_ur: "Iftar Dastarkhwan Par Yeh Phal Nahin To Sehatmand Ramazan Nahin (Baqiya)"
 category: herbal_remedy
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["cucumber_seeds", "face", "melon", "melon_seeds", "pimples", "sharbat", "sleep"]
 ---
 
-# If This Fruit Is Not on the Iftar Spread, Ramadan Is Not Healthy (Conclusion)
+# Without This Fruit on the Iftar Table There Is No Healthy Ramadan (Conclusion)
 
 **Urdu Title:** بقیہ: افطار دسترخوان پر یہ پھل نہیں تو صحت مند رمضان نہیں
 **Roman Urdu:** *Iftar Dastarkhwan Par Yeh Phal Nahin To Sehatmand Ramazan Nahin (Baqiya)*

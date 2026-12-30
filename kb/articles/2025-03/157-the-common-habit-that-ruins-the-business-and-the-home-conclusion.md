@@ -2,7 +2,7 @@
 id: mar2025_157
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "A Common Habit That Ruins Business and Home (Conclusion)"
+title_en: "The Common Habit That Ruins the Business and the Home (Conclusion)"
 title_ur: "بقیہ: کاروبار تباہ، گھر برباد کرنے والی عام سی عادت"
 title_roman_ur: "Karobar Tabah, Ghar Barbaad Karne Wali Aam Si Aadat (Baqiya)"
 category: guidance
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["anger", "health", "mind", "peace"]
 ---
 
-# A Common Habit That Ruins Business and Home (Conclusion)
+# The Common Habit That Ruins the Business and the Home (Conclusion)
 
 **Urdu Title:** بقیہ: کاروبار تباہ، گھر برباد کرنے والی عام سی عادت
 **Roman Urdu:** *Karobar Tabah, Ghar Barbaad Karne Wali Aam Si Aadat (Baqiya)*

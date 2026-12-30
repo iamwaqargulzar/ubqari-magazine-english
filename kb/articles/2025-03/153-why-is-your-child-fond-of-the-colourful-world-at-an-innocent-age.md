@@ -2,7 +2,7 @@
 id: mar2025_153
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "Why Is Your Child, at an Innocent Age, Enamoured of the Colourful World? (Conclusion)"
+title_en: "Why Is Your Child Fond of the Colourful World at an Innocent Age? (Conclusion)"
 title_ur: "بقیہ: آپ کا بچہ معصوم عمر میں رنگین دنیا کا دلدادہ کیوں؟"
 title_roman_ur: "Aap Ka Bacha Masoom Umar Mein Rangeen Dunya Ka Dildada Kyun? (Baqiya)"
 category: guidance
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["anger", "children", "parenting", "school", "self_respect"]
 ---
 
-# Why Is Your Child, at an Innocent Age, Enamoured of the Colourful World? (Conclusion)
+# Why Is Your Child Fond of the Colourful World at an Innocent Age? (Conclusion)
 
 **Urdu Title:** بقیہ: آپ کا بچہ معصوم عمر میں رنگین دنیا کا دلدادہ کیوں؟
 **Roman Urdu:** *Aap Ka Bacha Masoom Umar Mein Rangeen Dunya Ka Dildada Kyun? (Baqiya)*

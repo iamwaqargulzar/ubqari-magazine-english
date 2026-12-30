@@ -2,7 +2,7 @@
 id: apr2025_144
 issue_id: 2025-04
 issue: "April 2025 (Issue #227)"
-title_en: "The Month of Shawwal! Read This Wird Only 70 Times and Have Your Needs Granted (Conclusion)"
+title_en: "The Month of Shawwal! Read This Wird Only 70 Times and Have 70 Needs Granted (Conclusion)"
 title_ur: "بقیہ: ماہ شوال! صرف 70 بار یہ ورد پڑھیں اور حاجات منوا لیں"
 title_roman_ur: "Mah-e-Shawwal! Sirf 70 Baar Ye Wird Parhein Aur Hajaat Manwa Lein (Baqiya)"
 category: wazifa
@@ -14,7 +14,7 @@ arabic_blocks_count: 1
 tags: ["313", "eid", "nafl", "needs", "sadqa_fitr", "shawwal", "six_fasts", "surah_an-nas"]
 ---
 
-# The Month of Shawwal! Read This Wird Only 70 Times and Have Your Needs Granted (Conclusion)
+# The Month of Shawwal! Read This Wird Only 70 Times and Have 70 Needs Granted (Conclusion)
 
 **Urdu Title:** بقیہ: ماہ شوال! صرف 70 بار یہ ورد پڑھیں اور حاجات منوا لیں
 **Roman Urdu:** *Mah-e-Shawwal! Sirf 70 Baar Ye Wird Parhein Aur Hajaat Manwa Lein (Baqiya)*

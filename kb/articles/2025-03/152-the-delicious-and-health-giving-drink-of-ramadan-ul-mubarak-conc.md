@@ -2,7 +2,7 @@
 id: mar2025_152
 issue_id: 2025-03
 issue: "March 2025 (Issue #226)"
-title_en: "A Delicious, Health-Giving Drink for Blessed Ramadan (Conclusion)"
+title_en: "The Delicious and Health-Giving Drink of Ramadan-ul-Mubarak (Conclusion)"
 title_ur: "بقیہ: رمضان المبارک کا لذیذ اور صحت بخش مشروب"
 title_roman_ur: "Ramazan-ul-Mubarak Ka Lazeez Aur Sehat Bakhsh Mashroob (Baqiya)"
 category: herbal_remedy
@@ -14,7 +14,7 @@ arabic_blocks_count: 0
 tags: ["children", "churan", "dysentery", "lemon", "ramadan", "stomach_pain", "teething", "vomiting"]
 ---
 
-# A Delicious, Health-Giving Drink for Blessed Ramadan (Conclusion)
+# The Delicious and Health-Giving Drink of Ramadan-ul-Mubarak (Conclusion)
 
 **Urdu Title:** بقیہ: رمضان المبارک کا لذیذ اور صحت بخش مشروب
 **Roman Urdu:** *Ramazan-ul-Mubarak Ka Lazeez Aur Sehat Bakhsh Mashroob (Baqiya)*

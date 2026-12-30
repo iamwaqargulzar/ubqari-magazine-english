@@ -163,7 +163,7 @@ body:
 You fasten many expectations to some event of the future. Often these expectations stay unfulfilled. When dreams break, despair and sadness spread. In the state of failure you begin to weave a web of hopes around some other event of the future. In this way this work goes on always, and life becomes a chain of failed hopes.
 
 Remember that life is short and its moments do not stop, so do not waste it. Whatever you have to do, do it now; to wait for golden days is useless. Those who wait for favourable circumstances lose everything. A well-known thinker says: "People always blame circumstances for their own shortcomings and faults, but I do not accept this attitude." Great people always go forward and change the current of circumstances; they are not slaves of circumstances, they rule over them. Readers! So you too learn to rule over your "today"; this is the secret of gaining joys.
-@@ The Month of Shawwal! Read This Wird Only 70 Times and Have Your Needs Granted (Conclusion) | بقیہ: ماہ شوال! صرف 70 بار یہ ورد پڑھیں اور حاجات منوا لیں | Mah-e-Shawwal! Sirf 70 Baar Ye Wird Parhein Aur Hajaat Manwa Lein (Baqiya)
+@@ The Month of Shawwal! Read This Wird Only 70 Times and Have 70 Needs Granted (Conclusion) | بقیہ: ماہ شوال! صرف 70 بار یہ ورد پڑھیں اور حاجات منوا لیں | Mah-e-Shawwal! Sirf 70 Baar Ye Wird Parhein Aur Hajaat Manwa Lein (Baqiya)
 cat: wazifa
 tags: shawwal, nafl, surah an-nas, 313, six fasts, eid, sadqa fitr, needs
 sum: The end of the eight-rak'at nafl of Shawwal with its wazifa of 313, and the rewards told for fitr and the six fasts.
@@ -178,7 +178,7 @@ body:
 The Prophet ﷺ said that a person who keeps six fasts in the month of Shawwal, Allah Almighty will keep them safe on the Day of Judgement from the collar and chains. In one narration it is that for them there is more reward than for six lakh years of worship, the charity of six lakh camels and the freeing of six lakh slaves.
 
 [Translator's note: the page gives no source for these narrations.]
-@@ Guava! A Priceless Treasure of Strength and Its Healing Wonders (Conclusion) | بقیہ: امرود! طاقت کا بے بہا خزانہ اور شفائی کمالات | Amrood! Taqat Ka Be-Baha Khazana Aur Shifai Kamalaat (Baqiya)
+@@ Guava! A Priceless Treasure of Strength and Healing Wonders (Conclusion) | بقیہ: امرود! طاقت کا بے بہا خزانہ اور شفائی کمالات | Amrood! Taqat Ka Be-Baha Khazana Aur Shifai Kamalaat (Baqiya)
 cat: herbal_remedy
 tags: guava, guava leaves, teeth, gums, bleeding gums, mouth rinse
 sum: Guava-leaf water as a rinse for swollen and bleeding gums and bad breath.
@@ -233,7 +233,7 @@ body:
 **Beneficial in every kind of piles:** it is a very proven recipe for bleeding and wind piles. Mix five tola (about 58 ml) of the water of bitter gourd leaves in one pao (about 233 g) of cow's ghee and cook it. When the water has burnt off, by putting the remaining ghee on the lumps of bleeding and wind piles they end completely in a few days, and the burning goes by putting on this recipe only once.
 
 [Translator's note: these statements about cancer come from early laboratory work, not from treating patients. Cancer needs a hospital, and bleeding from the bowel should be examined by a doctor.]
-@@ The Unique World of Wonder Hidden in Colours! (Conclusion) | بقیہ: رنگوں میں چھپا حیرت کا انوکھا جہاں! | Rangon Mein Chhupa Hairat Ka Anokha Jahan! (Baqiya)
+@@ The Strange World of Wonder Hidden in Colours! (Conclusion) | بقیہ: رنگوں میں چھپا حیرت کا انوکھا جہاں! | Rangon Mein Chhupa Hairat Ka Anokha Jahan! (Baqiya)
 cat: guidance
 tags: colour therapy, coloured water, coloured oil, cellophane, blue light, aura, sunlight, hair
 sum: How the article makes "coloured" water and oil by setting glass bottles wrapped in cellophane in the sun, and what it uses them for.
