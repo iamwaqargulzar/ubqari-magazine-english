@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% if latest_issue %}
+<section class="hero" aria-label="Current issue">
+  <canvas class="hero-lattice" id="hero-lattice" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="pennant">
+        <b>{{ latest_issue.issue_number }}</b>
+        <span>{{ latest_issue.month_label }}</span>
+      </div>
+      {% if latest_issue.theme_ur %}<p class="hero-ur" lang="ur" dir="rtl">{{ latest_issue.theme_ur }}</p>{% endif %}
+      <h1>{{ latest_issue.theme_en }}</h1>
+      <p class="hero-deck">All {{ latest_issue.pdf_pages }} pages of Monthly Ubqari in English, with the Arabic as the magazine printed it.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="/editions/{{ latest_issue.issue_id }}/read">Open the magazine</a>
+        <a class="btn btn-line" href="/editions/{{ latest_issue.issue_id }}">See the contents</a>
+      </div>
+    </div>
+    <div class="hero-book">{% with iss = latest_issue %}{% include "_cover.html" %}{% endwith %}</div>
+  </div>
+</section>
+{% endif %}
+
+<section class="needs lattice" aria-labelledby="needs-h">
+  <div class="wrap needs-grid">
+    <div class="needs-ask">
+      <h2 id="needs-h">What are you looking for?</h2>
+      <form class="search-box" action="/search" method="get" role="search">
+        <input type="search" name="q" placeholder="cough, rizq, يا قهار, nazar…" aria-label="Search every issue" />
+        <button class="btn btn-red" type="submit">Search</button>
+      </form>
+      <p>Type in English, Roman Urdu or Arabic. Arabic works with or without vowel marks.</p>
+      {% if not site_url %}<p><a class="link" href="/ask">Or ask a question in your own words</a></p>{% endif %}
+    </div>
+    <ul class="arch">
+      {% for n in needs %}
+      <li><a href="/topics/{{ n.key }}"><b>{{ n.label }}</b><span>{{ n.subtitle }}</span><em>{{ n.count }}</em></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% if name_verse %}
+<section class="verse" aria-label="The verse behind the magazine's name">
+  <div class="wrap">
+    <p class="verse-ar" lang="ar" dir="rtl">{{ name_verse.arabic }}</p>
+    <p class="verse-en">{{ name_verse.translation_en }}</p>
+    <p class="verse-note">The first word is the one on the cover: ubqari. The magazine prints this verse beside its masthead. {{ name_verse.reference }}.</p>
+  </div>
+</section>
+{% endif %}
+
+<section class="wrap block" aria-labelledby="about-h">
+  <h2 class="strip-head" id="about-h"><span>What is Ubqari?</span></h2>
+  <p>{{ about_answer }} <a class="link" href="/about">More about the magazine and this translation</a></p>
+</section>
+
+{% if latest_issue and featured %}
+<section class="wrap block" aria-labelledby="read-h">
+  <h2 class="strip-head" id="read-h"><span>Start reading</span><b>{{ latest_issue.month_label }}</b></h2>
+  <div class="columns">
+    {% if featured.editorial %}
+    <article class="lead">
+      <p class="meta">Editorial, page {{ featured.editorial.mag_pages }}</p>
+      <h3><a href="{{ featured.editorial.url }}">{{ featured.editorial.title_en }}</a></h3>
+      {% if featured.editorial.title_ur %}<p class="ur" lang="ur" dir="rtl">{{ featured.editorial.title_ur }}</p>{% endif %}
+      <p class="lead-text">{{ featured.editorial.summary_en }}</p>
+    </article>
+    {% endif %}
+    <div class="stories">
+      {% for art in featured.wazaif[:2] + featured.herbal[:2] %}
+      <article>
+        <p class="meta">{{ art.category_short }}, page {{ art.mag_pages }}</p>
+        <h3><a href="{{ art.url }}">{{ art.title_en }}</a></h3>
+        <p>{{ art.summary_en }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% endblock %}

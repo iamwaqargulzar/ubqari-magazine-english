@@ -1,0 +1,16 @@
+{
+  "issue_id": "2025-11",
+  "id_prefix": "nov2025",
+  "issue_number": 234,
+  "volume": 20,
+  "number": 5,
+  "month_label": "November 2025",
+  "sort_date": "2025-11-01",
+  "hijri": "Jumada al-Awwal / Jumada al-Thani 1447 AH",
+  "theme_en": "Special Issue on Jinn",
+  "theme_ur": "جنات کا خاص نمبر",
+  "source_url": "https://www.ubqari.org/magazine/ubqari-magazine-november-2025",
+  "pdf_pages": 68,
+  "cover_image": "cover.jpg",
+  "cross_batch_continuations": ["p41_e01"]
+}

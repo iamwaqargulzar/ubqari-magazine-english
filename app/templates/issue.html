@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+{% set base = "/editions/" ~ issue.issue_id %}
+<header class="page-head lattice"><div class="wrap head-with-book">
+  <div>
+    <p class="meta"><a href="/editions">Editions</a> / Issue {{ issue.issue_number }}</p>
+    <h1>{{ issue.month_label }}</h1>
+    {% if issue.theme_ur %}<p class="ur" lang="ur" dir="rtl">{{ issue.theme_ur }}</p>{% endif %}
+    <p>{{ issue.theme_en }}. {{ issue.hijri }}.</p>
+    <div class="actions">
+      <a class="btn btn-red" href="{{ base }}/read">Open the magazine</a>
+      <a class="btn btn-line" href="/compendium?issue={{ issue.issue_id }}">Its Arabic texts</a>
+    </div>
+  </div>
+  {% with iss = issue %}{% include "_cover.html" %}{% endwith %}
+</div></header>
+
+<div class="wrap block">
+  <form class="search-box" action="/search" method="get" role="search">
+    <input type="hidden" name="issue" value="{{ issue.issue_id }}" />
+    <input type="search" name="q" placeholder="Search inside {{ issue.month_label }}" aria-label="Search inside {{ issue.month_label }}" />
+    <button class="btn btn-red" type="submit">Search</button>
+  </form>
+
+  <nav class="tabs" aria-label="Sections of this issue">
+    <a href="{{ base }}?section=highlights" {% if active_section == 'highlights' %}aria-current="page"{% endif %}>Highlights</a>
+    <a href="{{ base }}?section=all" {% if active_section == 'all' %}aria-current="page"{% endif %}>Everything <i>{{ issue.article_count }}</i></a>
+    {% for cat in categories if cat.key not in ('cover', 'toc') %}
+    <a href="{{ base }}?section={{ cat.key }}" {% if active_section == cat.key %}aria-current="page"{% endif %}>{{ cat.short }} <i>{{ cat.count }}</i></a>
+    {% endfor %}
+    <a href="{{ base }}?section=diagrams" {% if active_section == 'diagrams' %}aria-current="page"{% endif %}>Naqsh scans <i>{{ issue.diagram_count }}</i></a>
+    <a href="{{ base }}?section=margins" {% if active_section == 'margins' %}aria-current="page"{% endif %}>Margin notes <i>{{ issue.margin_note_count }}</i></a>
+  </nav>
+
+  {% if active_section == 'highlights' %}
+    {% for heading, group in [("Editorial", [featured.editorial] if featured.editorial else []), ("Wazaif and duas", featured.wazaif), ("Remedies", featured.herbal), ("Naqsh pages", featured.diagrams)] if group %}
+    <section>
+      <h2 class="strip-head"><span>{{ heading }}</span></h2>
+      {% with rows = group %}{% include "_rows.html" %}{% endwith %}
+    </section>
+    {% endfor %}
+  {% elif active_section == 'margins' %}
+    <ol class="rows">
+      {% for mn in margin_notes %}
+      <li>
+        <span class="folio">{{ mn.mag_page if mn.mag_page is not none else '–' }}</span>
+        <p>{{ mn.note }}</p>
+        <a class="util-btn" href="{{ base }}/read?p={{ mn.pdf_page }}">In magazine</a>
+      </li>
+      {% endfor %}
+    </ol>
+  {% else %}
+    {% with rows = articles %}{% include "_rows.html" %}{% endwith %}
+  {% endif %}
+</div>
+{% endblock %}

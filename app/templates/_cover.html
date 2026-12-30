@@ -1,0 +1,11 @@
+{# The closed magazine: real cover when the issue has one, a typeset one when it does not. #}
+<a class="book" href="/editions/{{ iss.issue_id }}/read" aria-label="Open {{ iss.month_label }}">
+  <span class="book-leaves" aria-hidden="true"></span>
+  <span class="book-cover">
+    {% if iss.cover_url %}
+      <img src="{{ iss.cover_url }}" alt="Cover of Ubqari, {{ iss.month_label }}" width="935" height="1210" />
+    {% else %}
+      <span class="book-type"><b lang="ur" dir="rtl">عبقری</b><i>{{ iss.theme_en }}</i><small>{{ iss.month_label }}</small></span>
+    {% endif %}
+  </span>
+</a>

@@ -1,0 +1,243 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip (top): Dam (blowing) of the Ism-e-Azam, 5 October 2025, Sunday after Fajr prayer, Tasbeeh Khana Lahore.",
+        "Left strip (bottom): Twelve and a half million Surah Ikhlas: the practice of eleven Thursdays and wish-filled laddoos has begun. Come and fill your lap with your wishes!",
+        "Bottom strip: Beware. People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Khalis Mustard and Canola Oil",
+        "Ubqari Sabaya perfume"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #233 (October 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 233 اکتوبر 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, October 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "october_2025"
+          ],
+          "summary_en": "Front cover of the October 2025 issue, with its twelve headline articles, the November chilla of Durood Pak at Hajveri Mahal and the coming special issue on jinn.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 233. October 2025, Rabi al-Thani / Jumada al-Awwal 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- The secret of the cure of European youths suffering from complicated illnesses\n- My life's most important message for young girls!\n- The secret of the desert dwellers' strong nerves and sturdy build\n- This practice from Ubqari made me rich and wealthy\n- The secret of living beyond 100 in the modern age\n- The blockage on marriage broke, and such a match came that everyone was amazed\n- A Prime Minister's anguished prayer saved a child's life\n- Read this for whatever you desire! You will get it!\n- I drank neem water, and my face glowed so much that I kept looking at myself\n- A tangy treatment for uric acid! Relief in 7 days\n- Deep, peaceful and sweet sleep! A matchless tip\n- One family, seven funerals!\n\n### Announcements\nUnder the personal supervision of Sheikh-ul-Wazaif in special hours: the chilla of one and a quarter billion Durood Pak, Hajveri Mahal, 20 to 23 November 2025. What you ask for, you will get; what you think of will happen, Allah willing. Extensive arrangement of delicious langar. Tickets to Hajveri Mahal from all over Pakistan are completely free; contact your nearest Ubqari agency holder.\n\nFor the first time in the history of Ubqari, a \"Special Issue on Jinn\". See page 65 for details.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Left margin: A recipe to brighten beauty. Soak one tablespoon of mash daal overnight in a glass vessel and grind it in the morning; leaving the paste on the face for a while ends pimples, acne and spots and brightens the complexion. (Reference: Ubqari, Volume 4.) To find even more astonishing secrets, read the old files of Ubqari and gift them.",
+        "Right margin: Meeting Sheikh-ul-Wazaif. For a meeting token and information about meetings, use only this number: 0322-4688313."
+      ],
+      "ads_skipped": [
+        "Ubqari Aini Surma",
+        "Ubqari Khandani Raaz Shifa",
+        "Ubqari pure orchard honey",
+        "Ubqari Akseer-ul-Badan",
+        "Ubqari Khalis Desi Ghee",
+        "Ubqari Gurdi",
+        "Ubqari Majoon Shifayabi",
+        "Ubqari Sattar Shifain",
+        "Ubqari Neem Soap (Herbal Glow)",
+        "Ubqari Group of Media social media and WhatsApp promotion"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Mash Daal Paste for a Clear, Bright Face",
+          "title_ur": "حسن نکھارنے کا نسخہ",
+          "title_roman_ur": "Husn Nikharne Ka Nuskha",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "beauty",
+            "acne",
+            "skin",
+            "complexion",
+            "lentils"
+          ],
+          "summary_en": "A margin remedy: one tablespoon of mash daal soaked overnight in glass, ground in the morning and left on the face for a while.",
+          "body_en": "A recipe to brighten beauty: soak one tablespoon of mash daal in a glass vessel at night. In the morning grind the daal into a paste. Leaving the paste on the face for a while ends pimples, acne and spots, and the complexion will brighten.\n\n(Reference: Ubqari, Volume 4.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "White or black gram lentil",
+              "roman_ur": "Mash ki daal",
+              "urdu": "ماش کی دال"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Masthead, Subscription and Contact Details",
+          "title_ur": "عبقری لاہور اکتوبر 2025",
+          "title_roman_ur": "Ubqari Lahore, October 2025",
+          "author": null,
+          "category": "misc",
+          "tags": [
+            "masthead",
+            "contact",
+            "subscription"
+          ],
+          "summary_en": "Publication details for the October 2025 issue: editor, volume and issue numbers, price, subscription and contact numbers.",
+          "body_en": "Editor: Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai (Ph.D., America).\n\nIn memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob and Hakim Muhammad Ramzan Chughtai.\n\nSons: Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA voice of the Centre for Spirituality and Peace, free of sectarian and political prejudice.\n\nIssue number 4, volume 20. October 2025, Rabi al-Thani / Jumada al-Awwal 1447 Hijri. Price Rs. 50. Annual membership including postage Rs. 1,440; abroad US$64 a year.\n\n### Contact\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- To order Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- For medical and spiritual consultation with Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Phone hours: 9 AM to 6 PM Pakistan time\n- Suggestions, complaints and contact: 0343-8710009\n- For evidence behind Ubqari's wazaif (\"Akabir Par Aitmad\"): facebook.com/akabirparaitmad\n\nPostal address: Office of Monthly Ubqari, Qurtuba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sundays.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.\n\nThe editor does not necessarily agree with the views of the articles' writers.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77",
+              "arabic": "عَبْقَرِيٍّ حِسَانٍ ۝ فَبِاَيِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i rabbikumā tukadhdhibān.",
+              "translation_en": "...and beautiful, finely woven carpets. So which of the favors of your Lord would you deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): Flood Relief",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن (عبقری ٹرسٹ)",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust)",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "charity",
+            "flood_relief",
+            "ration",
+            "water_filter"
+          ],
+          "summary_en": "The Ubqari Trust reports ration boxes, bedding, clothes and utensils for flood victims in Gilgit-Baltistan, southern Punjab, Khyber Pakhtunkhwa, Sialkot and Gujrat.",
+          "body_en": "### Serving humanity is the greatest good deed\nThe recent flood severely affected people living in different cities and villages of the country, and as a result hundreds of thousands lost their homes, livelihoods and basic facilities. In these difficult conditions the Ubqari Khidmat-e-Khalq Foundation gave excellent service.\n\n### Ration boxes, bedding, clothes, utensils and the necessities of life\nThe foundation's team reached areas across the country hit by the devastating flood, including the cities and areas below, in good time. It gave people the necessities of life: ration boxes of food items, utensils, bedding, clothes and essential household goods, so that the sorrows of the affected families could be eased. This great journey of service is still going on.\n\n- **Gilgit-Baltistan:** Sherot, Shikyot, Pirji, Ghizer, Raushan, Haim, Hakis, Gupis, Mingora\n- **Tehsil Jalalpur Pirwala:** Mauza Jhanbu, Jhanda Miani, Noraja Bhutta\n- **District Lodhran:** Mauza Kotla Shah Rasool, Kotla Chakar, Muradpur, Baitwahi\n- **Khyber Pakhtunkhwa:** Buner, Kogan, Upper Dir, Lower Dir, Kot Dara Qadirnagar, Bakan\n- **Sialkot:** Sambrial, Bakhray Wali, Majra Kalan, Chak Tayyar\n- **Gujrat:** Shahbazpur, Chak Rehman, Nabipur, Sook Kalan, Shadiwal, Taragarh, Qiladar\n\nCome, you too support the Ubqari Khidmat-e-Khalq Foundation in helping the flood victims.\n\nThe foundation serves suffering humanity without distinction of colour or race in these areas: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Table of Contents, October 2025 (Issue #233)",
+          "title_ur": "فہرست مضامین",
+          "title_roman_ur": "Fehrist-e-Mazameen",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "table_of_contents"
+          ],
+          "summary_en": "The printed contents page of the October 2025 issue.",
+          "body_en": "- 3: A frightening and dangerous household problem (Haal-e-Dil)\n- 4: Deep, peaceful and sweet sleep! A matchless tip\n- 5: A witch's dreadful end through the blessed practice of Friday night\n- 6: Apple and pear halwa! A treasure of vitamins\n- 7: Known as ill-omened, made beloved by the light of the Quran\n- 8: Who is the happiest person in the world?\n- 9: The pleasant breezes of October! Benefits you do not know\n- 10: Troubled for years? The hours of acceptance await you!\n- 11: Authentic practices of Hazrat Abu Hamid Haddad\n- 12: The pomelo! Friend of the heart, companion of the liver, healer of the stomach\n- 13: Letters from people tormented by magic, and the cure\n- 14: The art of keeping your beauty as you grow older\n- 15: The journey from the satanic world to the spiritual world!\n- 16: A helpless mother's sigh brings her son back\n- 17: Come, let us teach you the magic of love!\n- 20: A woman's tested observations and experiences\n- 21: The mobile phone ruined my son's future! Please put a block on it\n- 22: A Prime Minister's anguished prayer saved a child's life\n- 23: Life made easy with a rotten onion! An astonishing tip\n- 24: Health through an old hakim's simple remedies\n- 25: The psychologist who became a patient\n- 26: Now there are no fights in my home\n- 27: A tested practice for removing love of a non-mahram from the heart\n- 28: One family, seven funerals\n- 29: Generations suffering the punishment of an old man who cheated\n- 34: Good looks, strength, beauty and matchless health\n- 38: Come, let us make you a complete amil!\n- 39: A born friend of the jinn (serial)\n- 41: This practice from Ubqari made me rich and wealthy\n- 42: Wife and children will not have to listen to people's remarks\n- 43: Charity for the month of October\n- 44: Mental stress, fatigue and body swelling ended with scented oil\n- 45: Coriander and lasooda pickle and plum chutney! Matchless health\n- 46: A practice for meeting the saints, the righteous and the departed\n- 47: The blockage on marriage broke, and such a match came that everyone was amazed\n- 48: My young husband beats me every day!\n- 50: A tangy treatment for uric acid! Relief in 7 days\n- 54: My tested experiences for increasing height!\n- 55: Your dream and Sheikh-ul-Wazaif's clear interpretation\n- 58: The English amil helpless before terrifying jinn\n- 60: My tested practice for ending poverty and becoming loved by all\n- 63: A modern way to cure knee pain\n- 65: Get ready to meet the jinn in November",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: A practice that shakes the world of enchantments! Blow on your hand, and every ailment, magic and illness is burnt to ashes. (2025 spiritual chilla of one and a quarter billion Durood Pak. Good news: transport, coming and going, from all over the country is completely free.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Khoon Rok Shifa"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "An Unusual Account of Hazrat Usman's Spiritual Insight",
+          "title_ur": "حضرت عثمانؓ کے کشف کا انوکھا واقعہ",
+          "title_roman_ur": "Hazrat Usman (RA) Ke Kashf Ka Anokha Waqia",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "hazrat_usman",
+            "kashf",
+            "lowering_the_gaze",
+            "firasat"
+          ],
+          "summary_en": "Hazrat Usman (RA) recognises from a man's eyes that he has been staring at a strange woman, and explains it as insight granted by Allah.",
+          "body_en": "Allama Tajuddin Subki (may Allah have mercy on him) writes in his book Tabaqat that a man, walking along the road, stared at a strange woman with wrong looks. After this the man came into the presence of Ameer-ul-Momineen Hazrat Usman Ghani (may Allah be pleased with him). On seeing him Hazrat Usman said in a very stern tone: you people come before me in such a state that the effects of fornication are in your eyes. The man, burning with anger, said: after the Messenger of Allah ﷺ, has revelation begun to come down on you? How did you learn that the effects of fornication are in my eyes? Ameer-ul-Momineen Hazrat Usman said: revelation does not come down on me, but what I have said is entirely a true word and a real fact. The Holy Lord has granted me such a firasat (light-filled insight) that by it I come to know the states and thoughts of people's hearts.\n\n(Hujjatullah ala al-Alameen, volume 2, p. 862)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Spiritual insight, light-filled discernment",
+              "roman_ur": "Firasat",
+              "urdu": "فراست"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Haal-e-Dil (Editorial): A Frightening and Dangerous Household Problem",
+          "title_ur": "حال دل (ایڈیٹر کے قلم سے): ایک خوفناک اور خطرناک گھریلو مسئلہ",
+          "title_roman_ur": "Haal-e-Dil: Aik Khaufnaak Aur Khatarnaak Gharelu Masla",
+          "author": "Hakim Muhammad Tariq Mahmood Majzoobi Chughtai",
+          "category": "editorial",
+          "tags": [
+            "children",
+            "parents",
+            "time",
+            "migration",
+            "upbringing",
+            "family"
+          ],
+          "summary_en": "The editor warns parents, especially those working abroad, that children need time, affection and patience more than clothes, cars and brands.",
+          "body_en": "What I saw, heard and thought.\n\nWhen you read this article you will feel a jolt, you will be forced to shift in your seat, you will think, and you will also be troubled at what I have written.\n\nAt this time every person in our country, or if not every person then very many people, because I hold meetings every day, wants to go to European countries and tries to settle in the Western world. Going is no mistake, no sin and no wrong. But conditions there finally force a person to be unable to give time to his children, and conditions abroad are such that everyone must do business or a job.\n\nI have been meeting people since 1984, and the experience of nearly 41 years tells me that every person must earn a living and must work hard, otherwise the system of the home cannot run.\n\n### The search for provision and the children's future\nA case came to me recently. A marriage took place and the husband went from Pakistan. As soon as he arrived his wife said: you have to take a job or do business, we will run the house together. That man is from a very well-off landowning family. He said: my condition has become wretched.\n\nAnother woman told her husband: you and I will run the house together. Business or a job is necessary; these things are required. She said that if you do not take a job I will call the emergency police, and she did call them, saying that he does not work and sits idle.\n\nReaders! If someone works hard, that is good, and should not be denied. Islam has disliked laziness and sloth. But when there is no blessing in provision, you will not be able to give time to your children, home, parents, spouse and loved ones. The time when you come home is the time the children go to school or work; the time when you sleep is the time your wife or children get up and go to their studies, school or job. I have accounts of people who see each other's faces after a week, and after a week sit together for a little while. In this way generations slip out of your hands, and then people say that our children are disobedient.\n\n### How will qualities and inner states pass into the next generation?\nWestern society is not at fault. We ourselves must decide how much time to give our children, how to look after them, and how much hard work and effort to put into them. Remember! Inner states, qualities and the pain of the heart pass from heart to heart. Computers, tutors and books do not transfer the things that pass from heart to heart, and for this two things are needed: time and patience!\n\nYou will ask what is meant by patience. You will have to give up your friendships, turn friends' cards and invitations face down, and give time to your children. And at this stage of life you are the cold wire and the young are the hot wire. When hot and cold, that is positive and negative, are both there, electricity will be produced. If both wires are hot, and you did not feel the heat of the young and did not overlook things, there will be an explosion from the two hot wires. Then father, sons and children will not look at each other, will not give time and will not bear each other. Here the parents must make the greater sacrifice. For this reason Islam said: respect your children and honour them; and to the children it said: give your parents respect and love beyond measure, and do not even say \"uff\" to them.\n\n### To make the character of the generations high and great\nThe generations must be looked after. Generations are never made by clothes, cars, houses, brands or food from outside. Parents' love and affection, giving them time continuously and drawing them close continuously, will make the generations, adorn them and let them flourish. And if we forgot our generations, then these same generations will neither come to our graves nor remember us. I have account after account. All my life I have heard sorrows and heard few comforts, seen tears and not seen laughter and smiles. Mostly the sorrows of parents come to me.\n\nA man who washes the dead told this account: I received a phone call and was given the location of a house. When I arrived there were lights in the house and music was playing loudly. I was worried that I had come to the wrong place. The eldest lady of the house came and said: our dead body is lying over towards the servant quarter, take it away. He was the head of the house, the father. He had not died yet; an unclaimed living body was lying there. I said: he has not died. She said: take him, he is about to die. When I hesitated further she said: take him, otherwise I will call the police and say that you came to rob our house. And she said: shroud him, hold the funeral, bury him and send us the bill. Today is our son's birthday at home. In the end, forced, I took him, and that gentleman died.\n\nMy only request is this: give time to your generations, but with patience; and let the generations consider their mother's and father's correction a blessing for themselves.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

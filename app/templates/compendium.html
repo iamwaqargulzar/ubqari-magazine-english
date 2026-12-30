@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head lattice"><div class="wrap">
+  <h1>Arabic texts</h1>
+  <p>Every verse, dua and wazifa the magazine printed, with transliteration, meaning and where it appeared.</p>
+  <form class="search-box" action="/compendium" method="get" role="search">
+    <input type="search" name="q" value="{{ q }}" placeholder="Arabic, surah name or meaning" aria-label="Search the Arabic texts" />
+    {% if active_type %}<input type="hidden" name="type" value="{{ active_type }}" />{% endif %}
+    <select name="issue" onchange="this.form.submit()" aria-label="Edition">
+      <option value="">Every edition</option>
+      {% for iss in all_issues %}<option value="{{ iss.issue_id }}" {{ 'selected' if active_issue == iss.issue_id else '' }}>{{ iss.month_label }}</option>{% endfor %}
+    </select>
+    <button class="btn btn-red" type="submit">Search</button>
+  </form>
+</div></header>
+
+<section class="wrap block">
+  <nav class="tabs" aria-label="Kind of text">
+    <a href="/compendium?q={{ q | urlencode }}&issue={{ active_issue | urlencode }}" {% if not active_type %}aria-current="page"{% endif %}>All <i>{{ total_all }}</i></a>
+    {% for key, label in arabic_type_labels.items() if type_counts.get(key) %}
+    <a href="/compendium?type={{ key }}&q={{ q | urlencode }}&issue={{ active_issue | urlencode }}" {% if active_type == key %}aria-current="page"{% endif %}>{{ label }} <i>{{ type_counts.get(key) }}</i></a>
+    {% endfor %}
+  </nav>
+  <div class="arabic-list">
+    {% for ab in items %}{% include "_arabic.html" %}{% else %}<p>No Arabic text matched. Try fewer letters, or another kind of text.</p>{% endfor %}
+  </div>
+</section>
+{% endblock %}

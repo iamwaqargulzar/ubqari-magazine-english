@@ -1,0 +1,800 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore — Issue #234 (November 2025): Special Issue on Jinn",
+          "title_ur": "ماہنامہ عبقری لاہور (234) — نومبر 2025ء: جنات کا خاص نمبر",
+          "title_roman_ur": "Mahnama Ubqari Lahore (234) — November 2025: Jinnat Ka Khas Number",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "issue-234",
+            "november-2025",
+            "jinn-special-issue",
+            "durood-pak-chilla",
+            "sheikh-ul-wazaif"
+          ],
+          "summary_en": "Front cover of Monthly Ubqari Lahore Issue #234 (November 2025 / Jumada al-Awwal–Jumada al-Thani 1447 AH), the first-ever Special Issue on Jinn, featuring 17 cover headlines, announcements for the 1.25 Billion Durood Pak Chilla (2025 and 2026), Sheikh-ul-Wazaif's upcoming Lahore and Karachi visits, and a fraud warning.",
+          "body_en": "Publication: Monthly Ubqari Lahore (ماہنامہ عبقری لاہور), Issue #234, November 2025 / Jumada al-Awwal – Jumada al-Thani 1447 AH. Price: Rs. 50/-.\n\nTaglines:\n- For discerning men and dignified women, which even children can read (باذوق مردوں اور باوقار خواتین کے لئے جسے بچے بھی پڑھ سکتے ہیں).\n- Solution to the whole household's physical ailments, mental perplexities, and spiritual problems (گھر بھر کی جسمانی بیماریوں، ذہنی الجھنوں اور روحانی مسائل کا حل).\n\nCover Feature — For the First Time in Ubqari's History: Special Issue on Jinn, In Your Hands (جنات کا خاص نمبر آپ کے ہاتھوں میں):\n1. Keep Jinn happy in your homes!\n2. Guaranteed relief from chronic cough and asthma! An unmatched decoction (joshanda).\n3. Which medicine cures every disease? The Jinn revealed it.\n4. Take an extraordinary remedy (totka) from Jinn to reduce a large belly.\n5. If you wish to befriend Jinn, touch your tongue to the roof of your mouth.\n6. Never throw pubic and underarm hair into the drain.\n7. An elixir cure for diabetes revealed by Jinn.\n8. Success in your goal within seven days! A guaranteed spiritual practice (amal).\n9. Learn the secret of finding treasures from a Baghdadi Jinn.\n10. Attack of wicked Jinn on a girl during her menstrual period (khas ayyam)!\n11. Tell your daughter not to leave her hair untied at night! Advice from the Jinn.\n12. The unmatched remedy from the land of Arabia! Cure for every disease.\n13. Love affairs and romances of Jinn.\n14. Protection from wicked Jinn during marital intimacy.\n15. How do Muslim Jinn get married?\n16. A tried-and-tested secret to make the brain like a computer and the body like steel.\n17. Whoever was given this remedy was blessed with children! You try it too.\n\nEvent Announcements:\n- 1.25 Billion Durood Pak Chilla (سوا ارب درود پاک چلہ): 20 to 23 November 2025. Completely free ticket to Hajweri Mahal from all over Pakistan; contact your nearest Ubqari agency holder.\n- In Sha Allah (إِنْ شَاءَ اللّٰهُ), 1.25 Billion Durood Pak Chilla Gathering 2026: Next year, Thursday 19 November to Sunday 22 November 2026.\n- Arrival of Sheikh-ul-Wazaif at Moti Masjid, Shahi Qila (Lahore Fort), Lahore: Sunday, 14 December 2025 at 10:00 AM.\n- Arrival of Sheikh-ul-Wazaif at Gosha-e-Durood-o-Salam, Karachi: Sunday, 28 December 2025 at 1:00 PM.\n\nFraud Warning (Khabardar!):\nPeople have set themselves up as spiritual healers (amil), hakims, pirs, khalifas, disciples, or friends in the name of Sheikh-ul-Wazaif. Protect your wealth, life, and faith! Report such individuals via WhatsApp or SMS at +92 343 871 0009.",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": null,
+              "arabic": "إِنْ شَاءَ اللّٰهُ",
+              "transliteration": "In shā'a Allāh",
+              "translation_en": "If Allah wills."
+            }
+          ],
+          "key_terms": [
+            {"term_en": "Jinn", "roman_ur": "Jinnat", "urdu": "جنات"},
+            {"term_en": "decoction", "roman_ur": "joshanda", "urdu": "جوشاندہ"},
+            {"term_en": "folk/home remedy", "roman_ur": "totka", "urdu": "ٹوٹکہ"},
+            {"term_en": "spiritual practice", "roman_ur": "amal", "urdu": "عمل"},
+            {"term_en": "40-day / intensive spiritual retreat", "roman_ur": "chilla", "urdu": "چلہ"},
+            {"term_en": "menstrual days", "roman_ur": "khas ayyam", "urdu": "خاص ایام"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Left strip (top): Arrival of Sheikh-ul-Wazaif at Moti Masjid, Shahi Qila, Lahore — Sunday, 14 December 2025 at 10:00 AM.",
+        "Left strip (bottom): Arrival of Sheikh-ul-Wazaif at Gosha-e-Durood-o-Salam, Karachi — Sunday, 28 December 2025 at 1:00 PM.",
+        "Bottom strip: Beware of impostors posing as amil, hakim, pir, khalifa, disciple, or friend in the name of Sheikh-ul-Wazaif; report via WhatsApp/SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Akseer-ul-Badan (اکسیر البدن) — physical weakness tonic (Order: 0304-1112261)"
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Treatment for Leukorrhea Using Whole Green Gram (Sabit Moong)",
+          "title_ur": "لیکوریا کا علاج",
+          "title_roman_ur": "Leukorrhea Ka Ilaj",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "leukorrhea",
+            "womens-health",
+            "sabit-moong",
+            "green-gram",
+            "margin-tip",
+            "herbal-remedy"
+          ],
+          "summary_en": "A simple Unani/household remedy from Ubqari Volume 8 using finely ground whole green gram (sabit moong) taken on an empty stomach with water to treat leukorrhea.",
+          "body_en": "Treatment for Leukorrhea (لیکوریا کا علاج):\nTake one chhatank (approximately 58–60 grams) of whole green gram (sabit moong / ثابت مونگ), clean it thoroughly, and grind it finely into a powder. Taking one teaspoon on an empty stomach in the morning (subah nahar munh) with water for some time brings healing.\n\nReference: Ubqari Volume No. 8 (عبقری جلد نمبر 8). To discover even more astonishing secrets, read and gift old bound files/volumes of Ubqari.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "leukorrhea", "roman_ur": "leukorrhea", "urdu": "لیکوریا"},
+            {"term_en": "whole green gram / mung bean", "roman_ur": "sabit moong", "urdu": "ثابت مونگ"},
+            {"term_en": "unit of weight (~58–60 grams)", "roman_ur": "chhatank", "urdu": "چھٹانک"},
+            {"term_en": "on an empty stomach in the morning", "roman_ur": "subah nahar munh", "urdu": "صبح نہار منہ"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Left margin: Treatment for Leukorrhea — Clean 1 chhatank (~58–60g) of whole green gram (sabit moong) and grind finely. Take 1 teaspoon every morning on an empty stomach with water for some time for healing (Ref: Ubqari Vol. 8).",
+        "Right margin: Meeting with Sheikh-ul-Wazaif — For appointment tokens and information regarding meeting Sheikh-ul-Wazaif, use only this number: 0322-4688313."
+      ],
+      "ads_skipped": [
+        "Ubqari Surma Aini (سرمہ عینی)",
+        "Ubqari Khandani Raaz-e-Shifa (خاندانی راز شفاء)",
+        "Ubqari Baghat Ka Khalis Shahad (باغات کا خالص شہد)",
+        "Ubqari Khalis Desi Ghee (خالص دیسی گھی)",
+        "Ubqari Akseer-ul-Badan (اکسیر البدن)",
+        "Ubqari Gurdi (گردی)",
+        "Ubqari Majoon Shifayabi (معجون شفایابی)",
+        "Ubqari Sattar Shifain (ستر شفائیں)",
+        "Ubqari Herbal Glow Neem Soap (ہربل گلو نیم سوپ)",
+        "Ubqari Group of Media social media & WhatsApp promotion"
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Publication Masthead, Editorial Credits, and Contact Directory",
+          "title_ur": "ماہنامہ عبقری لاہور — تعارف و رابطہ تفصیلات",
+          "title_roman_ur": "Mahnama Ubqari Lahore — Ta'aruf o Rabta Tafseelat",
+          "author": null,
+          "category": "misc",
+          "tags": [
+            "masthead",
+            "metadata",
+            "contacts",
+            "subscription",
+            "editor"
+          ],
+          "summary_en": "Masthead, Qur'anic motto (Surah Ar-Rahman 55:76–77), editorial credits, subscription rates, office address, and official helpline numbers for Monthly Ubqari Issue #234 (Vol. 20, No. 5, November 2025).",
+          "body_en": "Qur'anic Motto at Top Right:\nعَبْقَرِيٍّ حِسَانٍ ۝ فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ (Al-Qur'an, Surah Ar-Rahman 55:76–77 — '...and beautiful, finely woven carpets. So which of the favors of your Lord would you deny?')\n\nDedication (In Memory of): Hazrat Khwaja Syed Muhammad Abdullah Hajweri Ubqari Majzoobi (RA) and Janab Hakeem Muhammad Ramzan Chughtai (RA).\nEditor: Sheikh-ul-Wazaif Hazrat Hakeem Muhammad Tariq Mahmood Majzoobi Chughtai (Damat Barakatuhum-ul-Aaliyah), PhD (USA).\nSons (Sahibzadgan): Peer Rumi Ubqari, Peer Shibli Ubqari, Peer Ghazali Ubqari.\nMotto: Spokesperson of Markaz-e-Roohaniyat-o-Aman (Center of Spirituality and Peace) — Free from sectarianism and political biases.\n\nIssue Details: Monthly Ubqari Lahore, Issue No. 5, Volume No. 20, November 2025 / Jumada al-Awwal – Jumada al-Thani 1447 AH.\nPricing: Single issue Rs. 50/-; Annual membership Rs. 1,440; Overseas annual subscription US $64.\nRegistration No.: RP/6237/L/S/10/1534.\n\nOfficial Contacts:\n- Suggestions, complaints & WhatsApp contact: 0343-8710009\n- Tokens for meeting Sheikh-ul-Wazaif: 0322-4688313\n- Order Ubqari books and medicines from home: 0304-1112261\n- Join Ubqari Official WhatsApp Group: +92-332-7552382, +92-321-4343500\n- Medical & spiritual consultation with Sheikh-ul-Wazaif's Assistants: 042-37597605, 042-37552384, 042-37425801-3 (Phone timings: 9:00 AM to 6:00 PM Pakistan Time)\n- Authentic proofs of Ubqari wazaif (Akabir par Aitimad): Facebook/Instagram `/akabirparaitmad`\n\nAddress & Imprint: Office of Monthly Ubqari, Qurtuba Chowk, Ubqari Street, Mozang Chungi, Lahore (Closed on Sundays). Published by Muhammad Tariq Mahmood; printed at Izhar Sons Printers, Ganpat Road, Lahore, and published from Mozang, Lahore.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77",
+              "arabic": "عَبْقَرِيٍّ حِسَانٍ ۝ فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i rabbikumā tukadhdhibān.",
+              "translation_en": "...and beautiful, finely woven carpets. So which of the favors of your Lord would you deny?"
+            }
+          ],
+          "key_terms": [
+            {"term_en": "Master of Litanies/Spiritual Practices (title)", "roman_ur": "Sheikh-ul-Wazaif", "urdu": "شیخ الوظائف"},
+            {"term_en": "Trust in the Pious Predecessors", "roman_ur": "Akabir par Aitimad", "urdu": "اکابر پر اعتماد"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): Flood Relief and Humanitarian Appeal",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن (عبقری ٹرسٹ) — دکھی اور پریشان حال لوگوں کیلئے آخری امید!",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust) — Dukhi Aur Pareshan Haal Logon Ke Liye Aakhri Umeed!",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "charity",
+            "ubqari-trust",
+            "flood-relief",
+            "jalalpur",
+            "langar",
+            "winter-relief",
+            "donations"
+          ],
+          "summary_en": "Progress report and donation appeal by Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust) detailing flood relief across Khyber Pakhtunkhwa and Punjab, daily langar in Tehsil Jalalpur, upcoming winter distribution of warm clothes and blankets, and bank account details.",
+          "body_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust) — The Last Hope for Distressed and Suffering People!\n\nThe recent floods severely affected residents of various cities and villages across the country, depriving hundreds of thousands of people of their homes, livelihoods, and basic necessities. Rehabilitation work for flood victims by Ubqari Khidmat-e-Khalq Foundation is actively underway. In providing immediate relief to flood-affected families across the country—including Khyber Pakhtunkhwa and Punjab—Ubqari Khidmat-e-Khalq rendered timely and exemplary services, a summary of which was presented in the previous October 2025 issue of Ubqari and on Ubqari social media. Ration boxes, utensils, clothes, food items, and daily necessities were delivered to distressed and suffering people.\n\nEven now, Ubqari community meals (langar) are being distributed daily without interruption to flood victims—especially in the city and villages of Tehsil Jalalpur—benefiting thousands of people. Across the country, hundreds of thousands of flood victims are forced to live under the open sky. With the arrival of winter, distributing warm clothing, bedding, and blankets is no less than a source of hope and comfort for flood victims, and the Ubqari team is working diligently toward this.\n\nJoin Hands With Us in This Hour of Hardship and Trial!\nUbqari Khidmat-e-Khalq Foundation serves suffering humanity without discrimination of color or race across the following departments:\n- Earthquake victims (زلزلہ زدگان)\n- Flood victims (سیلاب متاثرین)\n- Monthly ration distribution (ماہانہ راشن تقسیم)\n- Water filter plants (واٹر فلٹر پلانٹ)\n- Health and medical facilities (صحت میڈیکل کی سہولیات)\n- Dowry items for poor girls (غریب بچیوں کیلئے جہیز کا سامان)\n\nThe trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "service to humanity", "roman_ur": "khidmat-e-khalq", "urdu": "خدمت خلق"},
+            {"term_en": "free community meal / charity kitchen", "roman_ur": "langar", "urdu": "لنگر"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Table of Contents — November 2025 (Issue #234)",
+          "title_ur": "فہرست مضامین",
+          "title_roman_ur": "Fehrist-e-Mazameen",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "table-of-contents",
+            "index",
+            "issue-234"
+          ],
+          "summary_en": "Complete Table of Contents for Monthly Ubqari Issue #234 (November 2025), listing all 43 articles from Mag Page 3 through Mag Page 65.",
+          "body_en": "Table of Contents (فہرست مضامین):\n- Page 3: The Irony of Time: Curses Follow Behind (Haal-e-Dil) — زمانہ کی ستم ظریفی بددعائیں پیچھے ہیں (حال دل)\n- Page 4: A Dark Life Full of Sorrows Lit Up! — دکھوں بھری اندھیری زندگی چمک اٹھی!\n- Page 5: Blessings of Spiritual Affiliation (Nisbat) and Punishment of Disrespect! — نسبت کی برکتیں اور بے قدری کی سزا!\n- Page 6: Wazaif, Taweezat, Spiritual and Medical Remedies Revealed by Jinn! — جنات کے بتائے وظائف، تعویذات، روحانی و طبی ٹوٹکے!\n- Page 7: The Auspicious Hour for Writing a Tongue-Binding (Zaban Bandi) Amulet — زبان بندی کا تعویذ لکھنے کی ساعت\n- Page 8: Pious Jinn Who Assist a Healer — معالج کا ساتھ دینے والے نیک جنات\n- Page 9: How Little Time Does It Take for a Wicked Jinn to Turn to Ashes! — شریر جن کو راکھ بننے میں دیر ہی کتنی لگتی ہے!\n- Page 10: The Jinn Who Asked for a Daughter's Hand in Marriage Finally Failed — بیٹی کا رشتہ مانگنے والا جن بالآخر ناکام ہو گیا\n- Page 11: Medical Remedies of Jinn Dedicated to Humans — جنات کے طبی ٹوٹکے انسانوں کے نام\n- Page 12: Take an Extraordinary Remedy from Jinn to Reduce a Large Belly — بڑا پیٹ کم کرنے کا انوکھا ٹوٹکہ جنات سے لیجئے\n- Page 13: The Cat-Pawed Jinn Is My Friend! — بلی کے ہاتھ والا جن میرا دوست ہے!\n- Page 14: A Journey to a Strange World Inside the River — دریا میں انوکھی دنیا کی سیر\n- Page 15: Obtain Treasures of Blessings from Jinn — جنات سے برکات کے خزانے پائیے\n- Page 16: Thieves Exist Among Jinn Too! — جنات میں بھی چور موجود ہیں!\n- Page 17: The Massive, Heavy Jinn — بھاری بھرکم جن\n- Page 20: Advice of a Perfected Dervish — ایک کامل درویش کی نصیحت\n- Page 21: Jinn's Naqsh (Talisman) for Tongue-Binding (Zaban Bandi) — جنات کا نقش برائے زبان بندی\n- Page 22: The Wazifa of a Companion (Sahabi) Jinn — صحابی جن کا وظیفہ\n- Page 23: One Word from Hazrat Ali (RA) for Protection Against Wicked Jinn — حضرت علیؓ کا شریر جنات سے بچنے کیلئے ایک لفظ\n- Page 24: Recite Two Verses and Find Deliverance! A Jinn's Challenge — دو آیات پڑھیں اور نجات پائیں! جن کا چیلنج\n- Page 25: Take Useful Advice from Famine-Stricken Jinn — قحط زدہ جنات سے کام کی بات لیجئے\n- Page 26: Pursued by Women of a Jinn Tribe — جناتی قبیلہ کی عورتوں کا پیچھا\n- Page 27: Severe Attack of Jinn and Protection from the Unseen — جنات کا سخت حملہ اور غیب سے حفاظت\n- Page 28: The Spiritual Practice (Amal) That Blinds Satan — شیطان کو اندھا کر دینے والا عمل\n- Page 29: Hunted a Jinn Mistaking It for a Goat! How Did That Happen? — بکرا سمجھ کر جن کا شکار کر لیا! بھلا کیسے؟\n- Page 34: A Pious Jinn Who Saved Someone from the Jaws of Death! — موت کے منہ سے بچانے والا ایک نیک جن!\n- Page 38: Favorite Foods of the Jinn — جنات کی مرغوب غذائیں\n- Page 39: Jinn Infatuated with Beauty and Charm — حسن و جمال کے عاشق جنات\n- Page 41: Waiting Restlessly and Anxiously for a Jinn — بے چینی و بے قراری سے جن کا انتظار\n- Page 42: That Female Jinn (Jinni) Has Been with Me for Twenty-Seven Years — ستائیس سال سے وہ جنی میرے ساتھ ہے\n- Page 43: A Unique and Dignified Jinn Wedding Ceremony — جناتی شادی کی انوکھی پر وقار تقریب\n- Page 44: Graves of Jinn in Our Graveyards — جنات کی قبریں ہمارے قبرستانوں میں\n- Page 45: Yes! Protection from Jinn Is Possible! — جی ہاں! جنات سے حفاظت ممکن ہے!\n- Page 46: Take Sips of Health at the Onset of Winter — ٹھنڈ کے آغاز پر صحت مندی کے گھونٹ لیجئے\n- Page 47: Remedies to Look Young in Advancing Age! — بڑھتی ہوئی عمر میں جوان نظر آنے کے ٹوٹکے!\n- Page 48: Guaranteed Relief from Chronic Cough and Asthma! — پرانی کھانسی، دمہ سے یقینی نجات!\n- Page 50: Charity (Sadaqah) for the Month of November — ماہ نومبر کا صدقہ\n- Page 54: Mothers Worried About Children's Illnesses Must Read — بچوں کی بیماریوں سے پریشان مائیں ضرور پڑھیں\n- Page 55: Dreams and Sheikh-ul-Wazaif's Enlightening Interpretation — خواب اور شیخ الوظائف کی روشن تعبیر\n- Page 58: A Tried-and-Tested Remedy to Say Goodbye to Obesity! — موٹاپے کو الوداع کہنے کا آزمودہ ٹوٹکہ!\n- Page 60: Blessed with a Moon-Like Son Through a Lahooti Practice! — لاہوتی عمل سے چاند جیسا بیٹا ملا!\n- Page 63: The Lifelong Friend of Jinn (Serialized) — جنات کا پیدائشی دوست (سلسلہ وار)\n- Page 65: Experiences of Rumi (Tajribat-e-Rumi) — تجربات رومی\n\nEditorial Disclaimer: It is not necessary for the Editor to agree with the contributor (ایڈیٹر کا مضمون نگار سے متفق ہونا ضروری نہیں).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "table of contents", "roman_ur": "fehrist-e-mazameen", "urdu": "فہرست مضامین"},
+            {"term_en": "tongue-binding amulet", "roman_ur": "zaban bandi ka taweez", "urdu": "زبان بندی کا تعویذ"},
+            {"term_en": "charity", "roman_ur": "sadaqah", "urdu": "صدقہ"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [],
+      "ads_skipped": []
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Feat of Magic or the Miracle of Supplication!",
+          "title_ur": "جادو کا کرشمہ یا دعا کی کرامت!",
+          "title_roman_ur": "Jadu Ka Karishma Ya Dua Ki Karamat!",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "imam-hasan",
+            "dua",
+            "karamat",
+            "miracle",
+            "zubair-bin-awwam"
+          ],
+          "summary_en": "An account from Rawdat al-Shuhada in which Hazrat Imam Hasan (RA) prayed under a dry date palm and it instantly turned green and bore fresh ripe dates, demonstrating the power of accepted supplication over magic.",
+          "body_en": "Hazrat Imam Hasan (RA) once passed by a garden of date palms whose trees had all dried up. A son of Hazrat Zubair bin al-Awwam (RA) was accompanying him. He encamped in that very garden, and the attendants spread his bedding under the base of a dry tree. The son of Hazrat Zubair humbly remarked: 'O son of the Messenger of Allah (peace and blessings be upon him)! If only there were fresh dates on this dry tree, we could eat to our fill.'\n\nHearing this, Hazrat Imam Hasan (RA) made supplication (dua), and suddenly within minutes that dry tree became completely lush and green, and fresh ripe dates grew upon it. Witnessing this scene, a camel-driver (shutar-ban) exclaimed: 'By God! This is a feat of magic!' Hearing this, Ibn Zubair sternly rebuked him and said: 'This is not magic; rather, it is the miracle (karamat) of the accepted supplication of the prince of the Messenger of Allah (peace and blessings be upon him).' Then the people plucked dates from the tree, and all the companions ate to their heart's content.\n\nReference: Rawdat al-Shuhada, Chapter 6, Page 109 (روضۃ الشہداء، باب 6، صفحہ 109).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "saintly miracle", "roman_ur": "karamat", "urdu": "کرامت"},
+            {"term_en": "accepted supplication", "roman_ur": "dua-e-maqbool", "urdu": "دعائے مقبول"},
+            {"term_en": "camel-driver", "roman_ur": "shutar-ban", "urdu": "شتربان"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Guaranteed Deliverance from Every Worry, Difficulty, Distress, and Perplexity (Hadith on Durood)",
+          "title_ur": "ہر فکر، مشکل، پریشانی اور الجھن سے یقینی نجات",
+          "title_roman_ur": "Har Fikr, Mushkil, Pareshani Aur Uljhan Se Yaqeeni Nijat",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "durood",
+            "hadith",
+            "tirmidhi",
+            "ubayy-bin-kab",
+            "relief-from-worry",
+            "forgiveness"
+          ],
+          "summary_en": "Hadith of Hazrat Ubayy bin Ka'b (RA) from Jami' at-Tirmidhi showing that devoting all of one's supplication time to sending Durood upon the Prophet (PBUH) brings sufficiency for all worries and forgiveness of sins.",
+          "body_en": "Hazrat Ubayy bin Ka'b (RA) submitted: 'O Messenger of Allah (peace and blessings be upon him)! I send abundant Durood (blessings) upon you; how much of my supplication time should I assign to it?' The Noble Prophet (peace and blessings be upon him) replied: 'As much as your heart desires.'\n\nHazrat Ubayy bin Ka'b (RA) asked: 'O Messenger of Allah (peace and blessings be upon him), one-fourth?' He (peace and blessings be upon him) replied: 'It is up to you, and if you increase it, it is better for you.'\n\nHazrat Ubayy bin Ka'b (RA) asked: 'Should I make it half?' He (peace and blessings be upon him) replied: 'It is up to you, and if you increase it, it is even better.'\n\nHe asked: 'Should I make it two-thirds?' He (peace and blessings be upon him) replied: 'It is up to you, and if you increase it, it is better for you.'\n\nHe submitted: 'O Messenger of Allah (peace and blessings be upon him)! Then I devote all of my time to sending Durood upon you.' The Prophet (peace and blessings be upon him) said: 'In that case, all of your worries will be sufficed (taken care of), and your sins will be forgiven.'\n\nReference: Jami' at-Tirmidhi (ترمذی).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "blessings upon the Prophet", "roman_ur": "durood", "urdu": "درود"},
+            {"term_en": "sufficiency / being taken care of", "roman_ur": "kifayat", "urdu": "کفایت"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p03_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Haal-e-Dil (Editorial): The Irony of Time — Curses Follow Behind!",
+          "title_ur": "حال دل (ایڈیٹر کے قلم سے): زمانہ کی ستم ظریفی بددعائیں پیچھے ہیں!",
+          "title_roman_ur": "Haal-e-Dil (Editor Ke Qalam Se): Zamana Ki Sitam-Zareefi Bad-Duain Peechay Hain!",
+          "author": "Editor (Sheikh-ul-Wazaif Hakeem Muhammad Tariq Mahmood Chughtai)",
+          "category": "editorial",
+          "tags": [
+            "editorial",
+            "haal-e-dil",
+            "parents",
+            "filial-piety",
+            "disrespect",
+            "curses",
+            "blessings"
+          ],
+          "summary_en": "The Editor recounts a real-life account of a prosperous household whose five sons mocked, mistreated, and ignored their hardworking elderly father; after the father's death, his curses ruined the entire family into destitution, illustrating the generational power of parents' blessings and curses.",
+          "body_en": "From the Editor's Pen — What I Saw, Heard, and Thought:\n\nHe began narrating: 'I became a guest at a house—actually, not really a guest, I was a political fugitive! I had an affiliation with a certain political party; times changed, the regime changed, circumstances shifted, and now I was hiding and fleeing from enemies. There was an elderly friend of my father's; I went to his house. He welcomed me with love. I stayed in a narrow, dark room of the house, and not a soul knew about it.' Taking a deep sigh, he said: 'Many years have passed since that incident.'\n\nCards, Paan, Alcohol, and Gambling — That Was Their Entire Life:\n'I used to come and sit in the courtyard, trying to lend him a hand. He had five sons and three daughters. The sons would play cards late into the night; some chewed paan, some drank alcohol, some gambled, and woke up late in the morning. Their disrespect toward their father knew no bounds; I never saw or heard a single word of courtesy or respect for the father. For several weeks I kept witnessing this life: the father did all the household chores and honored and accommodated visiting guests; they had no duty except hurling abuses, alcohol, gambling, cards, and sleeping. The old father kept slaving away and wearing himself down, and he poured his entire life into this. I stayed there for a few weeks and then left, carrying a scar in my heart that such a life also exists—which people consider insignificant, yet it is extremely dangerous. Such humiliation of a father, such degradation! The mother had already passed away earlier. The episode passed; it was learned that a few years later, Baba Ji passed away. I attended his funeral; there was no sign of sorrow on anyone's face—artificial grief, artificial formal words, artificial talk, that was all their life was. This was their way. After offering condolences, I returned; then a realization dawned.'\n\nThe Father Took Away Fortune, Blessing, Luck, and Destiny with Him:\n'A few years later, a man came to my home. I was told that a guest wanted to see me. When that guest came before me, it was the middle son of that very Baba Ji. His appearance from head to toe revealed that his condition was bad—worse than one could imagine. He came, I showed him respect, seated him, and asked how he was doing. He began saying: \"While our father was alive, we had everything; we did not value him. When our father left, he took away fortune (bakht), blessing (barakat), luck (naseeb), and destiny (muqaddar) with him. Nothing is left—everything is finished. For some time we got by selling our belongings; now only this body remains to be sold, and no one is willing to buy even this body.\" He was sobbing with tears and saying with regret: \"Our father did not depart pleased with us. Sometimes we would torment him so much that our father would curse us, and his curses used to have no effect on us.\"'\n\n'This Old Man Has Lost His Mind!':\n'\"Sometimes we brothers would say to one another: 'This old man has lost his mind! He just keeps barking and babbling, keeps giving curses.' In fact, we would get irritated and torment him even more. He would cry, yet all day long he worried about our household. Thus life passed, but the curses our father left upon us forever because of our tormenting, humiliating, and distressing him—those very curses devoured us. Those curses wiped out everything we had. Nothing of ours remains.\" Lowering his head, he said: \"Uncle! Some wheat, some money, some help!\" That household—where people used to come and eat and the kitchen (langar) never ran dry—was now the household with not a single grain of wheat and no money! Disrespect toward the father, indifference, and ingratitude consumed them; such injustice against the father caused destiny to write decrees against them, and irreverence (be-adabi) destroyed them.'\n\nParents Are Sweet Fruits — In Four Days They Will Be Gone:\nWhat is our life, and what is our attitude toward our father and mother? They are sweet fruits; they are here for just a few days (chaar din), and after a few days they will be gone. Yet if their blessings (duain) are with you, they carry on for generations—generations are nourished, flourish, prosper, and reach their goals. And if their curses (bad-duain) are upon you, they too carry on for generations and ruin generations.\n\nSo if you want to save your generations, your home, bread, sustenance, life, peace, and tranquility, then attach and cling yourself one hundred percent to the feet of these elders; otherwise, from the irony of time and the pursuit of curses, we will receive no forgiveness whatsoever.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "state of the heart / editorial column", "roman_ur": "haal-e-dil", "urdu": "حال دل"},
+            {"term_en": "curses / imprecations", "roman_ur": "bad-duain", "urdu": "بددعائیں"},
+            {"term_en": "disrespect / irreverence", "roman_ur": "be-adabi", "urdu": "بے ادبی"},
+            {"term_en": "fortune and blessing", "roman_ur": "bakht o barakat", "urdu": "بخت و برکت"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: Special spiritual pearls, completely free! No jeweler can estimate their value! Even generations can consume them and they will never end! 2025 1.25 Billion Durood Pak Spiritual Chilla — Good news: Round-trip transport from all over the country is completely free."
+      ],
+      "ads_skipped": [
+        "Ubqari Tiryaq (تریاق) — remedy for stomach worms, obesity, constipation, cholesterol, and toxins"
+      ]
+    },
+    {
+      "pdf_page": 5,
+      "mag_page": 4,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p04_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Dark Life Full of Sorrows Lit Up! (Testimonials on Naqsh Hazrat Umar RA and Naqsh Darya-e-Neel)",
+          "title_ur": "دکھوں بھری اندھیری زندگی چمک اٹھی! (نام امیرالمؤمنین حضرت عمرؓ کے فوائد و کمالات)",
+          "title_roman_ur": "Dukhon Bhari Andheri Zindagi Chamak Uthi!",
+          "author": "Shahnaz (Gujranwala), Ayesha (Lahore), Ali (Karachi)",
+          "category": "reader_testimonial",
+          "tags": [
+            "naqsh-hazrat-umar",
+            "naqsh-darya-e-neel",
+            "al-astar-hajaat",
+            "jadu",
+            "aseeb",
+            "fear",
+            "debt-recovery",
+            "tasbeeh-khana"
+          ],
+          "summary_en": "Three reader testimonials describing the effects of Naqsh Darya-e-Neel, Naqsh Hazrat Umar (RA), and the Al-Astar Hajaat naqsh published in earlier Ubqari issues for removing magic/spirits, ending childhood fear at home, and recovering a Rs. 500,000 debt.",
+          "body_en": "Banner: The benefits and wonders of the name of Amir-ul-Mu'minin Hazrat Umar (RA), tried and tested for centuries and just as effective today — read unique true accounts every month!\n\n1. Relief from Magic, Spirits, and Chronic Heaviness (Shahnaz, Gujranwala):\nRespected Sheikh-ul-Wazaif Sahib, Assalamu Alaikum! Millions of thanks to Allah Pak for connecting me to Tasbeeh Khana. Life's ups and downs had broken me. Every day brought a new sorrow and a new trouble. My heart stayed heavy, and peace had deserted me. Then Allah showed mercy, and I had the honor of attending Lahore Tasbeeh Khana just a few times; it felt as if light was descending into darkness. The spiritual gathering held there consoled my heart. After the dua, a lady gave me the November 2023 issue of Ubqari. In that issue I read about Naqsh Darya-e-Neel (نقش دریائے نیل). When I read of its wonders, I tried it according to the written instructions and was astounded. Wherever there is an effect of magic (jadu) or evil spirits (aseeb), simply placing this naqsh there creates an extraordinary state—as if Satan is genuinely screaming. For years I suffered from a feeling of heaviness on my body, which had trapped me in illnesses and many problems; by Allah's command, through the blessing of this naqsh, it vanished. The practice (amal) of Naqsh Darya-e-Neel is like a broken person finding a new support. Whether it is the shadow of magic or darkness over the heart, this amal immediately grants light and peace. With my own eyes I have witnessed such a transformation in my life that I cannot describe in words. May Allah Pak always keep Tasbeeh Khana thriving, spread its blessings worldwide, and keep your generations connected to Tasbeeh Khana until the Day of Judgment. Ameen.\n\n2. Fear and Dread Ended, Home Became a Cradle of Peace (Ayesha, Lahore):\nRespected Sheikh-ul-Wazaif Sahib, Assalamu Alaikum! Prayers rise from the heart for the selfless way you serve humanity. May Allah Ta'ala grant further blessings in your work and grant you a long life with health and well-being. Ameen! In our home there was always a strange restlessness; the children would get frightened at the slightest sound and would not sleep out of fear. These problems distressed us deeply. Ever since I kept Naqsh Hazrat Umar (نقش حضرت عمرؓ), which was published in the July 2023 issue of Ubqari, and performed its practice (amal), there is peace in the house; the children sleep peacefully and are no longer afraid. Gratitude rises from the heart that Allah granted us this tranquility.\n\n3. Debt Returned, Every Need Fulfilled (Ali, Karachi):\nEver since my affiliation (nisbat) with Tasbeeh Khana was formed, peace and tranquility have returned to my life. Ubqari's wazaif and spiritual practices have given me countless benefits. I filled out the Al-Astar Hajaat naqsh (الاستر حاجات کا نقش) published in July 2022 and wrote my needs upon it. By Allah's grace and the blessing of this naqsh, before the year ended, our prayers were accepted. One gentleman owed me five lakh (500,000) rupees which had not been returned for a very long time, but through the blessing of this naqsh I recovered that amount as well. May Allah Ta'ala grant Ubqari and Tasbeeh Khana progress by leaps and bounds. Ameen.\n\nEditor's Note to Readers: In past issues of Ubqari—July 2022, July 2023, August 2023, and September 2023—Naqsh Hazrat Umar was published, and in November 2023 Naqsh Darya-e-Neel was published. Request them now from Ubqari Dawakhana or your nearest agency holder. (Note: For authentic proofs of Naqsh Darya-e-Neel from Sunni [Ahl-e-Sunnat] and Shia [Ahl-e-Tashayyu] books, consult Akabir par Aitimad No. 629.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "Talisman of the River Nile", "roman_ur": "Naqsh Darya-e-Neel", "urdu": "نقش دریائے نیل"},
+            {"term_en": "Talisman of Hazrat Umar (RA)", "roman_ur": "Naqsh Hazrat Umar", "urdu": "نقش حضرت عمرؓ"},
+            {"term_en": "evil spirit / possession", "roman_ur": "aseeb", "urdu": "آسیب"},
+            {"term_en": "spiritual affiliation", "roman_ur": "nisbat", "urdu": "نسبت"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p04_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "An Inexpensive and Astonishing Remedy for Patients Troubled by Diabetes (Colocynth Foot Massage)",
+          "title_ur": "شوگر سے پریشان مریضوں کیلئے سستا اور حیرت انگیز نسخہ",
+          "title_roman_ur": "Sugar Se Pareshan Mareezon Ke Liye Sasta Aur Hairat-Angez Nuskha",
+          "author": "Saliha (Rawalpindi)",
+          "category": "herbal_remedy",
+          "tags": [
+            "diabetes",
+            "blood-sugar",
+            "kortumma",
+            "colocynth",
+            "mustard-oil",
+            "foot-massage",
+            "herbal-remedy"
+          ],
+          "summary_en": "A reader-tested external remedy for high blood sugar: massaging the diabetic patient's feet for 15–20 minutes (wearing gloves) with colocynth (kortumma) mixed in mustard oil until a bitter taste is felt on the tongue, which lowered her mother's blood sugar from 406 to 230 in 15 minutes.",
+          "body_en": "Respected Hazrat Hakeem Sahib, Assalamu Alaikum! We all read your books and Ubqari magazine with great enthusiasm and like them very much. I am sending tried-and-tested remedies for Ubqari readers from which I obtained astonishing results.\n\nMy mother is a diabetic patient whose condition often deteriorates due to this illness. We faced great distress, and her blood sugar was not coming under control by any means. One day someone told me an extremely simple yet effective remedy:\n\nRecipe & Instructions:\n- Buy colocynth / bitter apple (kortumma / کوڑتمہ, Citrullus colocynthis) worth just Rs. 30 from the market.\n- Crush/grind it and mix mustard oil (sarson ka tail / سرسوں کا تیل) into it as needed.\n- Massage the patient's feet with this mixture.\n- Precaution: The person performing the massage must wear gloves on their hands so that the masseur's own blood sugar is not affected.\n- Massage continuously for approximately 15 to 20 minutes. During this time, if the diabetic patient's tongue starts tasting bitter, stop the massage immediately.\n\nPersonal Experience:\nAround 1:30 AM at night, my mother's condition suddenly worsened. When we checked her blood sugar, it was 406 and she had severe pain in her heart. Even after giving medicines there was no relief, so I immediately ground kortumma and started massaging her feet. Astonishingly, within 15 minutes her blood sugar dropped to 230, and my mother fell into a peaceful sleep. When she woke up in the morning, she said her mouth tasted very bitter—even though she did not even know that I had massaged her feet at night. Now whenever my mother's health deteriorates because of sugar, trying this remedy brings relief.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "colocynth / bitter apple (Citrullus colocynthis)", "roman_ur": "kortumma", "urdu": "کوڑتمہ"},
+            {"term_en": "mustard oil", "roman_ur": "sarson ka tail", "urdu": "سرسوں کا تیل"},
+            {"term_en": "diabetes / blood sugar", "roman_ur": "sugar", "urdu": "شوگر"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p04_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "When a Cold Refuses to Go Away, Try This Medicated Mustard Oil Remedy",
+          "title_ur": "جب سردی کسی طرح نہ جائے، یہ نسخہ آزمائیں",
+          "title_roman_ur": "Jab Sardi Kisi Tarah Na Jaye, Yeh Nuskha Azmain",
+          "author": "Saliha (Rawalpindi)",
+          "category": "herbal_remedy",
+          "tags": [
+            "cold",
+            "chills",
+            "fever",
+            "winter",
+            "ajwain",
+            "garlic",
+            "cloves",
+            "asafoetida",
+            "mustard-oil",
+            "massage"
+          ],
+          "summary_en": "A winter massage oil made by charring carom seeds (ajwain), garlic, cloves, and asafoetida (hing) in mustard oil, applied warm at night to the chest, head, hands, feet, navel, and nostrils to relieve stubborn colds and shivering.",
+          "body_en": "In November and December, the cold is often so severe that sometimes despite taking precautionary measures, the cold does not leave and shivering begins due to fever. Even after taking medicines, quick relief is not achieved. At such times, here is an extremely tried and tested remedy that gives immediate benefit.\n\nHuwa-sh-Shafi (هُوَ الشَّافِي — He is the Healer):\nIngredients:\n- Carom seeds (ajwain / اجوائن): 1/2 teaspoon\n- Garlic (lehsan / لہسن): 6 cloves\n- Cloves (laung / لونگ): 6 pieces\n- Asafoetida (hing / ہینگ): a small amount (pinch)\n- Mustard oil (sarson ka tail / سرسوں کا تیل): half a pao (approximately 125 grams / 125 ml)\n\nPreparation & Application:\nPlace all these ingredients into the mustard oil and cook on a low flame until all the ingredients are completely burnt/charred. Then massage this lukewarm oil thoroughly onto the chest, head, hands, feet, and navel, and also put a few drops into the nose. Perform this remedy at night.\n\nExperience: My mother had caught a cold that was refusing to go away by any means, but when we tried this remedy, after just 1 to 2 uses her cold disappeared and she recovered completely. (Saliha, Rawalpindi)",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": null,
+              "arabic": "هُوَ الشَّافِي",
+              "transliteration": "Huwa sh-Shāfī",
+              "translation_en": "He (Allah) is the Healer."
+            }
+          ],
+          "key_terms": [
+            {"term_en": "carom seeds", "roman_ur": "ajwain", "urdu": "اجوائن"},
+            {"term_en": "garlic cloves", "roman_ur": "lehsan ke jawain", "urdu": "لہسن کے جوئے"},
+            {"term_en": "cloves", "roman_ur": "laung", "urdu": "لونگ"},
+            {"term_en": "asafoetida", "roman_ur": "hing", "urdu": "ہینگ"},
+            {"term_en": "half a pao (~125g)", "roman_ur": "adha pao", "urdu": "آدھا پاؤ"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: 1.25 Billion Durood Pak Spiritual Chilla 2025 — The moment you place a finger on the forehead and recite a special Name, what will come out of the body? All dark things finished right then and there!"
+      ],
+      "ads_skipped": [
+        "Ubqari Fishari Goliyan (فشاری گولیاں) — herbal pills for anger, tension, and high blood pressure"
+      ]
+    },
+    {
+      "pdf_page": 6,
+      "mag_page": 5,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p05_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Blessings of Spiritual Affiliation (Nisbat) and the Punishment of Disrespect!",
+          "title_ur": "نسبت کی برکتیں اور بے قدری کی سزا!",
+          "title_roman_ur": "Nisbat Ki Barkatein Aur Be-Qadri Ki Saza!",
+          "author": "Anonymous (Poshida)",
+          "category": "reader_testimonial",
+          "tags": [
+            "nisbat",
+            "tasbeeh-khana",
+            "repentance",
+            "ego",
+            "spiritual-discipline"
+          ],
+          "summary_en": "An anonymous devotee shares how leaving Tasbeeh Khana out of ego and suspicion led to spiritual darkness, abandonment of Qur'an and zikr, and family strife, until sincere repentance in prostration restored his affiliation and inner peace.",
+          "body_en": "I had never even imagined that such good fortune would be written in my destiny—that I would find a great spiritual center (khanqah) like Tasbeeh Khana and a great guide (rehbar) like Sheikh-ul-Wazaif. After this blessed affiliation (nisbat), my heart found peace, my soul found serenity, and my existence found purpose. Every day passed in worship; every moment was spent in some service. Whether morning recitation (tilawat) or evening remembrances (azkar), my heart stayed joyful, gentleness came into my temperament, and humility into my eyes. I considered myself fortunate that Allah had placed me on His path.\n\nYet I do not know when the lower self (nafs) raised its head, Satan whispered doubts, and in foolishness I became suspicious of that pure environment and great guide. It was a trivial matter that could have been resolved with patience had I wished, yet I locked myself inside the shell of my ego. Perplexities kept growing in my heart, and then one day I silently left Tasbeeh Khana and walked away; I bade farewell to that shade under which I had found tranquility.\n\nAfter leaving the affiliation of Tasbeeh Khana and Sheikh-ul-Wazaif, it was as if the light of life also departed. What I thought was progress was actually decline. I gave up service; zikr and azkar slipped away. The recitation of the Qur'an that used to give life to my heart—now days would pass without my even being blessed to look at the Qur'an. My heart grew hard, restlessness increased in my disposition, and I began clashing with relationships. Parents, wife, friends—I started clashing with everyone; getting angry over every little thing became my habit. Sometimes I would think of returning and repenting, yet again my pride would block my path. I had become a hostage in the hands of my own nafs. Day by day I drifted away from myself, and life was heading in a direction where darkness lay on all sides. Many nights passed in which I wept in solitude, yet even after weeping I found no peace. The sense of remorse tore my heart apart, yet I could not muster the courage to return to that pure threshold. Some force held me back—sometimes shame, sometimes pride, sometimes the fear of 'What will people say?'\n\nThen one day my misfortune reached its peak, or perhaps Allah's mercy embraced me. I fell into prostration (sajdah) and cried from my heart: 'O Allah (يَا اللّٰهُ)! I am exhausted, I am defeated; call me back! Grant me again that affiliation (nisbat) which I disrespected!' Tears flowed from my eyes, and only one plea came from my tongue: 'Forgive me, I want to return.' I kept making this supplication continuously, and then Allah Pak accepted my dua; I was granted the tawfiq (divine enablement) to repent, and the affiliation with Tasbeeh Khana was restored. Alhamdulillah, the blessings of nisbat have begun returning again. (Anonymous / Poshida)",
+          "arabic_blocks": [
+            {
+              "type": "dua",
+              "reference": null,
+              "arabic": "يَا اللّٰهُ",
+              "transliteration": "Yā Allāh",
+              "translation_en": "O Allah!"
+            }
+          ],
+          "key_terms": [
+            {"term_en": "spiritual affiliation / bond", "roman_ur": "nisbat", "urdu": "نسبت"},
+            {"term_en": "spiritual hospice / center", "roman_ur": "khanqah", "urdu": "خانقاہ"},
+            {"term_en": "lower self / ego", "roman_ur": "nafs", "urdu": "نفس"},
+            {"term_en": "prostration", "roman_ur": "sajdah", "urdu": "سجدہ"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p05_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Wonder of One Supplication Amidst Difficulties and Calamities (Surah Alam Nashrah Wazifa)",
+          "title_ur": "مشکلات اور مصائب میں ایک دعا کا کمال",
+          "title_roman_ur": "Mushkilat Aur Masaib Mein Aik Dua Ka Kamal",
+          "author": "Saira (Karachi)",
+          "category": "wazifa",
+          "tags": [
+            "surah-alam-nashrah",
+            "surah-ash-sharh",
+            "durood",
+            "rizq",
+            "cooking",
+            "sewing",
+            "quran-recitation"
+          ],
+          "summary_en": "A reader recounts four practical benefits experienced from reciting Surah Alam Nashrah (Chapter 94) with Durood Sharif before and after: skill in sewing (5, 7, or 11 times), taste and barakah in cooking (11 times blown on food), expansion of sustenance, and ease in memorizing and reciting the Qur'an (7 times before tilawat).",
+          "body_en": "Respected Sheikh-ul-Wazaif Sahib! My life was surrounded by bitter difficulties and calamities. Despair and darkness enveloped me from all sides. In such circumstances Allah Pak showed grace, and I had the honor of meeting you. You blessed me with your special prayers and, in addition, instructed me to recite Surah Alam Nashrah (Surah Ash-Sharh, Qur'an 94) abundantly. From that day onward, a series of wonders began. Closed doors began opening, obstacles disappeared, and difficulties turned into ease. With my own eyes I witnessed the wonders of your supplication and the wazaif you bestowed:\n\n1. First Benefit (Sewing & Tailoring): I had a great passion for sewing clothes, yet I could not succeed much in this work; however, through the blessing of your affiliation (nisbat), it has now become very easy. Whenever I cut or stitch clothes, first I recite Surah Alam Nashrah 5, 7, or 11 times with Durood Sharif before and after. Alhamdulillah, by its blessing, the clothes always turn out very well, suit the wearer beautifully, and even if some flaw occurs, by Allah's grace it gets rectified.\n\n2. Second Benefit (Cooking & Barakah in Food): Whenever I cook food, with special diligence I recite Surah Alam Nashrah 11 times with Durood Sharif before and after and blow (dam) onto the food. Deliciousness and aroma arise in the food. Everyone praises that the food is very tasty, and there is blessing (barakat) in the food.\n\n3. Third Benefit (Expansion in Sustenance / Rizq): There has been tremendous blessing in sustenance (rizq) and expansion in income. Previously money would run out by the end of the month; now, by Allah's grace, money does not run out.\n\n4. Fourth Benefit (Love for Worship & Qur'an): After affiliation with you, I developed a strong inclination toward spiritual practices and good deeds. I memorized several Surahs of the Noble Qur'an. Before recitation (tilawat), I simply recite Surah Alam Nashrah 7 times; I feel no laziness in reading the Noble Qur'an. (Saira, Karachi)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "Surah Ash-Sharh (Qur'an 94)", "roman_ur": "Surah Alam Nashrah", "urdu": "سورۃ الم نشرح"},
+            {"term_en": "spiritual blowing / ruqyah", "roman_ur": "dam", "urdu": "دم"},
+            {"term_en": "sustenance / livelihood", "roman_ur": "rizq", "urdu": "رزق"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p05_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "This Spiritual Practice Will Illuminate Your Generations! (2 Rak'ahs Nafl + 3x Surah Yaseen)",
+          "title_ur": "یہ عمل آپ کی نسلوں کو چار چاند لگا دے گا!",
+          "title_roman_ur": "Yeh Amal Aap Ki Naslon Ko Chaar Chaand Laga De Ga!",
+          "author": null,
+          "category": "wazifa",
+          "tags": [
+            "surah-yaseen",
+            "nafl-namaz-e-hajat",
+            "generations",
+            "protection-from-fitna",
+            "barakah"
+          ],
+          "summary_en": "A recommended practice for devotees: offering 2 rak'ahs of Nafl Namaz-e-Hajat followed by 3 recitations of Surah Yaseen for the sufficiency, blessing, well-being, and protection of Sheikh-ul-Wazaif, his family, and the spiritual system.",
+          "body_en": "All sincere devotees (mukhliseen) should offer two rak'ahs of voluntary prayer for need (nafl namaz-e-hajat) while envisioning the sufficiency (kifayat), sustenance (kifalat), blessing (barakat), well-being (aafiyat), and protection from trials (fitnas) of Sheikh-ul-Wazaif, his generations, and the entire system, and then recite Surah Yaseen three times. Receive the special spiritual attention (tawajjuhat) and prayers of Sheikh-ul-Wazaif! The bounty and blessings of this practice will adorn and elevate your generations, In Sha Allah.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "voluntary prayer of need", "roman_ur": "nafl namaz-e-hajat", "urdu": "نفل نماز حاجت"},
+            {"term_en": "Surah Yaseen (Qur'an 36)", "roman_ur": "Surah Yaseen", "urdu": "سورۃ یٰسین"},
+            {"term_en": "trials / tribulations", "roman_ur": "fitnay", "urdu": "فتنے"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p05_e04",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Sustenance Beyond Imagination! Perform This Practice One Day a Week (Thursday Spiritual Gathering)",
+          "title_ur": "رزق گمان سے بڑھ کر ملے گا! ہفتے میں ایک دن یہ عمل کر لیں",
+          "title_roman_ur": "Rizq Guman Se Barh Kar Milay Ga! Haftay Mein Aik Din Yeh Amal Kar Lein",
+          "author": "Usman (Lahore)",
+          "category": "reader_testimonial",
+          "tags": [
+            "rizq",
+            "job-promotion",
+            "shab-e-jumuah",
+            "tasbeeh-khana",
+            "spiritual-gathering"
+          ],
+          "summary_en": "A reader from Lahore testifies that attending the weekly Thursday night spiritual gathering at Tasbeeh Khana since 2013 brought him an unexpectedly well-paid career, rapid promotions, and unseen resolution of difficulties.",
+          "body_en": "Allah Pak has granted me the tawfiq (divine enablement) to attend the Thursday night (Shab-e-Jumu'ah) spiritual gathering at Tasbeeh Khana since 2013. Through its blessing, the Lord of the Universe helped me from the unseen at every step. I had no source of livelihood; Allah Pak granted me such a livelihood as I had never even imagined. The salary is so attractive that I had never even conceived of it. Through the blessing of regular attendance at the spiritual gathering, I received quick promotions; I was given precedence over those who had been working before me, and now they work under me. I always prayed to Allah: 'O Allah! Never deprive me of attendance at this threshold because of any shortcoming of mine.' Many times it happened that on Thursday I had some important task or responsibility to fulfill, yet I would leave my personal engagements and attend the spiritual gathering at Tasbeeh Khana. Alhamdulillah, by doing so, Allah Pak resolves my issues and perplexities in such a way that I am left astonished. Listening to the spiritual gathering online also has its benefits, but the spiritual states (kaifiyat) gained by attending Tasbeeh Khana in person cannot be put into words. I have been granted the ability to do good deeds and stay away from sins. (Usman, Lahore)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "Thursday night / eve of Friday", "roman_ur": "Shab-e-Jumu'ah", "urdu": "شب جمعہ"},
+            {"term_en": "spiritual states", "roman_ur": "kaifiyat", "urdu": "کیفیات"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p05_e05",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Solution to Magic, Jinn, Blockages, and All Problems (21-Thursday Vow Notice)",
+          "title_ur": "جادو، جنات، بندش اور تمام مسائل کا حل",
+          "title_roman_ur": "Jadu, Jinnat, Bandish Aur Tamam Masail Ka Hal",
+          "author": null,
+          "category": "guidance",
+          "tags": [
+            "jadu",
+            "jinn",
+            "bandish",
+            "21-thursdays",
+            "mannat",
+            "tasbeeh-khana"
+          ],
+          "summary_en": "Guidance encouraging families and newlyweds to vow (mannat) to attend 21 Thursday spiritual gatherings at Tasbeeh Khana Lahore (arriving before Maghrib and leaving after dua) or listen daily from home to resolve magic, jinn, blockages, and domestic strife.",
+          "body_en": "So that there are never divorces, poverty, or quarrels, let families and newlywed couples make a vow (mannat / منت) to attend the Thursday spiritual gathering at Tasbeeh Khana Lahore for 21 Thursdays—attain your wishes and prosper! Arrive before Maghrib and depart after the dua; witness unseen help with your own eyes. For resolving magic (jadu), jinn, blockages (bandish), tightness of sustenance, and all problems, listen to the spiritual gatherings daily while staying at your own place.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "vow / pledge", "roman_ur": "mannat", "urdu": "منت"},
+            {"term_en": "spiritual blockage / obstacle", "roman_ur": "bandish", "urdu": "بندش"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: 20 to 23 November, Hajweri Mahal (Completely Free!) — Rain of wealth as soon as you gaze at the rising sun! Poverty and destitution finished forever! Special morning spiritual practice during the Spiritual Chilla!"
+      ],
+      "ads_skipped": [
+        "Ubqari Dilan Syrup / Dil Shifa (دلان سیرپ / پرانا نام دل شفاء) — heart, blood pressure, cholesterol, sugar, and nerve tonic"
+      ]
+    },
+    {
+      "pdf_page": 7,
+      "mag_page": 6,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p06_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": true,
+          "title_en": "Special Issue on Jinn: Jinn! The World of Amulets and Letters (History of Taweezat, Abjad Values, and Properties of Numbers 1–6)",
+          "title_ur": "خاص نمبر: جنات کے بتائے وظائف، تعویذات، روحانی و طبی ٹوٹکے! — جنات! تعویذات اور حروف کی دنیا",
+          "title_roman_ur": "Khas Number: Jinnat Ke Bataye Wazaif, Taweezat, Roohani o Tibbi Totkay! — Jinnat! Taweezat Aur Huroof Ki Duniya",
+          "author": "Allama Lahooti Pur-Asrari",
+          "category": "spiritual_account",
+          "tags": [
+            "jinn-special-issue",
+            "taweezat",
+            "abjad",
+            "ilm-ul-adad",
+            "numerology",
+            "allama-lahooti",
+            "jinn-scholar"
+          ],
+          "summary_en": "Part 1 of Allama Lahooti Pur-Asrari's conversation with a Jinn expert in the science of numbers (ilm-ul-a'dad), covering the history of Islamic amulets, the evolution of the 28-letter Arabic Abjad system, the full Abjad numerical chart (1–1000), and the planetary attributes and effects of numbers 1 through 6.",
+          "body_en": "Special Issue Banner: Wazaif, Taweezat, Spiritual and Medical Remedies Revealed by Jinn!\n\nJinn! The World of Amulets and Letters:\nToday I (Allama Lahooti Pur-Asrari) would like to share with you some astonishing revelations about the world of amulets (taweezat) and letters (huroof) from the world of Jinn. Among Jinn there are scholars as well as the ignorant, accomplished ones as well as the unaccomplished, and unique, matchless ones too—yet those who are accomplished are truly accomplished.\n\nSince When Has the Practice of Amulets Existed?\nIn a gathering, a Jinn came to me and began saying: 'I have studied the science of numbers (ilm-ul-a'dad / علم الاعداد) extensively, and the world of numbers lies before me just as the sky and its stars are visible to the eyes. If you permit, may I tell you something?' I said: 'Certainly, tell me.' I wish to share with you some of the things he told me. That scholar (amil) Jinn began saying:\n\n'The practice of amulets (taweezat) has existed in every nation and every era of the world. Throughout human history, amulets were sometimes prepared with the help of letters of the alphabet (huroof-e-tahajji), sometimes using numbers (a'dad), and sometimes using various shapes and talismanic designs (ashkal-o-nuqoosh). Muslims mostly wrote amulets using alphabetical letters and numbers; among the amulets handed down from pious elders (buzurgan-e-deen), there is scarcely any amulet in which a shape or chart other than single or compound alphabetical letters or numbers was used.'\n\nHistory of Islamic Amulets:\n'In Islamic amulets, whether letters of the alphabet are written or numbers, all of them are founded upon the assigned numerical values of alphabetical letters and their properties. Globally, the history of alphabetical letters begins in Egypt. After further refinement by masters of Egyptian scripts, the Arabs—through their ingenuity and innovation—devised the present letters whose foundation is Abjad.\n\nLetters of Amulets: According to historians, in the ancient Egyptian Abjad there were only twenty-two letters, namely: Abjad (ا ب ج د), Hawwaz (ہ و ز), Hutti (ح ط ی), Kalaman (ک ل م ن), Sa'fas (س ع ف ص), Qarashat (ق ر ش ت). Later, the Arabs added the following six letters: Thakhadh (ث خ ذ) and Dazagh (ض ظ غ). These six letters belong exclusively to the Arabic language, and their points of articulation (makhraj) do not exist in any other language of the world. Thus, the complete composition of the present Abjad is: أَبْجَدْ، هَوَّزْ، حُطِّي، كَلَمُنْ، سَعْفَصْ، قَرَشَتْ، ثَخَذْ، ضَظَغْ (Abjad, Hawwaz, Hutti, Kalaman, Sa'fas, Qarashat, Thakhadh, Dazagh).\n\nNumerical Values of the Alphabet (Huroof-e-Tahajji ke A'dad): Every nation in the world has acknowledged the properties of numbers. With their help, through Ilm-e-Jafr and similar sciences, predictions of major world events were made in every era—yet Allah's knowledge always remained supreme. Besides Ilm-e-Jafr, European numerologists also made great progress in determining conditions of fate through numbers; however, divine decree (taqdeer) always prevails. The Arabs themselves fixing twenty-eight letters is proof that they were aware of the properties of numbers. They fixed the twenty-eight letters of Abjad according to the twenty-eight lunar mansions (manazil-e-qamar). Since seven major planets are counted in astronomy/astrology (ilm-e-nujoom), therefore in the Arabic language no root word exceeds seven letters. The assigned numerical values of the alphabetical letters are as follows:'\n\nAbjad Numerical Value Chart:\n- ا (Alif) = 1 | ب (Ba) = 2 | ج (Jeem) = 3\n- د (Dal) = 4 | ہ (Ha) = 5 | و (Waw) = 6\n- ز (Za) = 7 | ح (Haa) = 8 | ط (Ta) = 9\n- ی (Ya) = 10 | ک (Kaf) = 20 | ل (Lam) = 30\n- م (Meem) = 40 | ن (Noon) = 50 | س (Seen) = 60\n- ع (Ayn) = 70 | ف (Fa) = 80 | ص (Sad) = 90\n- ق (Qaf) = 100 | ر (Ra) = 200 | ش (Sheen) = 300\n- ت (Ta) = 400 | ث (Tha) = 500 | خ (Kha) = 600\n- ذ (Dhal) = 700 | ض (Dad) = 800 | ظ (Za) = 900\n- غ (Ghayn) = 1000\n\nEffect of Numbers on Human Life (A'dad Ka Insani Zindagi Par Asar):\n- Number 1 (Heart Strength, Intelligence, and Excellent Health): Attributed to the Sun (Shams). It manifests courage, honor, and grandeur. This number holds special significance; its influence strengthens the heart, increases intelligence, and promotes good health.\n- Number 2 (Attributed to the Moon, Airy/Windy Things, Major Problems): Relates to airy/flatulent things (badi ashya) and is attributed to the Moon (Qamar). Through the effect of this number, a person's strength shifts away from big problems, and their numerical disposition is rectified.\n- Number 3 (Number of Goodness and Felicity, Expanded Income): Attributed to Jupiter (Mushtari). It is the number of goodness and felicity (khair-o-sa'adat). Various religions have attached importance to three—the Trinity in Christianity, the Trimurti in Hinduism, etc. Through the effect of this number, unemployment is removed, income expands, grief and sorrow are dispelled, and a person sees joy and happiness.\n- Number 4 (Attributed to Negative Solar Force, Number of Miracles): Attributed to the negative force of the Sun (Shams ki manfi taqat). According to the philosopher Pythagoras (Hakeem Pythagoras) and his disciples, four is the number of miracles, and the world is created from four elements (char anasir). Its influence brings order and discipline into life, and hopes are suddenly fulfilled that outwardly seemed mere imagination.\n- Number 5 (Difficulties Removed and Safety from Attacks): Attributed to Mercury (Utarid). The five-pointed star is associated with Hazrat Sulaiman (AS). This number manifests health and safety; by its property, healing occurs, difficulties become easy, and one is saved from enemy attacks.\n- Number 6 (Sign of Truth, Magnet of Love): Attributed to Venus (Zuhra). Since ancient times, the six-pointed star has been regarded as a sign of truth, and this shape often appears in ancient amulets. In talismans of love (hubb), the number six proves most effective; by its property, a man's... [continues onto Mag Page 7]",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": "Traditional 28-letter Arabic Abjad sequence",
+              "arabic": "أَبْجَدْ، هَوَّزْ، حُطِّي، كَلَمُنْ، سَعْفَصْ، قَرَشَتْ، ثَخَذْ، ضَظَغْ",
+              "transliteration": "Abjad, Hawwaz, Ḥuṭṭī, Kalaman, Sa‘faṣ, Qarashat, Thakhadh, Ḍaẓagh",
+              "translation_en": "The eight traditional mnemonic words encompassing the 28 Arabic letters in their numerical (Abjad) order from 1 to 1000."
+            }
+          ],
+          "key_terms": [
+            {"term_en": "science of numbers / numerology", "roman_ur": "ilm-ul-a'dad", "urdu": "علم الاعداد"},
+            {"term_en": "alphanumeric value system", "roman_ur": "abjad", "urdu": "ابجد"},
+            {"term_en": "amulets / talismans", "roman_ur": "taweezat / nuqoosh", "urdu": "تعویذات / نقوش"},
+            {"term_en": "science of divination by letters/numbers", "roman_ur": "ilm-e-jafr", "urdu": "علم جفر"},
+            {"term_en": "lunar mansions", "roman_ur": "manazil-e-qamar", "urdu": "چاند کی منزلیں"}
+          ],
+          "has_visual_diagram": true,
+          "visual_diagram_note": "Middle column, center: A 3-column × 10-row printed table displaying the Abjad numerical values of all 28 Arabic letters (Alif = 1 through Ghayn = 1000); all values are fully transcribed in body_en."
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: 1.25 Billion Durood Pak Spiritual Chilla 2025 — A luminous mantle (noorani chadar) will come into your hands! All illnesses, poverty, magic, and jinn finished! Prosperity begins—completely free, reach immediately! Ample arrangement of langar."
+      ],
+      "ads_skipped": [
+        "Ubqari Johar Shifai Powder (جوہر شفائی پاؤڈر / پرانا نام جوہر شفاء مدینہ) — for malaria, typhoid, cough, phlegm, joint pain, and brain/nerve ailments"
+      ]
+    },
+    {
+      "pdf_page": 8,
+      "mag_page": 7,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p07_e01",
+          "continuation_from_prev_page": true,
+          "continues_to_next_page": false,
+          "title_en": "Jinn! The World of Amulets and Letters (Continued: Numbers 7–9, Ethics of Writing Taweezat, Planetary Hours & Incenses)",
+          "title_ur": "جنات! تعویذات اور حروف کی دنیا (بقیہ: اعداد 7 تا 9، تعویذ لکھنے کے اصول، ساعات اور دھونیاں)",
+          "title_roman_ur": "Jinnat! Taweezat Aur Huroof Ki Duniya (Baqiya: A'dad 7 ta 9, Taweez Likhne Ke Usool, Sa'aat Aur Dhooniyan)",
+          "author": "Allama Lahooti Pur-Asrari",
+          "category": "spiritual_account",
+          "tags": [
+            "jinn-special-issue",
+            "taweezat",
+            "numerology",
+            "planetary-hours",
+            "saat",
+            "zaban-bandi",
+            "incense",
+            "dhooni",
+            "ethics-of-amil"
+          ],
+          "summary_en": "Conclusion of the Amil Jinn's discourse (from Jinnat Ka Paidaishi Dost Vol. 3): properties of numbers 7, 8, and 9; Shariah validity of numerical taweezat; strict moral conditions for practitioners (no demanding fees, never harming Muslims, halal livelihood, night vigil, Durood to prevent raj'at); planetary hours (sa'aat) for love, tongue-binding, and healing amulets; and specific herbal incenses (dhooni) for each of the seven planets.",
+          "body_en": "[Continued from Mag Page 6 — Number 6:] ...heart is drawn toward the woman, and the woman's heart toward the man—that is, husband and wife.\n\n- Number 7 (Victory in Lawsuits, Success in Objectives): Also attributed to the negative force of the Moon (Qamar ki manfi taqat). Across world religions, seven holds great importance: seven heavens, seven layers of earth, seven hells, seven paradises, seven days in a week; in Hindu weddings the bride and groom walking seven steps; the testimony of seven men in Judaism; the seven verses of Umm-ul-Kitab (Surah Al-Fatihah). In short, this number has great majesty. Through its influence and property, a person's willpower and faculty of imagination increase, evil whispers (waswasay) leave the heart, tranquility and peace are attained, and victory in lawsuits and success in goals are achieved.\n- Number 8 (Malice, Destruction of Enemy, and Death): Attributed to Saturn (Zuhal). It has a tremendous effect on the mortal world. For enmity and destroying an enemy, etc., eight is very effective. If a talisman is written for someone's welfare and well-being using the influence of eight, unseen help is obtained in life's difficult passages. If written for destruction, the enemy may not only be ruined and devastated but may even perish. By its effect, love between two people turns into hatred. Numerology experts have observed that a major upheaval/revolution occurs in every person's life every eight years.\n- Number 9 (Objective Achieved — Good or Bad, Heartfelt Desire Fulfilled): Attributed to Mars (Mirrikh). It relates to individuality and calendars/almanacs (taqweem). Whether an objective is good or bad, it is achieved quickly. Through its influence and property, the effects of evil spirits (aseeb) and magic (jadu) are nullified, in which victory over the enemy is attained, and heartfelt desires are fulfilled.\n\nNumbers and Alphabetical Letters in Amulets:\nThe purpose of recording numbers or letters in amulets is to benefit from the established properties of numbers. With this goal in mind, amulets are prepared by extracting the numerical values of Allah Ta'ala's Names and supplicatory phrases. Seeing miscellaneous numbers in amulets, one should not think that the writer blindly scribbled random numbers; rather, these numbers are derived from Allah Ta'ala's Names or Qur'anic verses through a specific calculation and written according to a specific method. Every talisman (naqsh)—provided it is sound and contains nothing contrary to Shariah, no polytheism (shirk), and nothing other than Allah—is blessed (mutabarrak), and its efficacy and properties cannot be denied.\n\nLearn from the Amil Jinn! When Do Amulets Take Effect?\nThe Amil Jinn explained some secrets and subtleties. I listened silently to his secrets and mysteries; then he explained further and said: 'As long as a person is not acquainted with the principles of the art (usool-e-fann), the amulets he fills will have no effect. Therefore, it is necessary for everyone to know the proper methods of filling talismans (nuqoosh) and other instructions.'\n\nWhat Happens When One Charges a Fee for Writing a Naqsh/Taweez?\n'The most important rule is not to make writing talismans a means of earning a livelihood. If a client offers something out of Allah Ta'ala's bounty on their own, that is another matter; otherwise, never demand any compensation from anyone.'\n\nWriting an Amulet to Harm a Muslim:\n'Performing any practice (amal) or filling any talisman (naqsh) to harm a Muslim is a sin. The best practice is that through which humanity is served. Before performing practices, learn how to fill a talisman and learn its timings—which talisman should be filled for which purpose. The practitioner (amil) must always adopt a life of lawful sustenance (halal rizq), truth, and honesty. Strive to earn pure sustenance through hard work and labor. Never lie, and never backbite or speak ill of anyone, as this causes efficacy to vanish. Excessive sleep is harmful for a practitioner; make night vigil (shab-bedari) your habit. Observe obligatory duties (faraiz) and act upon the Sunnah of the Prophet (peace and blessings be upon him). To produce efficacy in practices and talismans, personal moral reformation (islah-e-zaati) is essential. A person whose personal deeds are not good has no efficacy in their spiritual practices. One should care for cleanliness of body and clothing and recite Durood Sharif abundantly so as to remain safe from spiritual backlash/rebound (raj'at / harm).'\n\nThe Planetary Hour (Sa'at) for Filling a Talisman:\n'One should fill talismans according to the chart of planetary hours (sa'aat)—that is, knowing which planetary hour falls during which of the 24 hours of the day, and which talisman should be filled at what time.\n- Jupiter (Mushtari) is the Greater Benefic (Sa'ad-e-Akbar): In its hour, talismans of love (hubb), marital affection between husband and wife, removing grief and sorrow between spouses, and bringing back an estranged wife or an estranged husband are filled. Talismans are also written in this hour to repel illness.'\n\nThe Hour for Writing a Tongue-Binding (Zaban Bandi) Amulet:\n'- Venus (Zuhra) is the Lesser Benefic (Sa'ad-e-Asghar): In its hour, talismans for affection (ulfat), tongue-binding (zaban bandi), and binding sleep (khwab bandi) are written.\n- Mercury (Utarid) is neutral/mixed (mushtarik): In its hour, talismans for love, binding sleep (khwab bandi), and binding weapons/blades (tegh bandi), etc., are written.'\n\nThe Hour for Writing an Amulet for Healing Illnesses:\n'- The Sun (Shams) is a benefic hour: In its hour, talismans for love and healing of the sick (shifa-e-mareez) are written.\n- The Moon (Qamar) is a benefic hour: In its hour, talismans for love, sincerity (ikhlas), and healing of illnesses (shifa-e-amraz) are written.\n- Saturn (Zuhal) is the Greater Malefic (Nahs-e-Akbar): In its hour, talismans for the destruction of an enemy (halakat-e-dushman), etc., are written.\n- Mars (Mirrikh) is the Lesser Malefic (Nahs-e-Asghar): In its hour, talismans of enmity, destruction of enemies, and hostile/repelling numbers (makori/mukoorah a'dad) are written.\n\nPlanetary Incenses / Fumigations (Dhooni) Applied to Talismans:\n- Jupiter (Mushtari): Aloeswood (ood / عود), musk (mushk / مشک), camphor (kafoor / کافور), jawdana (جودانہ), red sandalwood (sandal surkh / صندل سرخ), and sugar (shakar / شکر).\n- Venus (Zuhra): Ambergris (ambar / عنبر), musk (mushk / مشک), white sandalwood (sandal safed / صندل سفید), camphor (kafoor / کافور), and wild rue (harmal / ہرمل).\n- Mercury (Utarid): Camphor (kafoor / کافور), musk (mushk / مشک), red sandalwood (sandal surkh / صندل سرخ), and clove (laung / لونگ).\n- Sun (Shams): Musk (mushk / مشک) and cinnamon (darchini / دارچینی).\n- Moon (Qamar): Camphor (kafoor / کافور) and honey (shahad / شہد).\n- Saturn (Zuhal): Frankincense/benzoin (loban / لوبان) and resin (raal / رال).\n- Mars (Mirrikh): Frankincense/benzoin (loban / لوبان).'\n\nReference: Jinnat Ka Paidaishi Dost, Vol. 3 (جنات کا پیدائشی دوست جلد: 3).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "planetary hour", "roman_ur": "sa'at", "urdu": "ساعت"},
+            {"term_en": "tongue-binding amulet", "roman_ur": "zaban bandi ka taweez", "urdu": "زبان بندی کا تعویذ"},
+            {"term_en": "spiritual backlash / rebound", "roman_ur": "raj'at", "urdu": "رجعت"},
+            {"term_en": "night vigil", "roman_ur": "shab-bedari", "urdu": "شب بیداری"},
+            {"term_en": "fumigation / incense smoke", "roman_ur": "dhooni", "urdu": "دھونی"},
+            {"term_en": "aloeswood", "roman_ur": "ood", "urdu": "عود"},
+            {"term_en": "wild rue", "roman_ur": "harmal", "urdu": "ہرمل"},
+            {"term_en": "frankincense / benzoin", "roman_ur": "loban", "urdu": "لوبان"},
+            {"term_en": "tree resin / dammar", "roman_ur": "raal", "urdu": "رال"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p07_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Hadith of the Prophet (PBUH) and the Three Categories of Jinn!",
+          "title_ur": "حدیث نبوی ﷺ اور جنات کی تین اقسام!",
+          "title_roman_ur": "Hadith-e-Nabawi (SAW) Aur Jinnat Ki Teen Aqsam!",
+          "author": null,
+          "category": "guidance",
+          "tags": [
+            "hadith",
+            "jinn-types",
+            "mustadrak",
+            "jinn-special-issue"
+          ],
+          "summary_en": "A Hadith from Al-Mustadrak (Vol. 3, p. 254, Hadith 3754) classifying Jinn into three categories: winged ones that fly in the air, snakes and dogs, and those that travel and settle.",
+          "body_en": "The Holy Prophet (peace and blessings be upon him) stated regarding the different forms of Jinn: 'There are three types of Jinn:\n1. First: Jinn who have wings and fly in the air.\n2. Second: Snakes and dogs.\n3. Third: Those who travel and settle/stay (jo safar aur qiyam karte hain).'\n\nReference: Al-Mustadrak, Vol. 3, p. 254, Hadith 3754 (مستدرک 254/3، حدیث: 3754).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "Prophetic tradition", "roman_ur": "Hadith-e-Nabawi", "urdu": "حدیث نبوی ﷺ"},
+            {"term_en": "categories / types", "roman_ur": "aqsam", "urdu": "اقسام"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: 20 to 23 November, Hajweri Mahal | Ample arrangement of langar | Place hand on hand and recite one word! What will happen? You will bloom with sheer joy and happiness!"
+      ],
+      "ads_skipped": [
+        "Ubqari Akseer-ul-Badan (اکسیر البدن)"
+      ]
+    },
+    {
+      "pdf_page": 9,
+      "mag_page": 8,
+      "page_type": "content",
+      "entries": [
+        {
+          "entry_id": "p08_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Attendance of Jinn Before the Holy Prophet (PBUH)",
+          "title_ur": "جنات کا حضور نبی کریم ﷺ کے پاس حاضر ہونا",
+          "title_roman_ur": "Jinnat Ka Huzoor Nabi Kareem (SAW) Ke Paas Hazir Hona",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "jinn-of-nasibin",
+            "abdullah-bin-masud",
+            "shab-ul-hujun",
+            "tafsir-qurtubi",
+            "surah-ahqaf",
+            "hadith"
+          ],
+          "summary_en": "Classical narration of Hazrat Abdullah bin Mas'ud (RA) from Al-Jami' li-Ahkam al-Qur'an (Tafsir al-Qurtubi, Surah Al-Ahqaf 46:29) recounting the night the Prophet (PBUH) recited the Qur'an to the Jinn of Nasibin in the valley of Sha'b-ul-Hujun in Makkah and judged a dispute among them.",
+          "body_en": "One day the Messenger of Allah (peace and blessings be upon him) said to the noble Companions (may Allah be pleased with them all): 'I wish to recite the Noble Qur'an to the Jinn; which of you will come with me?' The Companions lowered their heads. The second time, the same happened. When he asked the third time, Hazrat Sayyiduna Abdullah bin Mas'ud (RA) accompanied him (peace and blessings be upon him).\n\nHazrat Abdullah bin Mas'ud (RA) narrates: 'Apart from me, there was no one else with him (peace and blessings be upon him). We walked until we entered a valley of Makkah Mukarramah called Sha'b-ul-Hujun (شعب الحجون). The Noble Prophet (peace and blessings be upon him) drew a circle for me, commanded me to sit inside it, and instructed emphatically: \"Do not step outside of here until I return.\" Then he (peace and blessings be upon him) went from there, stood up, and began reciting the Qur'an. I heard the fluttering of wings like birds flying in the form of vultures. I also heard a loud uproar, such that I became anxious for the Noble Prophet (peace and blessings be upon him). Then many dark shapes intervened between me and the Messenger of Allah (peace and blessings be upon him), to the extent that I could no longer hear his blessed voice. Then they all began to disperse like clouds until they vanished. Meanwhile, the time of Fajr had arrived.\n\nAfter finishing with them, he (peace and blessings be upon him) came back to me and asked: \"Did you fall asleep?\" I submitted: \"By Allah Pak, no, O Messenger of Allah (peace and blessings be upon him)! Many times I intended to call people for help, until I heard you striking the Jinn with your blessed staff and saying: 'Sit down!'\" The Sovereign of Madinah (peace and blessings be upon him) said: \"Had you stepped outside of here, you would not have been safe—one of those Jinn would have seized you.\" Then he (peace and blessings be upon him) asked: \"Did you see anything?\" I submitted: \"Yes! I saw dark-complexioned men wearing white garments.\" The Prophet (peace and blessings be upon him) said: \"They were the Jinn of Nasibin (نصیبین).\" I submitted: \"O Messenger of Allah (peace and blessings be upon him), I also heard an intense uproar.\" He (peace and blessings be upon him) replied: \"They were disputing among themselves over a slain person; they asked me to judge, so I judged truthfully between them.\"'\n\nReference: Al-Jami' li-Ahkam al-Qur'an (Tafsir al-Qurtubi), Surah Al-Ahqaf, under verse 29, Vol. 16, Part 8, p. 153 (الجامع لاحکام القرآن، الاحقاف، تحت الآیۃ: 29، ج16، 153/8).",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "Valley of Hujun in Makkah", "roman_ur": "Sha'b-ul-Hujun", "urdu": "شعب الحجون"},
+            {"term_en": "Jinn of Nasibin", "roman_ur": "Naseebeen ke jinnat", "urdu": "نصیبین کے جنات"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p08_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Pious Jinn Who Assist a Healer (The Secret of Gifting Alphabetical Letters Alif to Ya)",
+          "title_ur": "معالج کا ساتھ دینے والے نیک جنات",
+          "title_roman_ur": "Mualij Ka Saath Dene Walay Naik Jinnat",
+          "author": "Sheikh-ul-Wazaif Hazrat Hakeem Tariq Mahmood Chughtai (Discourse, 26 June 2025)",
+          "category": "spiritual_account",
+          "tags": [
+            "pious-jinn",
+            "hakeem-kareem-bakhsh",
+            "huroof-e-tahajji",
+            "alif-ba",
+            "hadiyah",
+            "protection-from-wicked-jinn",
+            "spiritual-discourse"
+          ],
+          "summary_en": "From Sheikh-ul-Wazaif's Thursday discourse (26 June 2025): the story of a dervish healer, Hakeem Kareem Bakhsh, whose prescriptions were written by a pen in a dried camel's head through the assistance of pious Jinn whom he had befriended since childhood by reciting the Arabic alphabet (Alif to Ya) and gifting (hadiyah) its spiritual reward to them.",
+          "body_en": "There was a dervish, Hakeem Kareem Bakhsh Sahib. He kept the dried head of a camel with a pen placed in its mouth. Whenever a patient came to him, he would immediately take the patient's pulse and say, 'Write his prescription.' A piece of paper lay in front of the pen in the camel's mouth, and it would begin writing the patient's medicine. Hakeem Sahib would hold the patient's pulse in one hand—sometimes he would hold the other hand as well—and within that brief moment of taking a single pulse, the patient's medicine would be written and the patient would recover.\n\nPeople used to say that he had a spirit double (hamzad / ہمزاد). Someone asked Hakeem Sahib what this camel's head was that he possessed. Hakeem Sahib replied: 'With me are pious Jinn, and these pious Jinn assist me in this form; they love me and have affection for me.' They further asked Hakeem Sahib: 'How did these pious Jinn come to be with you?' Hakeem Sahib began narrating: 'In childhood, when I was learning Alif (the alphabet primer), a person came and sat beside me; I did not know he was a teacher.'\n\nThe Jinn Themselves Told Me: 'Recite This':\n'The teacher told me: \"Memorize this lesson of Alif, Ba,\" and he helped me memorize it. In a short while I memorized the lesson. When I went and recited the lesson to my schoolteacher, my teacher was amazed at how a small child could learn such a big lesson in so little time! So I told my teacher: \"Ustad Ji, the teacher you sent helped me memorize the lesson.\" The teacher asked: \"Which teacher did I send?\" I replied: \"Didn't you send a teacher of such-and-such appearance?\" Because I was a child, the teacher thought, \"He is just a kid, poor thing does not understand yet, that is why he is talking like this.\" Although I was a child, a teacher really had come, and he explained to me: \"This Alif, Ba that you are reading—the entire Qur'an is made up of these letters of the alphabet (huroof-e-tahajji). In the entire Qur'an, this letter Alif occurs more than 43,000 times!\" And he told me: \"Now whatever you recite, gift (hadiyah / ہدیہ) all of it to me.\"'\n\nI Gifted the Alphabetical Letters to Friendly Jinn and the Secrets of the Universe Became Visible:\n'I asked: \"Who are you?\" They said: \"We are the creation that lived before humans\"—they did not directly say they were Jinn, only said: \"Keep reciting Alif, Ba—that is, the letters of the alphabet—and keep gifting them to us.\" I began gifting them, and thereafter the doors of knowledge (ilm) and spiritual gnosis (ma'rifat) began opening upon me. I was still very young when I began seeing secrets that no one else could see. I simply started reciting from Alif, Ba through Ya and gifting it to the Jinn.\n\nThe Jinn began saying: \"All the light (noor) of what you recite and gift to us, we give back to you.\" Hakeem Sahib used to say: \"All of this is Alif, Ba; all these springs of blessing are from Alif, Ba!\" And Hakeem Sahib used to say: \"Whatever luminous knowledge (noori ilm) and spiritual knowledge (noorani ilm) I studied, I kept gifting it all to those Jinn. Later, after growing up, I realized that they were indeed Jinn who used to say they lived on earth before humans—so much so that whoever recites this and gifts it to them, they say: 'We defend him. If any extremely venomous, fiery, wicked, powerful Jinn is troubling that person, we actively fight and battle on that person's behalf and protect him; we do not allow any harm to reach him in any way—even a powerful, mighty Jinn can do nothing there.'\"'\n\nReference: Sheikh-ul-Wazaif Hazrat Hakeem Tariq Mahmood Chughtai, Discourse at the Spiritual Gathering, Tasbeeh Khana, Thursday, 26 June 2025.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "healer / physician", "roman_ur": "mualij", "urdu": "معالج"},
+            {"term_en": "spirit double / companion spirit", "roman_ur": "hamzad", "urdu": "ہمزاد"},
+            {"term_en": "letters of the alphabet", "roman_ur": "huroof-e-tahajji", "urdu": "حروف تہجی"},
+            {"term_en": "spiritual gifting of reward", "roman_ur": "hadiyah", "urdu": "ہدیہ"},
+            {"term_en": "spiritual gnosis", "roman_ur": "ma'rifat", "urdu": "معرفت"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p08_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": true,
+          "title_en": "Such a House Where No One Can Stay More Than One Night",
+          "title_ur": "ایسا گھر جہاں ایک رات سے زیادہ کوئی نہیں رہ سکتا",
+          "title_roman_ur": "Aisa Ghar Jahan Aik Raat Se Zyada Koi Nahi Reh Sakta",
+          "author": null,
+          "category": "spiritual_account",
+          "tags": [
+            "haunted-house",
+            "jinn",
+            "mbbs-doctor",
+            "jinn-special-issue"
+          ],
+          "summary_en": "Beginning of an account by a veteran MBBS doctor who was transferred to a place with a huge, cheaply rented house where locals warned that nobody could survive a single night without dying, falling ill, getting injured, or fleeing screaming at night.",
+          "body_en": "A very veteran MBBS doctor began narrating: 'I was transferred to a place—a place with a house where nobody lived. It was such a huge house and was available for rent cheaply. I asked people why it was available so cheaply. They said: \"No one can spend even a single night here. Whoever spends even one night either dies, or becomes ill, or gets injured and sick, or runs out of the house screaming at night...\"' [continues onto Mag Page 9]",
+          "arabic_blocks": [],
+          "key_terms": [
+            {"term_en": "rent", "roman_ur": "kiraya", "urdu": "کرایہ"}
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ],
+      "margin_notes": [
+        "Top header banner: Protective bangle/ring (Hifazati Kara)! Never a blow of magic, evil eye, or blockage for your entire life! Completely free—never miss this opportunity! Ample arrangement of langar! 1.25 Billion Durood Pak Spiritual Chilla 2025 — Good news: Round-trip transport from all over the country is completely free."
+      ],
+      "ads_skipped": [
+        "Ubqari Sadabahar Husn Khubsurti Package (سدابہار حسن خوبصورتی پیکج) — herbal skin and hair beauty package"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{# Contents rows: page number, title, summary. Used by the issue and search pages. #}
+<ol class="rows">
+  {% for art in rows %}
+  <li>
+    <span class="folio">{{ art.mag_pages }}</span>
+    <div>
+      <h3><a href="{{ art.url }}">{{ art.title_en }}</a></h3>
+      {% if art.raw_snippet %}<p>{{ art.raw_snippet | snippet_html | safe }}</p>
+      {% elif art.summary_en %}<p>{{ art.summary_en }}</p>{% endif %}
+      <p class="meta">{{ art.category_short }}{% if show_issue %}, {{ art.issue_id }}{% endif %}{% if art.arabic_count %}, {{ art.arabic_count }} Arabic text{{ '' if art.arabic_count == 1 else 's' }}{% endif %}{% if art.diagram_urls %}, original scan{% endif %}</p>
+    </div>
+    {% if art.pdf_pages_list %}<a class="util-btn" href="/editions/{{ art.issue_id }}/read?p={{ art.pdf_pages_list[0] }}" aria-label="Open page {{ art.mag_pages }} in the magazine">In magazine</a>{% endif %}
+  </li>
+  {% endfor %}
+</ol>

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head lattice"><div class="wrap">
+  <h1>Editions</h1>
+  <p>Open an issue as a magazine, or go straight to its contents.</p>
+</div></header>
+
+<section class="wrap block shelf">
+  {% for iss in issues %}
+  <article>
+    {% include "_cover.html" %}
+    <h2>{{ iss.month_label }}</h2>
+    <p>{{ iss.theme_en }}</p>
+    <p class="meta">Issue {{ iss.issue_number }}, {{ iss.article_count }} articles, {{ iss.arabic_count }} Arabic texts</p>
+    <div class="actions">
+      <a class="btn btn-red btn-sm" href="/editions/{{ iss.issue_id }}/read">Open the magazine</a>
+      <a class="btn btn-sm" href="/editions/{{ iss.issue_id }}">Contents</a>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

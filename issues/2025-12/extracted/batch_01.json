@@ -1,0 +1,351 @@
+{
+  "batch_id": "batch_01",
+  "pdf_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "mag_page": 0,
+      "page_type": "cover",
+      "margin_notes": [
+        "Left strip (top): Course to destroy magic with the practice \"drowning of Pharaoh and Moses\" as performed by Sayyida Nafisa Tahira (spans three Thursdays), 4 December to 18 December, Tasbeeh Khana Lahore.",
+        "Left strip (bottom): Arrival of Sheikh-ul-Wazaif at Moti Masjid, Shahi Qila, Lahore, Sunday 14 December 2025 at 10:00 AM.",
+        "Bottom strip: Beware. People are posing as an amil, hakim, pir, khalifa, disciple or friend in the name of Sheikh-ul-Wazaif. Protect your wealth, life and faith, and report such people by WhatsApp or SMS to +92 343 871 0009."
+      ],
+      "ads_skipped": [
+        "Ubqari Khalis Desi Ghee (pure desi ghee)"
+      ],
+      "entries": [
+        {
+          "entry_id": "p00_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Monthly Ubqari Lahore, Issue #235 (December 2025)",
+          "title_ur": "ماہنامہ عبقری لاہور شمارہ 235 دسمبر 2025",
+          "title_roman_ur": "Mahnama Ubqari Lahore, December 2025",
+          "author": null,
+          "category": "cover",
+          "tags": [
+            "cover",
+            "december_2025"
+          ],
+          "summary_en": "Front cover of the December 2025 issue, with its twelve headline articles and announcements for Karachi, Tasbeeh Khana Lahore and Shab-e-Barat.",
+          "body_en": "Monthly Ubqari, Lahore. Issue 235. December 2025, Jumada al-Thani / Rajab al-Murajjab 1447 Hijri. Price Rs. 50.\n\nFor men of good taste and dignified women; a magazine children can read too. Solutions for the whole household's physical illnesses, mental confusion and spiritual problems.\n\n### On the cover\n- Special amulet number 4, given by the saints among the jinn: see page 42\n- First winter, desi eggs and newborn babies: parents, take note\n- December 2025: 11 wishes in 11 days, a golden opportunity\n- Blockages removed through the practice of the white colour; effects of spirits ended\n- Liver patients thought incurable: bring home a clay pot today\n- The mysterious tree: the true story of a family's ruin\n- A practice found in a book: the hamzad in my fist. Read the result yourself\n- The tested practice of the rose: the job you want\n- Three women's resolve ends 30-year-old magic\n- Coconut ice cream and coconut jaggery: matchless fitness\n- Home remedies for people troubled by excessive urination\n- The astonishing role of cloves in sexual health\n- Reduced to going hungry; this practice worked wonders\n\n### Announcements\nGood news: for the first time, Sheikh-ul-Wazaif will personally perform a \"spiritual operation\" for relief from spiritual and physical illnesses, difficulties, magic, jinn, evil eye and problems. Gosha-e-Durood-o-Salam, Karachi, Sunday 28 December 2025, 1:00 PM.\n\nEvery Thursday at 1:00 PM, Tasbeeh Khana Lahore: have magic, jinn, spirits, evil eye and blockages cut before your eyes, and have a spiritual operation for spiritual and physical illnesses performed by Sheikh-ul-Wazaif.\n\nShab-e-Barat, 15 Sha'ban: the night to awaken your destiny and brighten your fortune. Spend it at Tasbeeh Khana.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "mag_page": 1,
+      "page_type": "ads_and_margin_note",
+      "margin_notes": [
+        "Left margin: A matchless tonic for weakness, eyesight and mental strength. Clean sweet barberries (zarishk shireen), chew one spoon thoroughly on an empty stomach, and drink lukewarm milk after it. (Reference: Ubqari, Volume 9.)",
+        "Right margin: Meeting Sheikh-ul-Wazaif. For a meeting token and information about meetings, use only this number: 0322-4688313."
+      ],
+      "ads_skipped": [
+        "Ubqari Shahi Mughal-e-Azam Moalij Atta (nine-ingredient flour)",
+        "Ubqari Lal Qila Shahi Tonic",
+        "Ubqari Pait Weight tablets",
+        "Ubqari Baby Tonic",
+        "Ubqari Shifa-e-Hairat syrup",
+        "Ubqari Group of Media social media and WhatsApp promotion"
+      ],
+      "entries": [
+        {
+          "entry_id": "p01_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Sweet Barberries for Weakness, Eyesight and Mental Strength",
+          "title_ur": "کمزوری، نظر اور دماغی طاقت کیلئے لاجواب ٹانک",
+          "title_roman_ur": "Kamzori, Nazar Aur Dimaghi Taqat Ke Liye Lajawab Tonic",
+          "author": null,
+          "category": "herbal_remedy",
+          "tags": [
+            "weakness",
+            "eyesight",
+            "memory",
+            "barberry",
+            "milk"
+          ],
+          "summary_en": "A margin remedy: one spoon of cleaned sweet barberries chewed on an empty stomach, followed by lukewarm milk.",
+          "body_en": "A matchless tonic for weakness, eyesight and mental strength: clean sweet barberries (zarishk shireen), chew one spoon thoroughly on an empty stomach, and drink lukewarm milk after it.\n\n(Reference: Ubqari, Volume 9.)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Sweet barberries",
+              "roman_ur": "Zarishk shireen",
+              "urdu": "زرشک شیریں"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "mag_page": 2,
+      "page_type": "toc_and_metadata",
+      "margin_notes": [],
+      "ads_skipped": [],
+      "entries": [
+        {
+          "entry_id": "p02_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Masthead, Subscription and Contact Details",
+          "title_ur": "عبقری لاہور دسمبر 2025",
+          "title_roman_ur": "Ubqari Lahore, December 2025",
+          "author": null,
+          "category": "misc",
+          "tags": [
+            "masthead",
+            "contact",
+            "subscription"
+          ],
+          "summary_en": "Publication details for the December 2025 issue: editor, volume and issue numbers, price, subscription and contact numbers.",
+          "body_en": "Editor: Sheikh-ul-Wazaif Hazrat Hakim Muhammad Tariq Mahmood Majzoobi Chughtai (Ph.D., America).\n\nIn memory of Hazrat Khwaja Syed Muhammad Abdullah Hajveri Ubqari Majzoob and Hakim Muhammad Ramzan Chughtai.\n\nSons: Pir Rumi Ubqari, Pir Shibli Ubqari, Pir Ghazali Ubqari.\n\nA voice of the Centre for Spirituality and Peace, free of sectarian and political prejudice.\n\nIssue number 6, volume 20. December 2025, Jumada al-Thani / Rajab al-Murajjab 1447 Hijri. Price Rs. 50. Annual membership including postage Rs. 1,440; abroad US$64 a year.\n\n### Contact\n- Token for a meeting with Sheikh-ul-Wazaif: 0322-4688313\n- To order Ubqari books and medicines at home: 0304-1112261\n- To join the official Ubqari WhatsApp group: +92-332-7552382, +92-321-4343500\n- For medical and spiritual consultation with Sheikh-ul-Wazaif's assistant: 042-37597605, 042-37552384, 042-37425801-3\n- Phone hours: 9 AM to 6 PM Pakistan time\n- Suggestions, complaints and contact: 0343-8710009\n- For evidence behind Ubqari's wazaif (\"Akabir Par Aitmad\"): facebook.com/akabirparaitmad\n\nPostal address: Office of Monthly Ubqari, Qurtuba Chowk, Ubqari Street, Mozang Chungi, Lahore. Closed on Sundays.\n\nMuhammad Tariq Mahmood, publisher, had it printed by Izhar Sons, Rattigan Road, Lahore, and published it from Mozang, Lahore.\n\nThe editor does not necessarily agree with the views of the articles' writers.",
+          "arabic_blocks": [
+            {
+              "type": "quran_verse",
+              "reference": "Surah Ar-Rahman 55:76-77",
+              "arabic": "عَبْقَرِيٍّ حِسَانٍ ۝ فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ",
+              "transliteration": "‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i rabbikumā tukadhdhibān.",
+              "translation_en": "...and beautiful, finely woven carpets. So which of the favors of your Lord would you deny?"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust): Relief Work",
+          "title_ur": "عبقری خدمت خلق فاؤنڈیشن (عبقری ٹرسٹ)",
+          "title_roman_ur": "Ubqari Khidmat-e-Khalq Foundation (Ubqari Trust)",
+          "author": null,
+          "category": "charity_notice",
+          "tags": [
+            "charity",
+            "flood_relief",
+            "orphans",
+            "free_food"
+          ],
+          "summary_en": "The Ubqari Trust reports free magazines abroad, winter supplies for flood victims in southern Punjab, and daily free meals and green tea in Lahore.",
+          "body_en": "Hadith: The best of people is the one who benefits humanity. (Kanz al-Ummal)\n\nUbqari spreads flowers of comfort for suffering people not only in Pakistan but across the world. Recently the English Ubqari magazine was distributed free in various countries, including Thailand, Australia, England, Canada, America (Chicago, Texas), Ireland, Italy, Norway, France, New Zealand, Dubai, Holland, Portugal and Germany, so that God's creatures could find solutions to their difficulties, sorrows, illnesses and problems. People around the world greatly appreciated this effort and sent their good wishes.\n\n### Support for orphans and destitute families\nLast month, under the Ubqari Khidmat-e-Khalq Foundation, a truckload of warm clothes, bedding and necessities was distributed to the deserving, the destitute and flood victims of southern Punjab. The suffering and helpless people gave many prayers.\n\n### Free food and green tea every day\nAt Qurtuba Chowk in the middle of Lahore, countless people are fed free every day with dignity and ease. Green tea made from pure herbs is also served.\n\n### Come, become a support for the helpless\nThe foundation serves suffering humanity without distinction of colour or race in these areas: earthquake victims, flood victims, monthly ration distribution, water filter plants, health and medical facilities, and dowry goods for poor girls.\n\nNote: Booking for collective sacrifice on Eid al-Adha under the foundation will open immediately after Eid al-Fitr.\n\nRegistration number: RP/6237/L/S/10/1534. The trust's bank account details are printed on this page; read them from the magazine itself.",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p02_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Table of Contents, December 2025 (Issue #235)",
+          "title_ur": "فہرست مضامین",
+          "title_roman_ur": "Fehrist-e-Mazameen",
+          "author": null,
+          "category": "toc",
+          "tags": [
+            "table_of_contents"
+          ],
+          "summary_en": "The printed contents page of the December 2025 issue.",
+          "body_en": "- 3: The secrets of success and wealth in this world and the next (Haal-e-Dil)\n- 4: The illness that disables women, ended at the root\n- 5: The letter \"kaaf\" nine times, and a lap filled with children\n- 6: First winter, desi eggs and newborn babies\n- 7: Unusual experiences of conversing with the Lord\n- 8: Take a holiday, change your surroundings, see the result\n- 9: Not medicine but green tea: a matchless recipe for long youth\n- 10: The month for blessings, mercies and wished-for desires\n- 11: Healing wazaif of Hazrat Muhammad bin Mansoor Tusi\n- 12: If your stomach is weak, smell a kinnow!\n- 13: Letters from people tormented by magic, and the cure\n- 14: Beautiful, soft and attractive hair\n- 15: How a man living in luxury on unlawful earnings became a worshipper\n- 16: The living miracle of a prayer from the heart\n- 17: A practice for boundless love in a careless husband's heart\n- 19: I spent Shab-e-Barat at Tasbeeh Khana: magic broke, hatreds ended\n- 20: Wazaif of the Throne for the fulfilment of wishes\n- 21: Troubled by obesity? Do try this recipe\n- 22: Coconut ice cream and coconut jaggery: matchless fitness\n- 23: A most effective and powerful recipe for men\n- 24: Home remedies for people troubled by excessive urination\n- 26: A tested practice told by an elder for freedom from magic and jinn\n- 27: Injuries and sprains healed with a few drops\n- 30: 11 wishes in 11 days: a golden opportunity\n- 33: Women's problems and difficulties, and their solutions\n- 37: The tested practice of the rose: the job you want\n- 39: A born friend of the jinn (serial)\n- 41: One small mistake turned a rich man into a beggar\n- 42: Amulet number 4, given by the saints among the jinn\n- 46: Tested spiritual wazaif, medical home remedies, recipes and tips\n- 47: Blockages removed through the practice of the white colour\n- 48: Trapped in the clutches of a satanic amil\n- 50: Family remedies that will serve generations\n- 52: A sure way to break the dangerous practices of the satanic world\n- 53: Obstacles in education removed, failures ended\n- 54: The dervish of the princely state whom the English knighted\n- 55: Your dream and Sheikh-ul-Wazaif's clear interpretation\n- 56: The mysterious tree: the true story of a family's ruin\n- 59: Continuations\n- 60: Three women's resolve ends 30-year-old magic\n- 62: Readers' questions, readers' answers\n- 63: The best treatment for anaemia\n- 65: Gallstones treated with food, not medicine",
+          "arabic_blocks": [],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "mag_page": 3,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: The system of blessings: whoever honours their mother will find an extraordinary system of blessing. A mother truly is paradise, through whom both this world and the next become paradise. (Sheikh-ul-Wazaif)",
+        "Footer: Release from court cases and prison: if a loved one is wrongly imprisoned, or you want release from a case, spend Shab-e-Barat at Tasbeeh Khana, perform the accepted practices and gain your wishes. (Extensive langar arranged.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Baby Tonic"
+      ],
+      "entries": [
+        {
+          "entry_id": "p03_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Haal-e-Dil (Editorial): The Secrets of Success and Wealth in This World and the Next",
+          "title_ur": "حال دل (ایڈیٹر کے قلم سے): دنیا و آخرت کی کامیابی اور دولت کے راز",
+          "title_roman_ur": "Haal-e-Dil: Dunya-o-Aakhirat Ki Kamyabi Aur Daulat Ke Raaz",
+          "author": "Hakim Muhammad Tariq Mahmood Majzoobi Chughtai",
+          "category": "editorial",
+          "tags": [
+            "hadith",
+            "trade",
+            "lawful_earning",
+            "honesty",
+            "rizq"
+          ],
+          "summary_en": "The editor gathers 25 numbered hadiths on honest trade, lawful earning and the harm of cheating, unlawful wealth and swearing oaths to sell goods.",
+          "body_en": "What I saw, heard and thought.\n\nCome, let us tell each other a few things through which there will never be loss in life, generations will not die hungry, and business will never decline.\n\n1. The Holy Prophet ﷺ said: \"The merchant who trades with truthfulness and honesty will be with the prophets, the truthful and the martyrs on the Day of Judgment.\" (Tirmidhi 1209, Ibn Majah 2139)\n\n2. The Holy Prophet ﷺ said that the merchant who trades truthfully will be beneath the shade of the Throne on the Day of Judgment. (Al-Targhib wal-Tarhib 794)\n\n3. The Holy Prophet ﷺ said that if a shopkeeper takes back goods a Muslim has bought, Allah Almighty will forgive his sins tomorrow on the Day of Judgment. (Abu Dawud 3460, Ibn Majah 2199)\n\n4. The Holy Prophet ﷺ said that the best earnings are those of merchants who have these qualities: when they speak, they speak the truth; when they promise, they do not break it; when they sell their goods, they do not exaggerate their praise; when payment is demanded of them, they do not delay; when others owe them, they are not harsh; and when they buy goods, they do not needlessly run them down and list their faults.\n\n5. The Messenger of Allah ﷺ was asked which earning is the purest. He said: \"A man's work with his own hands, and every blessed sale (that is, trade and buying and selling that is correct in Sharia and does not involve ways of disobeying the Lord).\" (Musnad Ahmad: 17265)\n\n6. The Messenger of Allah ﷺ forbade taking unfair advantage of a helpless or distressed person's need when buying and selling. (Hazrat Ali, Abu Dawud: 3382)\n\n7. The Messenger of Allah ﷺ said: \"O company of merchants, listen! Most merchants will be raised on the Day of Judgment as transgressors, wicked and sinful, except those who avoided sins and dealt truthfully.\" (Tirmidhi: 1210, Ibn Majah: 2146)\n\n8. A time will come upon people when a man will not care whether he took wealth by unlawful or lawful means. (Hazrat Abu Hurairah, Bukhari 2059, Musnad Ahmad: 9620)\n\n9. The Messenger of Allah ﷺ mentioned a man who has travelled a long distance, is in distress, and raises both hands to the sky in prayer, calling \"O Lord! O Lord!\" But his food is unlawful, his drink is unlawful, his clothing is unlawful and he was nourished on the unlawful. How then will his prayer be accepted? (Muslim: 1015)\n\n10. Hazrat Sa'd bin Abi Waqqas stood and said: O Messenger of Allah ﷺ, please pray that Allah makes me one whose prayers are answered. The Messenger of Allah ﷺ said: O Sa'd, make your food and drink pure (that is, save yourself from unlawful earnings) and your prayers will be accepted. (Al-Mu'jam al-Awsat: 6495)\n\n11. Hazrat Rashid bin Sa'd relates that the Messenger of Allah ﷺ forbade filling meat with air for sale.\n\n12. The Messenger of Allah ﷺ said: Never be impressed by a man who has earned unlawful wealth, and never envy him. If he gives charity from it, it will not be accepted (that is, there will be no reward). If he keeps it, it will be empty of blessing. If he dies and leaves it behind, that wealth will be his provision for Hell. (Al-Mu'jam al-Kabir, Tabarani: 1011)\n\n13. The Messenger of Allah ﷺ said: Whatever a believing man spends on himself, his wife, his children and his servants is all charity and worship, for which he will be rewarded. (Ibn Majah: 2138)\n\n14. The Messenger of Allah ﷺ said: Whoever gains wealth through sin and then uses it to be good to relatives, to give charity or to spend in God's path, that wealth will be empty of blessing; and if he dies leaving it, it will be his provision on the journey to Hell. All this wealth will be gathered and the man will be thrown into Hell together with it. Allah Almighty does not erase evil by means of evil; He erases a bad deed with a good deed. Filth does not erase filth. (Musnad Ahmad: 3672)\n\n15. The Messenger of Allah ﷺ said: Prayer is not accepted without purification, nor is charity accepted from wealth taken by betrayal of trust (theft, usurpation and so on). (Muslim: 224)\n\n16. The Messenger of Allah ﷺ said: Seeking lawful earnings is an obligation. (Shu'ab al-Iman, Bayhaqi: 8367)\n\n17. The Messenger of Allah ﷺ said about people who deserve divine punishment: when fornication and usury become open in a people or town, understand that they have made themselves deserving of Allah's punishment. (Mustadrak al-Hakim: 2261)\n\n18. He ﷺ said: Whoever takes a Muslim's right by swearing an oath, Allah makes Hell obligatory for him and paradise forbidden to him. Someone asked: even if the right is something quite small? He ﷺ said: \"Even if it is a twig of the arak (peelu) tree.\" (Bukhari: 2356, Muslim: 137)\n\n19. He ﷺ said that on the Day of Judgment there are three people to whom Allah Almighty will not speak, at whom He will not look, and for whom there will be a painful punishment. He was asked: \"O Messenger of Allah ﷺ, who are they? They have failed and are lost.\" The Messenger of Allah ﷺ said: one who lets his lower garment hang (below the ankles), one who reminds others of his favours, and one who sells his goods by a false oath. (Muslim: 106)\n\n20. The Messenger of Allah ﷺ said that on the Day of Judgment every deceiver will have a banner, and it will be said: this is the deceit of so-and-so. (Bukhari: 3186)\n\n21. The Messenger of Allah ﷺ said: The first to enter paradise is the truthful merchant. (Ibn Abi Shaybah: 36034)\n\n22. The Messenger of Allah ﷺ said: Whoever deceives us (that is, Muslims) is not one of us, and the cheat and deceiver will be in the Fire. (Al-Mu'jam al-Kabir, Tabarani: 10234)\n\n23. The Messenger of Allah ﷺ said that merchants are indeed sinners. He was asked: has Allah not made buying and selling lawful? He ﷺ said: Yes, but merchants are sinners because they swear oaths, so they sin, and they tell lies. (Musnad Ahmad: 15530)\n\n24. The Messenger of Allah ﷺ said: Avoid swearing many oaths when selling your goods. It helps trade for a while but in the end destroys its blessing. (Muslim: 1607)\n\n25. He ﷺ said: By swearing an oath the goods are sold, but the blessing is ended. (Bukhari: 2087)",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Lawful earning",
+              "roman_ur": "Halal kamai",
+              "urdu": "حلال کمائی"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    },
+    {
+      "pdf_page": 5,
+      "mag_page": 4,
+      "page_type": "content",
+      "margin_notes": [
+        "Header: Enmity and hostility ended: read one tasbeeh of Allahus-Samad, with Durood Pak 3 times before and after, for twenty days; enmity will turn into friendship and love.",
+        "Footer: Gain rank and position: if you want a post and position, join the special practice at the Shab-e-Barat gathering at Tasbeeh Khana and gain your wish. (Extensive langar arranged.)"
+      ],
+      "ads_skipped": [
+        "Ubqari Chia Seeds"
+      ],
+      "entries": [
+        {
+          "entry_id": "p04_e01",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "Sly Schemers Who Attack From Behind, Unmasked: Mother's Practice Worked",
+          "title_ur": "مکار، چالباز پیٹھ پیچھے وار کرنے والے بے نقاب! والدہ کا عمل کام کر گیا",
+          "title_roman_ur": "Makkar, Chaalbaaz, Peeth Peeche Vaar Karne Wale Be-naqab! Walida Ka Amal Kaam Kar Gaya",
+          "author": "Javeria, Karachi; Kamran, Attock",
+          "category": "reader_testimonial",
+          "tags": [
+            "hazrat_umar",
+            "naqsh",
+            "surah_ikhlas",
+            "home_discord",
+            "children",
+            "dream"
+          ],
+          "summary_en": "Two readers credit practices linked to Ameer-ul-Momineen Hazrat Umar (RA): one exposed a scheming house worker, the other softened quarrelling children by gifting the reward of 200 Surah Ikhlas daily.",
+          "body_en": "The benefits and wonders of the name of Ameer-ul-Momineen Hazrat Umar (may Allah be pleased with him) have been tested for centuries and are just as effective today. Read unusual true accounts every month!\n\nRespected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! I hope you are well. I pray that Allah continues your blessings until the Day of Judgment and that the light of the faith reaches every corner of the world through Ubqari. Ameen.\n\n### The sly schemer unmasked\nA woman worked in our house who secretly, through envy, magic and backbiting, was creating disagreements and trouble at home. Outwardly we could not understand her mischief. Some time ago, when you held the spiritual practice of the Naqsh of Hazrat Umar (for seventy needs), my mother and I joined it online. During the practice the state became so deep that my mother fell half asleep. In it she saw that woman standing in the house with her tricks exposed. Suddenly my mother pushed her hard, and she left the house at once without looking back.\n\nThe dream pointed to the truth, and within a few days the woman's real plots came to light. Her every scheme and ill intention was unmasked and, praise be to Allah, she was dismissed. Truly, through the blessing of the Naqsh of Hazrat Umar, Allah Almighty revealed the truth and the house became a cradle of peace. (Javeria, Karachi)\n\n### A prayer accepted through the name of Ameer-ul-Momineen\nSince hearing this practice from Sheikh-ul-Wazaif I have done it regularly. The practice: every day I read Surah Al-Ikhlas 200 times, with Durood Sharif eleven times before and after, and gift its reward to the blessed soul of Ameer-ul-Momineen Hazrat Umar Farooq (may Allah be pleased with him), and in my imagination I say: \"O Ameer-ul-Momineen! The reform of my children is in your hands.\"\n\nBy Allah's grace astonishing results appeared. There was a clear change in the behaviour of the children, who used to fight all the time and would not listen. Now they are gentle and obedient, and there is peace at home. Through this practice Allah's help joins us from the unseen and many of my tasks become easy. This practice is without doubt tested and full of spiritual blessings. Whatever I pray for is accepted. (Kamran, Attock)\n\nReaders! The amulet of Hazrat Umar was published in the earlier Ubqari issues of July 2022, July 2023, August 2023 and September 2023, and the River Nile amulet in November 2023. Ask for them now from the Ubqari dawakhana or a nearby agent.\n\nNote: For authentic evidence of the River Nile amulet from Ahl-e-Sunnat and Ahl-e-Tashayyu books, see Ubqari, July 2024, page 65.",
+          "arabic_blocks": [],
+          "key_terms": [
+            {
+              "term_en": "Naqsh of Hazrat Umar (for seventy needs)",
+              "roman_ur": "Naqsh Hazrat Umar (sattar hajaat)",
+              "urdu": "نقش حضرت عمرؓ (ستر حاجات)"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p04_e02",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "The Illness That Disables Women, Ended at the Root (Sciatica)",
+          "title_ur": "خواتین کو معذور کر دینے والی بیماری جڑ سے ختم",
+          "title_roman_ur": "Khawateen Ko Mazoor Kar Dene Wali Bimari Jarr Se Khatam",
+          "author": "Sadia Rizwan, Lahore",
+          "category": "herbal_remedy",
+          "tags": [
+            "sciatica",
+            "back_pain",
+            "nerve_pain",
+            "moringa_gum",
+            "camphor",
+            "women"
+          ],
+          "summary_en": "A powder of moringa, acacia and tragacanth gums with camphor, mint and ajwain crystals, taken morning and evening for sciatica, for at least three months.",
+          "body_en": "Assalam-o-Alaikum! I have many personal experiences with Ubqari's medical remedies. Here are a few.\n\n### The recipe that pulls the illness out by the root\nThis recipe is a one hundred percent tested treatment for sciatica (irq-un-nisa), langri pain and nerve strain. I say with certainty that it works on the root of the illness, and even bedridden patients get up healthy.\n\nWhen I had this illness I could not lie down, sit or walk because of the severe pain. I passed the nights awake and the days groaning. The pain grew worse especially at night. I tried countless treatments without relief but, praise be to Allah, after using this recipe for a few days I felt a clear difference. With continued use I am, by Allah's grace, living a healthy life today.\n\nIf the illness is severe, the recipe can be taken three times a day. Even if relief comes in a few weeks, continue the course for at least three months, because sciatica attacks again and again. The greatest benefit of this recipe is that it gives relief even without any exercise. It is also useful for people who have had surgery but are still in pain; they too can use it with confidence and, Allah willing, will be fully cured. If you want a quick cure, take \"Sattar Shifain\", made by the Ubqari dawakhana, three times a day along with it.\n\n**Huwa al-Shafi:** moringa gum 50 grams, acacia (kikar) gum 50 grams, tragacanth gum 50 grams, camphor 10 grams, menthol crystals (sat podina) 10 grams, thymol crystals (sat ajwain) 10 grams. Clean all the ingredients, grind them finely and make a powder.\n\n**How to use:** one spoon in the morning and one spoon in the evening with water or milk. In severe pain it can be used three times a day.",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": "Heading of the recipe",
+              "arabic": "هُوَ الشَّافِي",
+              "transliteration": "Huwa ash-Shāfī",
+              "translation_en": "He is the Healer"
+            }
+          ],
+          "key_terms": [
+            {
+              "term_en": "Sciatica",
+              "roman_ur": "Irq-un-Nisa",
+              "urdu": "عرق النسا"
+            },
+            {
+              "term_en": "Moringa gum",
+              "roman_ur": "Sohanjna ki gond",
+              "urdu": "سوہانجنا کی گوند"
+            },
+            {
+              "term_en": "Tragacanth gum",
+              "roman_ur": "Gond katira",
+              "urdu": "گوند کتیرا"
+            },
+            {
+              "term_en": "Menthol crystals",
+              "roman_ur": "Sat podina",
+              "urdu": "ست پودینہ"
+            },
+            {
+              "term_en": "Thymol crystals",
+              "roman_ur": "Sat ajwain",
+              "urdu": "ست اجوائن"
+            }
+          ],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        },
+        {
+          "entry_id": "p04_e03",
+          "continuation_from_prev_page": false,
+          "continues_to_next_page": false,
+          "title_en": "A Tested Home Remedy for Cough and Phlegm",
+          "title_ur": "کھانسی، بلغم سے نجات کا آزمودہ ٹوٹکہ",
+          "title_roman_ur": "Khansi, Balgham Se Nijat Ka Azmooda Totka",
+          "author": "Sadia Rizwan, Lahore",
+          "category": "herbal_remedy",
+          "tags": [
+            "cough",
+            "phlegm",
+            "sore_throat",
+            "egg",
+            "milk",
+            "honey"
+          ],
+          "summary_en": "An egg beaten in a glass with hot milk added little by little, sweetened with sugar or honey, sipped warm before bed for cough and chest congestion.",
+          "body_en": "For cough, sore throat, phlegm and tight breathing caused by cold weather, this easy home recipe is very useful.\n\n**Huwa al-Shafi:** beat one egg in a glass, add hot milk to it little by little and keep stirring with a spoon. When the glass is full, add sugar, shakkar or honey to taste, and sip it lukewarm before going to sleep at night.\n\nIt is matchless for ending chest congestion, clearing phlegm and stopping a cough. It clears the throat and removes irritation of the airways. I have tried this recipe again and again and found quick benefit. It is equally useful for children and adults.",
+          "arabic_blocks": [
+            {
+              "type": "phrase",
+              "reference": "Heading of the recipe",
+              "arabic": "هُوَ الشَّافِي",
+              "transliteration": "Huwa ash-Shāfī",
+              "translation_en": "He is the Healer"
+            }
+          ],
+          "key_terms": [],
+          "has_visual_diagram": false,
+          "visual_diagram_note": null
+        }
+      ]
+    }
+  ]
+}

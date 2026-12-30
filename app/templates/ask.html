@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div data-chat-widget data-initial-query="{{ initial_query }}">
+<header class="page-head lattice"><div class="wrap">
+  <h1>Ask</h1>
+  <p>Ask in English, Roman Urdu or Arabic. Answers come only from the magazine and name the page they came from.</p>
+  <form class="search-box" data-chat-form>
+    <input name="question" type="text" maxlength="500" placeholder="What helps with a stubborn winter cold?" aria-label="Your question" required />
+    <select name="issue_id" aria-label="Edition">
+      <option value="">Every edition</option>
+      {% for iss in all_issues %}<option value="{{ iss.issue_id }}">{{ iss.month_label }}</option>{% endfor %}
+    </select>
+    <button class="btn btn-red" type="submit">Ask</button>
+  </form>
+</div></header>
+
+<section class="wrap block">
+  <h2 class="strip-head"><span>Try one of these</span></h2>
+  <div class="starters">
+    <button type="button" data-starter="What herbal remedy helps with stubborn winter cold?">What helps with a stubborn winter cold?</button>
+    <button type="button" data-starter="Share a verified wazifa for protection of home, family, and wealth">Which wazifa protects the home and family?</button>
+    <button type="button" data-starter="What is the wazifa for relief from every worry and distress?">What should I recite when I am worried?</button>
+    <button type="button" data-starter="What does the November issue say about itching and skin rash?">What does the November issue say about itching?</button>
+  </div>
+  {% if not ai_enabled %}<p class="meta">Written answers are switched off on this site, so you will get the matching articles and Arabic texts instead.</p>{% endif %}
+  <div class="qa-thread" data-chat-messages aria-live="polite"></div>
+</section>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{# Page description for search engines, link previews and AI assistants. Only the public site (site_url set) is indexable. #}
+{% set desc = (og_description or 'Monthly Ubqari in English, with the Arabic exactly as printed.') | truncate(300) %}
+{% set indexable = site_url and active_nav not in ('search', 'saved', 'ask') and not not_found %}
+{% if not site_url %}<meta name="robots" content="noindex, nofollow" />
+{% elif not indexable %}<meta name="robots" content="noindex, follow" />
+{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />{% endif %}
+  <title>{{ page_title or site_title }}</title>
+  <meta name="description" content="{{ desc | truncate(160) }}" />
+  <meta property="og:type" content="{{ 'article' if article else 'website' }}" />
+  <meta property="og:site_name" content="{{ site_title }}" />
+  <meta property="og:title" content="{{ og_title or page_title or site_title }}" />
+  <meta property="og:description" content="{{ desc }}" />
+{% if indexable %}
+  {% set page_url = site_url ~ (canonical_path or request.url.path) %}
+  {% if issue %}{% set issue = all_issues | selectattr('issue_id', 'equalto', issue.issue_id) | first %}{% endif %}{# the full record #}
+  {% set cover_issue = issue or all_issues[0] %}
+  {% set image = article.diagram_urls[0] if article and article.diagram_urls else cover_issue.cover_url %}
+  <link rel="canonical" href="{{ page_url }}" />
+  <meta property="og:url" content="{{ page_url }}" />
+  {% if image %}<meta property="og:image" content="{{ site_url }}{{ image }}" />{% endif %}
+  <meta name="twitter:card" content="summary" />
+  {% set periodical = {"@type": "Periodical", "name": "Monthly Ubqari", "alternateName": ["Ubqari Magazine", "ماہنامہ عبقری"], "inLanguage": "ur", "url": "https://www.ubqari.org", "publisher": {"@type": "Organization", "name": "Idara Ubqari", "address": "Lahore, Pakistan"}} %}
+  {% set website = {"@type": "WebSite", "@id": site_url ~ "/#website", "name": site_title, "url": site_url ~ "/", "inLanguage": "en", "about": periodical, "description": "An unofficial English translation of Monthly Ubqari, the Urdu magazine from Lahore."} %}
+  {% if issue %}
+  {% set issue_ld = {"@type": "PublicationIssue", "@id": site_url ~ issue.url ~ "#issue", "name": "Monthly Ubqari, " ~ issue.month_label, "issueNumber": issue.issue_number, "datePublished": issue.sort_date, "about": issue.theme_en, "url": site_url ~ issue.url, "isPartOf": periodical} %}
+  {% endif %}
+  {% if article %}
+    {% set main = {"@type": "Article", "headline": article.title_en, "alternativeHeadline": article.title_roman_ur or article.title_en, "description": article.summary_en, "abstract": article.summary_en, "url": page_url, "mainEntityOfPage": page_url, "inLanguage": "en", "articleSection": article.category_label, "keywords": article.tags_list | map('replace', '_', ' ') | list, "pagination": article.mag_pages, "author": {"@type": "Person", "name": article.author} if article.author else {"@type": "Organization", "name": "Monthly Ubqari"}, "copyrightHolder": {"@type": "Organization", "name": "Idara Ubqari"}, "translationOfWork": {"@type": "Article", "name": article.title_ur or article.title_en, "inLanguage": "ur"}, "isBasedOn": issue.source_url, "isPartOf": [issue_ld, {"@id": site_url ~ "/#website"}], "image": site_url ~ image} %}
+    {% set trail = [["Editions", "/editions"], [issue.month_label, issue.url], [article.title_en, article.url]] %}
+  {% elif faq %}
+    {% set ns = namespace(items=[]) %}
+    {% for item in faq %}{% set ns.items = ns.items + [{"@type": "Question", "name": item[0], "acceptedAnswer": {"@type": "Answer", "text": item[1]}}] %}{% endfor %}
+    {% set main = {"@type": "FAQPage", "url": page_url, "mainEntity": ns.items} %}
+    {% set trail = [["About", "/about"]] %}
+  {% elif issue %}
+    {% set main = issue_ld %}
+    {% set trail = [["Editions", "/editions"], [issue.month_label, issue.url]] %}
+  {% elif active_nav != 'home' %}
+    {% set main = {"@type": "CollectionPage", "name": og_title or page_title, "description": desc, "url": page_url, "inLanguage": "en", "about": periodical, "isPartOf": {"@id": site_url ~ "/#website"}} %}
+    {% set trail = [[need.label if need else page_title.split(' — ')[0], request.url.path]] %}
+  {% else %}
+    {% set main = website %}
+    {% set trail = [] %}
+  {% endif %}
+  {% set graph = [main] if main is sameas website else [main, website] %}
+  {% if trail %}
+    {% set crumbs = namespace(items=[{"@type": "ListItem", "position": 1, "name": "Home", "item": site_url ~ "/"}]) %}
+    {% for step in trail %}{% set crumbs.items = crumbs.items + [{"@type": "ListItem", "position": loop.index + 1, "name": step[0], "item": site_url ~ step[1]}] %}{% endfor %}
+    {% set graph = graph + [{"@type": "BreadcrumbList", "itemListElement": crumbs.items}] %}
+  {% endif %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph} | tojson }}</script>
+{% endif %}

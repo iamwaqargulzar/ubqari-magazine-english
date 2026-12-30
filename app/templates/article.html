@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+<article>
+  <header class="page-head lattice"><div class="wrap">
+    <p class="meta"><a href="/editions/{{ issue.issue_id }}">{{ issue.month_label }}</a> / <a href="/editions/{{ issue.issue_id }}?section={{ article.category }}">{{ article.category_short }}</a> / page {{ article.mag_pages }}</p>
+    <h1 class="{{ 'long' if article.title_en | length > 60 else '' }}">{{ article.title_en }}</h1>
+    {% if article.title_ur %}<p class="ur" lang="ur" dir="rtl">{{ article.title_ur }}</p>{% endif %}
+    {% if article.title_roman_ur %}<p lang="ur-Latn"><em>{{ article.title_roman_ur }}</em></p>{% endif %}
+    {% if article.author %}<p>By {{ article.author }}</p>{% endif %}
+  </div></header>
+
+  <div class="wrap sheet">
+    <div class="sheet-tools">
+      {% if article.pdf_pages_list %}<a class="btn btn-sm" href="/editions/{{ issue.issue_id }}/read?p={{ article.pdf_pages_list[0] }}">See it in the magazine</a>{% endif %}
+      <button type="button" class="util-btn" data-action="toggle-save" data-article-id="{{ article.id }}">Save</button>
+      <button type="button" class="util-btn" data-action="share-whatsapp" data-title="{{ article.title_en }} ({{ issue.month_label }}, page {{ article.mag_pages }})" data-summary="{{ article.summary_en }}">WhatsApp</button>
+      <button type="button" class="util-btn" data-action="copy-url">Copy link</button>
+      <button type="button" class="util-btn" data-action="print-page">Print</button>
+    </div>
+
+    <div class="sheet-body">
+      {% if article.summary_en %}<p class="deck">{{ article.summary_en }}</p>{% endif %}
+
+      {% if article.is_medical %}
+      <div class="medical"><b>Before you try this</b> This is a traditional remedy as the magazine printed it, not tested medical advice. Speak to a doctor first, and do not stop prescribed treatment.</div>
+      {% endif %}
+
+      {% for ab in article.arabic_blocks %}{% include "_arabic.html" %}{% endfor %}
+
+      <div class="prose">{{ article.body_en | prose_html | safe }}</div>
+
+      {% if article.has_visual_diagram %}
+      <section class="scan">
+        <h2 class="strip-head"><span>The original page</span></h2>
+        {% for note in article.visual_diagram_notes_list %}<p>{{ note }}</p>{% endfor %}
+        {% for durl in article.diagram_urls %}
+        <button type="button" class="scan-btn" data-action="open-lightbox" data-src="{{ durl }}">
+          <img src="{{ durl }}" alt="Scan of the magazine page for {{ article.title_en }}. Select to enlarge." loading="lazy" />
+        </button>
+        {% endfor %}
+      </section>
+      {% endif %}
+
+      {% if article.key_terms %}
+      <section>
+        <h2 class="strip-head"><span>Words used here</span></h2>
+        <table class="glossary">
+          <thead><tr><th>English</th><th>Roman Urdu</th><th>Urdu</th></tr></thead>
+          <tbody>
+            {% for kt in article.key_terms %}
+            <tr><td>{{ kt.term_en }}</td><td><em>{{ kt.roman_ur }}</em></td><td class="ur" lang="ur" dir="rtl">{{ kt.urdu }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </section>
+      {% endif %}
+
+      {% if article.tags_list %}
+      <p class="meta">See also:
+        {% for tag in article.tags_list %}<a class="link" href="/search?q={{ tag | urlencode }}">{{ tag | replace('_', ' ') }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+      </p>
+      {% endif %}
+    </div>
+
+    <nav class="turn" aria-label="Next and previous articles">
+      {% if article.prev_article %}<a href="{{ article.prev_article.url }}"><span>Previous, page {{ article.prev_article.mag_pages }}</span><b>{{ article.prev_article.title_en }}</b></a>{% endif %}
+      {% if article.next_article %}<a class="turn-next" href="{{ article.next_article.url }}"><span>Next, page {{ article.next_article.mag_pages }}</span><b>{{ article.next_article.title_en }}</b></a>{% endif %}
+    </nav>
+  </div>
+</article>
+{% endblock %}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {% include "_seo.html" %}
+  {% include "_head.html" %}
+</head>
+<body{% if site_url %} data-index="/search-index.json"{% endif %}>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="strip">
+    <a class="strip-plate" href="/" aria-label="Ubqari, home">
+      <span class="strip-ur" lang="ur" dir="rtl">عبقری</span>
+    </a>
+    <nav class="strip-nav" aria-label="Main">
+      {% if all_issues %}<a href="/editions/{{ all_issues[0].issue_id }}/read">Read</a>{% endif %}
+      <a href="/editions" {% if active_nav == 'editions' %}aria-current="page"{% endif %}>Editions</a>
+      <a href="/compendium" {% if active_nav == 'compendium' %}aria-current="page"{% endif %}>Arabic</a>
+      <a href="/search" {% if active_nav == 'search' %}aria-current="page"{% endif %}>Search</a>
+      {% if not site_url %}<a href="/ask" {% if active_nav == 'ask' %}aria-current="page"{% endif %}>Ask</a>{% endif %}
+      <a href="/saved" {% if active_nav == 'saved' %}aria-current="page"{% endif %}>Saved <span class="saved-count"></span></a>
+    </nav>
+    <div class="strip-tools">
+      <button type="button" class="util-btn" data-action="font-dec" aria-label="Smaller text">A−</button>
+      <button type="button" class="util-btn" data-action="font-inc" aria-label="Larger text">A+</button>
+      <button type="button" class="util-btn" id="theme-toggle" data-action="toggle-theme">Dark</button>
+    </div>
+  </header>
+
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <p>An unofficial English translation. All rights in the original magazine belong to Idara Ubqari.</p>
+      <p>The English is a translation of what the magazine printed. It is not medical advice. <a class="link" href="/about">About this site</a></p>
+    </div>
+  </footer>
+
+  {% include "_lightbox.html" %}
+  <script src="/static/app.js"></script>
+  {% if site_url %}<script src="/static/static-site.js"></script>{% endif %}
+</body>
+</html>

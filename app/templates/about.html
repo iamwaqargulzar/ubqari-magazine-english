@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head lattice"><div class="wrap">
+  <h1>About Ubqari in English</h1>
+  <p>What the magazine is, where this translation comes from, and how far to trust it.</p>
+</div></header>
+<div class="wrap sheet"><div class="sheet-body prose">
+  {% for question, answer in faq %}
+  <h2>{{ question }}</h2>
+  <p>{{ answer }}</p>
+  {% endfor %}
+  <p><a class="link" href="/editions">Browse the editions</a> or <a class="link" href="/compendium">read the Arabic texts</a>.</p>
+</div></div>
+{% endblock %}

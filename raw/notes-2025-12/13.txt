@@ -1,0 +1,153 @@
+=== 50 content
+margin: Header: Excess of urine: those who pass urine again and again and in excess should make a fine powder of mace (javitri) and sugar in equal weight and take one gram twice a day.
+margin: Footer: If you want to turn life's failures into successes, spend Ramadan this year at Tasbeeh Khana; a Lahooti practice will be done and life will gain dignity and splendour. (Excellent sehri and iftari arranged.)
+@@ Ubqari Products: City Agents and Phone Numbers | عبقری مصنوعات: نام شہر اور فون نمبر | Ubqari Masnuaat: Naam Shehar Aur Phone Number
+cat: misc
+tags: agents, distributors, phone numbers, notices, reader submissions
+diagram: Scan of the agents' directory page, for the phone numbers.
+sum: A full-page directory of Ubqari agents by city, with three warnings for agents and buyers and a list of readers whose writings were received.
+body:
+This page is a directory of agency holders in Pakistan, Azad Kashmir and abroad (Chicago in the USA, and the UK), each with a city and phone number. The numbers are not typed out here, because one wrong digit would send a call to a stranger. Read them from the page scan.
+
+### Notices printed between the columns
+- Agency holders use the words "under the supervision of" Hakeem Sahib on boards, advertisements, pads, calendars and shops. This is legally wrong and there is absolutely no permission. Never do so.
+- From the agency take only Ubqari's packed medicines; do not take loose or home-made medicines. Many complaints are coming. Full trust in Ubqari medicines is the proof of your health.
+- No one may print "Do Anmol Khazana" and the books; the legal right is reserved by the institution.
+
+### Selected writings received from readers
+The writings will certainly be published when their turn comes. Do not hurry; every writing will be kept safe.
+
+Shahida Anwar, Faisalabad. Muhammad Bilal. Ayesha Ubaid, Lahore. Musfira Javed, Jhang. Rida Zainab, Kasur. Maryam Yaseen, Kasur. Shahid Mahmood, Rahim Yar Khan. Muhammad Zahid, Kot Addu. Mirza Muhammad Ahmad, Narowal. Asif, Gujranwala. Abdul Haq, Lahore. Muhammad Azhar, Muzaffargarh. Saira Bashir, Sialkot. Safia Rasool. Mohsin Shahzad, Sargodha. Dr Iqra Zubairi, Lahore. Sumaira Sadaf, Sialkot. Tehniat Javed, Lahore.
+=== 51 content
+margin: Header: If you want to awaken your fortune by gaining the mercy of the Lord of the Throne, put balm on the sorrow and pain of His creatures: take up the pen and write your medical and spiritual experiences to Ubqari. (12)
+margin: Footer: If there is no blessing in provision even though business is rising or the salary is reasonable, spend Ramadan at Tasbeeh Khana and receive the note of blessing, whose blessings will go on in your generations. (Excellent sehri and iftari arranged.)
+ad: Ubqari Ispaghol Chhilka (psyllium husk)
+@@ A Hopeless Patient From Abroad Was Healed by the Tilismat! | بیرون ملک سے آیا مایوس مریض! طلسمات سے شفاء پا گیا | Bairoon-e-Mulk Se Aaya Mayoos Mareez! Tilismat Se Shifa Pa Gaya
+cat: reader_testimonial
+tags: gosha tilismat, tasbeeh khana, skin infection, jinn, dam oil, bandish
+sum: Accounts of the "Gosha-e-Tilismat" corner at Tasbeeh Khana Lahore: a relative with a skin infection and a neighbour troubled by jinn; with the opening hours.
+body:
+Respected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! I have seen many excellences of the Gosha-e-Tilismat at Tasbeeh Khana, and I am writing a few of them. A relative of mine lives abroad. He got a strange kind of illness: his skin became infected, from which it began to go bad, to rot and to be marked. His treatment began abroad but there was no relief. I sent him Ubqari's oil and water with dam. By using them, for the first time there was a real reduction in his illness from any treatment. After that he decided that he would come to his own country for its treatment. After coming here he was examined by your assistant at the Ubqari Dawakhana. Your assistant, after diagnosing his illness, proposed that he do the practices of the Gosha-e-Tilismat at Tasbeeh Khana. He began to do them, after which there was a good deal of difference in the illness. At first he went to Tasbeeh Khana once a week and did all the practices of the tilismat. Then when thirty percent of his illness had ended he began to come daily, and then he recovered completely and went back abroad.
+
+### A woman with jinn
+I saw another event of the blessing of the Gosha-e-Tilismat. In my neighbourhood a woman had come under satanic effects of jinn. I advised them too to go to the Gosha-e-Tilismat. They accepted my advice and brought her there, and after doing all the practices of the tilismat only one time the attacks of jinn went away. After that they themselves began to come regularly to Tasbeeh Khana and are spreading to people its message of being nurtured, made and saved by practices.
+
+Whomever I have sent to the Gosha-e-Tilismat for any problem, and who did all the practices with certainty, got one hundred percent results. I have found no one whom I sent there who came back disappointed. May Allah grant us the blessings of certainty and respect. Ameen.
+
+### Tested practices of the saints: difficulties and troubles gone in moments
+In Hall Number One of Tasbeeh Khana Lahore for men, and in Hall Number Two for women, the "Gosha-e-Tilismat" has been made, in which tested practices of the saints are given: the practice of the date-palm trunk and the nail; the unique practice of the bandish-breaking lock (turn the key and have the bandish opened); the practice wheel (charkha); and astonishing tilismat by which difficulties and bandishes go in a few moments. Morning and evening people find the solution of their spiritual problems completely free and without any appointment. The Gosha-e-Tilismat is open daily from 8 in the morning to 6 in the evening. (There is general permission.)
+@@ Family Tips! They Will Serve Generations | خاندانی ٹوٹکے! نسلوں کے کام آئیں گے | Khandani Totkay! Naslon Ke Kaam Aayenge
+cat: herbal_remedy
+author: Kamran Rasool, Gujranwala
+tags: navel displacement, burns, potato, pimples, lemon, evil eye, surah qalam
+sum: Family remedies for a displaced navel, burns, pimples and the evil eye (Surah Al-Qalam 68:51-52).
+ar: quran_verse | Surah Al-Qalam 68:51-52, 7 times with Durood 3 times before and after | وَاِنْ يَّكَادُ الَّذِيْنَ كَفَرُوْا لَيُزْلِقُوْنَكَ بِاَبْصَارِهِمْ لَمَّا سَمِعُوا الذِّكْرَ وَيَقُوْلُوْنَ اِنَّهٗ لَمَجْنُوْنٌ وَمَا هُوَ اِلَّا ذِكْرٌ لِّلْعٰلَمِيْنَ | Wa iy-yakādul-ladhīna kafarū la-yuzliqūnaka bi-abṣārihim lammā sami‘udh-dhikra wa yaqūlūna innahū la-majnūn. Wa mā huwa illā dhikrul-lil-‘ālamīn | And those who disbelieve would almost make you slip with their eyes when they hear the Reminder, and they say, "Indeed, he is mad." But it is nothing but a reminder to the worlds.
+body:
+### Displaced navel
+Because of a displaced navel many people face great trouble. Our tested tip for it is that a person of light weight should climb on the legs and thighs and press very softly for a few minutes. By doing this the navel comes back to its place.
+
+The second tip is to squat (both soles on the ground and the knees raised, with the back kept straight) and hold a thick stick between the legs. Sit like this for three or four minutes, and after it drink water or lassi. The navel will become right.
+
+### Boiling milk fell on the body
+In the kitchen boiling milk fell on my nephew and his leg was burnt. My mother at once burnt some bread and rubbed its ash on his leg. She did so daily, and by applying the ash no blisters formed, the wound healed quickly and no mark remained.
+
+In the same way boiling water once fell on my mother's feet and they were burnt. By chance our neighbour was in the house at that very time. When she saw mother's feet she at once ground raw potatoes, tied them in cloth and bound it on the feet like a bandage. This tip brought relief very quickly. Not even a mark was left on the feet, and there were no blisters either.
+
+### Treatment for pimples on the face
+If pimples come out on the face, cut a lemon, rub it on soap and rub it on the face. The skin will be bright, soft and clean, the pimples will end and not even a mark will remain. My younger brother used to get pimples on his face. He used this tip and they became fewer, and after doing it regularly for some time they slowly ended. This tip works as a cleanser for the skin.
+
+### An effective dam to remove the evil eye
+About the evil eye it comes in hadith that many deaths in my ummah will be because of the evil eye. So its spiritual treatment is very necessary. Verses 51 and 52 of Surah Al-Qalam are very effective and tested for removing the evil eye, whether it strikes an animal or a person.
+
+My grandmother used to do this dam. She gave my mother permission too. In our house or among relatives, if someone is struck by the evil eye they come to my mother for dam or have it done on the phone, and by Allah's grace they become well. I too, whoever I read these verses over, their evil eye ends. The method is Durood Pak 3 times before and after, read these verses of Surah Al-Qalam 7 times and blow. This reading of 7 times is to be done 3 times. If yawns come while reading, this is a sign of the evil eye.
+=== 52 content
+margin: Header: Let people long for you: meet people in such a way that if you die they weep for you, and if you live they long for you. (Hazrat Ali, may Allah be pleased with him)
+margin: Footer: A centuries-old difficulty-solving practice of the Companions of Badr, by which difficulties become easy and troubles end! This tested practice of the saints is being done at Tasbeeh Khana this Ramadan; do take part. (Excellent sehri and iftari arranged.)
+ad: Ubqari Pechish Shifa
+@@ Ramadan Spent at Tasbeeh Khana! Wealth, Healing, Blessing, Honour, Dignity! Whatever Was Asked Was Given Beyond Price | رمضان تسبیح خانہ میں گزارا! تونگری، شفاء، برکت، عزت و وقار! جو مانگا بے بہا ملا | Ramzan Tasbeeh Khana Mein Guzara! Jo Manga Be-Baha Mila
+cat: reader_testimonial
+tags: ramadan, tasbeeh khana, diabetes, neem, black pepper, aloe, marriage, joint pain, rice practice, surah yaseen, paralysis
+sum: Readers' remedies and practices shared from Ramadan at Tasbeeh Khana: for diabetes, marriage obstacles, joint pain, any need (rice practice) and a relative paralysed after an accident.
+ar: quran_verse | From Surah Yusuf 12:30, with the divine name Ya Wadud added; 9 tasbeehs at night | قَدْ شَغَفَهَا حُبًّا يَا وَدُوْدُ | Qad shaghafahā ḥubbā, yā Wadūd | He has filled her heart with love. O Most Loving!
+ar: quran_verse | Surah Al-Ikhlas 112:2, once on each grain of a handful of rice | اَللّٰهُ الصَّمَدُ | Allāhuṣ-Ṣamad | Allah, the Eternal Refuge.
+term: Aloe extract | Elva, Musabbar | ایلوا، مصبر
+term: Holy basil | Niazbo | نیازبو
+body:
+### Tested experiences for freedom from diabetes
+Assalam-o-Alaikum! For the grace and blessings Allah Almighty has granted from spending Ramadan at Tasbeeh Khana, no thanks are enough. Wealth, healing, blessing and honour: with whatever wish Ramadan is spent at Tasbeeh Khana, praise be to Allah it is fulfilled. Besides this, because of the spiritual surroundings and the practices done together, body and soul both get such peace as cannot be described. I am presenting some tips for freedom from diabetes; Allah willing people will benefit greatly.
+
+- For freedom from diabetes, massage your feet well with mustard oil for a few minutes every night. This tip is an excellent treatment for many diseases besides diabetes.
+- Take one hundred neem leaves, one hundred leaves of niazbo (a common plant that is found cheaply at every nursery) and one hundred black peppercorns. Mix them, grind finely and make one hundred pills the size of a chickpea. If the sugar is very high, use four pills on an empty stomach for one to two days. After that keep taking only two pills daily. Allah Almighty willing, the sugar will stay completely under control. This recipe is tested by me. I told it to countless people; the weakness caused by their diabetes went, and their sugar now stays under control.
+- Soak ten grams of elva, also called musabbar, in half a litre of water. Before sleeping at night stir it well and drink two spoons of its water daily. Use it steadily for some days; Allah willing no trace of diabetes will remain. Note: this water will not go bad; it can be used continuously for several months.
+
+### Certain end of obstacles in marriage and household quarrels!
+Respected Sheikh-ul-Wazaif Sahib, Assalam-o-Alaikum! For those who are troubled by a bandish or obstacle in marriage, or whose life has been made hard by household quarrels and discord, very tested practices are presented. Try whichever is easy; Allah willing a sad life will be filled with happiness.
+
+- At night before sleeping, alone and with attention, read 9 tasbeehs of these words with Durood Pak three times before and after: *Qad shaghafaha hubba Ya Wadood*. You will soon see the excellence of this practice. Do it for a few weeks or a few months.
+- Write Surah Al-Ahzab (para 21) once without vowel marks, wrap it in green cloth and keep it in the home.
+
+### The great excellence of the noorani protective bracelet!
+If someone is not getting married, wrap the Ubqari noorani protective bracelet in their used clothes and keep it. Allah willing the marriage will take place. My two sons were not getting married. By the blessing of this practice both were married.
+
+### Certain freedom from pain of the knees and joints
+Assalam-o-Alaikum! I am presenting a very useful recipe for freedom from pain in the knees and joints. Whoever I have told it to who had bodily pains, especially in the knees and joints, has benefited greatly.
+
+**Huwa-sh-Shafi (He is the Healer):** Take kikar gum (gum acacia), sohanjna gum (moringa gum) and desi ajwain, all three in equal weight, and mix well. Use one teaspoon with plain water morning, noon and evening.
+
+### Such a sure practice that it has never missed!
+It is difficult to count the physical and spiritual benefits of staying at Tasbeeh Khana for the whole month of Ramadan. Every year before Ramadan I free myself from life's other affairs and spend it here, by which the blessings of Ramadan are granted, and besides this such medical and spiritual pearls are received that not only I but my friends too benefit fully. I try the practices and tips myself and also tell others. Praise be to Allah, because of me hundreds of people have found healing and the solution of their problems, and the root of it is the Ramadan of Tasbeeh Khana. Today I am telling the experience of a practice that has never missed. If ever any difficulty, worry, trouble, illness or trial comes in life, do this practice; Allah willing you will never be disappointed.
+
+**The practice:** Take rice equal to your own weight (cheap broken rice). Take one handful of it and read *Allahus-Samad* once on each grain. This practice is to be done in one sitting; a few members of the family can also do it together. After this mix this handful into the rest of the rice. Now put this rice in a river, canal, fish farm or wherever there are fish. If a canal or river is not available, spread it in some clean place in a graveyard where birds will eat it. Allah willing the wish will be granted very soon. This practice is also an effective treatment for every kind of illness, tangle, worry, difficulty, magic and jinn. I have tried it countless times and it gives an immediate result.
+
+### A dangerous accident, an incurable illness and a tested treatment
+I have come to spend Ramadan at Tasbeeh Khana for the first time. Praise be to Allah there is great peace here, and because of the practices day and night many problems are being solved. I am grateful to Sheikh-ul-Wazaif that he has made such good and excellent arrangements for us: electricity twenty-four hours without a break, excellent lodging, and hospitality with the best langar at sehri and iftari. And the astonishing thing is that nothing at all is being taken in any form, whether thanks-offering, gift or donation.
+
+I am presenting the experience of a tested practice. A dear relative of mine had an accident some years ago, after which the lower half of his body stopped working. He had much treatment but there was no relief. He was given a spiritual practice, by which, praise be to Allah, his health began to return. The practice is this: after every prayer read the last five verses of Surah Ya-Seen seven times and blow while strongly picturing the patient. Do this continuously for some time.
+=== 53 content
+margin: Header: The effect of magic ended: if someone is under the effect of magic, write the name Ya Basitu, put it in warm water and wash the face with this water. Allah willing the effect of magic will end.
+margin: Footer: Age is increasing but you are still deprived of a good match, or have no means for marriage? Then join the practice of a few minutes done at Tasbeeh Khana in Ramadan. (Excellent sehri and iftari arranged.)
+ad: Ubqari Shahi Nashta
+@@ A Sure Break for a Dangerous Practice of the Satanic World! | شیطانی دنیا کے خطرناک عمل کا شرطیہ توڑ! | Shaitani Dunya Ke Khatarnak Amal Ka Shartiya Tor!
+cat: wazifa
+tags: black magic, hanuman, incense, surah sad, protection, jinn, december
+sum: Protection the magazine gives for December against "the attack of Hanuman" in black magic: Surah Sad 38:36 read 55 times over incense, burned daily or weekly for 40 days.
+ar: quran_verse | From Surah Sad 38:36, 55 times with Durood Pak before and after | فَسَخَّرْنَا لَهُ الرِّيْحَ | Fa-sakhkharnā lahur-rīḥ | So We made the wind subject to him.
+body:
+There is a powerful attack of black magic made through Hanuman, which breaks a vessel into fragments, a person into pieces and bones into powder, knocks the shop down brick by brick, and makes the home ruined, desolate and a graveyard. Generations sob, souls are in torment, the being is scattered, open buds fall apart, flowers wither, laughter changes into sobs, and successes turn into failures and are sealed with black seals forever. Hanuman is a being in the form of a monkey, with big hair on it, but it walks like humans; the rest of the body is like a monkey. This is the most dangerous attack of black magic. Have you ever thought how we may be saved from it? In particular this dangerous attack is made on 5 kinds of people:
+
+1. On a new bride or bridegroom.
+2. On a small child being born.
+3. On a daughter or son who is on the road of progress and passing stages of education: obstacles in it.
+4. Oil is poured on a running livelihood and it is burnt.
+5. Fire, burning, illnesses, sorrow, pain and storms in the home. This is the work of Hanuman.
+
+To be saved from Hanuman is not in everyone's power. Great amils become helpless before it, but under the supervision of Sheikh-ul-Wazaif, by the blessing of powerful spiritual practices, we can be one hundred percent safe from its attack.
+
+### The practice that makes satanic powers helpless
+For protection from Hanuman, in the month of December keep incense sticks with you, read *Fasakhkharna lahur-reeh* 55 times over them, with Durood Pak before and after, and blow. Burn this incense in the home daily, or at least once a week, between Zuhr and Maghrib. Do this practice for at least forty days; Allah willing good effects will begin. If you do it for some more time the benefit will be greater. If you use Ubqari Roohani Batti the benefit will be greater, Allah willing, because it is blown on with Ism-e-Azam. While the incense is burning, picture that by its smoke Hanuman, black magic, lower practices, satanic powers, aseb and wicked jinn are burning to ashes.
+
+By the blessing of this practice Hanuman, black satanic powers and wicked jinn will be finished and there will always be protection. Allah willing all satanic things, the attacks of Hanuman and calamities will burn to ashes. If because of some need you cannot do the practice on the fixed day, do it the next day. You will feel the weight on your shoulders ending, the body becoming light, and worries and bandishes breaking. This practice looks small, but whoever is caught in Hanuman's magic or wants to be safe from it will see its wonders with their own eyes, and will see comfort and peace in their life. Ubqari will go on telling you one practice every month to be safe from Hanuman.
+
+**Gift for the practice:** distribute roasted black chickpeas according to your means, and gift the reward of the whole practice to Hazrat Zaid bin Khattab and the whole household of the Holy Prophet ﷺ (his wives, daughters, sons, sons-in-law, grandsons and granddaughters, may Allah be pleased with them). Note: this practice can be done in any state.
+
+Readers! Countless people are benefiting from this practice and sending us their observations in writing. If you too benefit, do write by letter and in detail.
+@@ Wash the Head With Water and Be Free of Balchar (Patchy Hair Loss): An Old Hakeem's Tested Recipe! | پانی سے سر دھوئیں اور بالچر سے نجات پائیں | Pani Se Sar Dhoyein Aur Balchar Se Nijat Payein
+cat: herbal_remedy
+tags: balchar, alopecia, copper water, henna, boils, neem, mustard oil, vaseline, eyes
+sum: Family remedies: copper-soaked water with henna for patchy hair loss, a warm mustard-oil, neem, onion and turmeric mix for boils, and Vaseline for the eyes.
+term: Patchy hair loss (alopecia) | Balchar | بالچر
+body:
+Respected Hazrat Hakeem Sahib, Assalam-o-Alaikum! May Allah the Generous send tens of millions of mercies on the grave of my late grandfather, ameen. He had a great love of medicine and had learned hikmat properly from his teacher. Grandfather was famous for hikmat in the whole area and knew how to treat every kind of illness. I am writing one of his recipes, a healing treatment for balchar, and besides it more family recipes. Allah willing readers will benefit greatly.
+
+### A tested tip for balchar
+I had the illness of balchar from childhood and my head would become completely bald. My father had my head shaved every week and applied a remedy, which is like this:
+
+Take copper wires, coins and so on and soak them in water. Keep them soaked continuously for a week or a month. Keep using the water and keep adding more along with it. The way to use it is to take the copper water, mix henna in it and apply it to the whole head. If fresh henna is found, that is even better. Use this water continuously like this for a few weeks or a few months. Allah Almighty willing there will be lasting healing.
+
+### Treatment for boils and pimples
+In childhood whenever we had boils, pimples or any kind of wound on the body, instead of using different medicines our mother would prepare a recipe at home and use it on us, by which we were healed.
+
+**Huwa-sh-Shafi (He is the Healer):** Mustard oil four or five spoons, ten neem leaves, a small piece of onion of about 2 inches, turmeric half a spoon. Put all these in the oil and burn them well, and when it cools, or rather lukewarm, use it. Allah willing there will be healing. Mother used to make this recipe in quantity and keep it, and when needed would warm it slightly and use it. The problem is solved by using it only one or two times.
+
+### Excellent for the eyes
+Who does not know the benefits of Vaseline for dryness of the skin and lips? But few people will know that Vaseline also has astonishing effects on the eyes. In childhood our eyes were very bad. For this father used the Vaseline tip. He would put pure Vaseline, free of harmful effects, in our eyes, and the eyes would become well. My uncle is a doctor; this tip was told by him.

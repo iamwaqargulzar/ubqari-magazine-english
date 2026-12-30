@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {% include "_seo.html" %}
+  {% include "_head.html" %}
+</head>
+<body class="reader-mode">
+
+  <header class="reader-top">
+    <div class="reader-top-left">
+      <a class="util-btn" href="/editions/{{ issue.issue_id }}">Contents page</a>
+      <span class="meta hide-mobile">{{ issue.month_label }}, issue {{ issue.issue_number }}</span>
+    </div>
+
+    <a class="reader-brand" href="/" aria-label="Ubqari, home"><span lang="ur" dir="rtl">عبقری</span></a>
+
+    <div class="reader-top-right">
+      <button type="button" class="util-btn" id="reader-toc-btn">Go to article</button>
+      <button type="button" class="util-btn hide-mobile" id="reader-mode-btn">Single page</button>
+      <button type="button" class="util-btn" data-action="font-dec" title="Smaller text">A−</button>
+      <button type="button" class="util-btn" data-action="font-inc" title="Larger text">A+</button>
+      <button type="button" class="util-btn" id="theme-toggle" data-action="toggle-theme">Dark</button>
+      <span class="folio-num" id="reader-folio-indicator" aria-live="polite">01 / {{ issue.pdf_pages }}</span>
+    </div>
+  </header>
+
+  <main
+    class="reader-stage"
+    id="magazine-reader"
+    data-issue-id="{{ issue.issue_id }}"
+    data-initial-page="{{ initial_page }}"
+    data-issue-number="{{ issue.issue_number }}"
+    data-month-label="{{ issue.month_label }}"
+    data-hijri="{{ issue.hijri }}"
+    data-theme-en="{{ issue.theme_en }}"
+    data-theme-ur="{{ issue.theme_ur or '' }}"
+    data-volume="{{ issue.volume }}"
+    data-number="{{ issue.number }}"
+    data-cover-url="{{ issue.cover_url or '' }}"
+  >
+    <button type="button" class="spread-nav-btn prev" id="spread-prev" aria-label="Previous spread">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+
+    <div class="spread-book" id="spread-viewport">
+      <div class="mag-page verso" id="page-left"><p class="loading">Opening the magazine…</p></div>
+      <div class="mag-page recto" id="page-right"></div>
+    </div>
+
+    <button type="button" class="spread-nav-btn next" id="spread-next" aria-label="Next spread">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25">
+        <path d="M9 6l6 6-6 6" />
+      </svg>
+    </button>
+  </main>
+
+  <footer class="reader-bottom">
+    <div class="reader-foot-side">
+      <button type="button" class="util-btn" id="bar-prev">Previous</button>
+      <span class="meta hide-mobile">or use the arrow keys</span>
+    </div>
+
+    <div class="scrubber-wrap">
+      <span class="folio-num" id="scrubber-cur">00</span>
+      <input type="range" class="scrubber-range" id="reader-scrubber" min="1" max="{{ issue.pdf_pages }}" value="{{ initial_page }}" aria-label="Jump to magazine page" />
+      <span class="folio-num">{{ "%02d" | format(issue.pdf_pages - 1) }}</span>
+    </div>
+
+    <div class="reader-foot-side end">
+      <button type="button" class="util-btn hide-mobile" id="reader-fs-btn">Fullscreen</button>
+      <a class="util-btn hide-mobile" href="/search?issue={{ issue.issue_id }}">Search</a>
+      <button type="button" class="util-btn" id="bar-next">Next</button>
+    </div>
+  </footer>
+
+  <!-- Editorial Contents Slide-Over -->
+  <div class="toc-overlay" id="reader-toc-overlay">
+    <div class="toc-drawer" onclick="event.stopPropagation()">
+      <div class="toc-head">
+        <h2>Go to an article</h2>
+        <button type="button" class="util-btn" id="reader-toc-close">Close</button>
+      </div>
+      <input type="search" id="toc-filter-input" placeholder="Filter by title or page" aria-label="Filter articles" />
+      <ol class="toc-list" id="reader-toc-list"></ol>
+    </div>
+  </div>
+
+  {% include "_lightbox.html" %}
+
+  <script id="reader-highlights-json" type="application/json">{{ highlights | tojson }}</script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

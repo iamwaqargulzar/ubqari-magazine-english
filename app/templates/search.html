@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head lattice"><div class="wrap">
+  <h1>{% if results.need_label %}{{ results.need_label }}{% elif results.query %}{{ results.query }}{% else %}Search{% endif %}</h1>
+  <form action="/search" method="get" role="search">
+    <div class="search-box">
+      <input type="search" name="q" value="{{ results.query }}" placeholder="English, Roman Urdu or Arabic" aria-label="Search every issue" />
+      <button class="btn btn-red" type="submit">Search</button>
+    </div>
+    <div class="filters">
+      <select name="issue" onchange="this.form.submit()" aria-label="Edition">
+        <option value="">Every edition</option>
+        {% for iss in all_issues %}<option value="{{ iss.issue_id }}" {{ 'selected' if results.issue_id == iss.issue_id else '' }}>{{ iss.month_label }}</option>{% endfor %}
+      </select>
+      <select name="category" onchange="this.form.submit()" aria-label="Category">
+        <option value="">Every category</option>
+        {% for key, label in category_labels.items() %}<option value="{{ key }}" {{ 'selected' if results.category == key else '' }}>{{ label }}</option>{% endfor %}
+      </select>
+      <select name="need" onchange="this.form.submit()" aria-label="Need">
+        <option value="">Every need</option>
+        {% for n in needs %}<option value="{{ n.key }}" {{ 'selected' if results.need == n.key else '' }}>{{ n.label }} ({{ n.count }})</option>{% endfor %}
+      </select>
+      {% if site_url or results.query or results.issue_id or results.category or results.need %}<a class="util-btn" href="/search">Clear</a>{% endif %}
+    </div>
+  </form>
+</div></header>
+
+<section class="wrap block" id="search-results">
+  {% if site_url %}
+  <p>Loading the magazine…</p>
+  {% elif results['items'] %}
+  <p class="meta">{{ results.total }} article{{ '' if results.total == 1 else 's' }}{% if results.query %}. <a class="link" href="/ask?q={{ results.query | urlencode }}">Ask this as a question</a>{% endif %}</p>
+  {% with rows = results['items'], show_issue = True %}{% include "_rows.html" %}{% endwith %}
+
+  {% if total_pages > 1 %}
+  {% set qs = "/search?q=" ~ (results.query | urlencode) ~ "&issue=" ~ ((results.issue_id or '') | urlencode) ~ "&category=" ~ ((results.category or '') | urlencode) ~ "&need=" ~ ((results.need or '') | urlencode) ~ "&page=" %}
+  <nav class="pager" aria-label="Result pages">
+    {% if page > 1 %}<a class="btn btn-sm" href="{{ qs }}{{ page - 1 }}">Previous</a>{% else %}<span></span>{% endif %}
+    <span>Page {{ page }} of {{ total_pages }}</span>
+    {% if page < total_pages %}<a class="btn btn-sm" href="{{ qs }}{{ page + 1 }}">Next</a>{% else %}<span></span>{% endif %}
+  </nav>
+  {% endif %}
+  {% else %}
+  <h2>Nothing matched that</h2>
+  <p>Try a simpler word, such as “cough” in place of “chronic cough remedy”, or clear the filters.</p>
+  <div class="actions">
+    <a class="btn btn-red btn-sm" href="/ask?q={{ results.query | urlencode }}">Ask it as a question</a>
+    <a class="btn btn-sm" href="/search">Show everything</a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

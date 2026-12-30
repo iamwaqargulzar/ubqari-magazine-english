@@ -1,0 +1,32 @@
+{# One Arabic text: label, script, transliteration, meaning. #}
+<div class="arabic" data-type="{{ ab.type }}">
+  <div class="arabic-bar">
+    <span class="tag">{{ ab.type_label or arabic_type_labels.get(ab.type, ab.type | replace('_', ' ') | title) }}</span>
+    {% if ab.reference %}<span class="arabic-ref">{{ ab.reference }}</span>{% endif %}
+    <span class="arabic-tools">
+      <button type="button" class="util-btn" data-action="copy-text" data-copy="{{ ab.arabic_corrected or ab.arabic }}">Copy Arabic</button>
+      {% if ab.transliteration %}<button type="button" class="util-btn" data-action="copy-text" data-copy="{{ ab.transliteration }}">Copy transliteration</button>{% endif %}
+    </span>
+  </div>
+  {% if ab.corrections %}
+  {% set ns = namespace(printed=ab.arabic | e, fixed=ab.arabic_corrected | e) %}
+  {% for c in ab.corrections %}
+  {% set ns.printed = ns.printed | replace(c.printed, '<mark>' | safe ~ c.printed ~ '</mark>' | safe) %}
+  {% set ns.fixed = ns.fixed | replace(c.correct, '<mark>' | safe ~ c.correct ~ '</mark>' | safe) %}
+  {% endfor %}
+  <p class="version">Corrected, recite this one</p>
+  <div class="arabic-script" lang="ar" dir="rtl">{{ ns.fixed }}</div>
+  <p class="version">As the magazine printed it</p>
+  <div class="arabic-script printed" lang="ar" dir="rtl">{{ ns.printed }}</div>
+  <p class="meta">Checked against: {{ ab.correction_source }}</p>
+  {% else %}
+  <div class="arabic-script" lang="ar" dir="rtl">{{ ab.arabic }}</div>
+  {% endif %}
+  {% if ab.transliteration %}<div class="arabic-translit">{{ ab.transliteration }}</div>{% endif %}
+  {% if ab.translation_en %}<div class="arabic-meaning">{{ ab.translation_en }}</div>{% endif %}
+  {% if ab.sources %}
+  <p class="meta">In
+    {% for src in ab.sources %}<a class="link" href="{{ src.url }}">{{ src.title_en }}</a> ({{ src.month_label }}, page {{ src.mag_pages }}){% if not loop.last %}; {% endif %}{% endfor %}
+  </p>
+  {% endif %}
+</div>
