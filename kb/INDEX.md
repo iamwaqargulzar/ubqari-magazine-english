@@ -1,6 +1,6 @@
 # Ubqari Magazine Knowledge Base — Master Index
 
-**Editions Loaded:** 11 | **Total Articles:** 2018 | **Unique Arabic Texts:** 911
+**Editions Loaded:** 12 | **Total Articles:** 2197 | **Unique Arabic Texts:** 970
 
 ## Editions
 
@@ -15,20 +15,21 @@
 - **August 2025 (Issue #231)** — *11 and 12 Rabi-ul-Awwal at Tasbeeh Khana Lahore* (172 articles, 84 unique Arabic texts)
 - **July 2025 (Issue #230)** — *9 and 10 Muharram at Tasbeeh Khana Lahore* (172 articles, 81 unique Arabic texts)
 - **June 2025 (Issue #229)** — *9 and 10 Muharram at Tasbeeh Khana Lahore* (174 articles, 87 unique Arabic texts)
+- **May 2025 (Issue #228)** — *The Dam (Blowing) of Ism-e-Azam, 11 May 2025, Tasbeeh Khana Lahore* (179 articles, 91 unique Arabic texts)
 
 ## Category Breakdown
 
 | Category | Count |
 |---|---|
-| Wazaif, Duas & Spiritual Practices (`wazifa`) | 489 |
-| Herbal & Unani Remedies (Totkay) (`herbal_remedy`) | 436 |
-| Reader Testimonials (`reader_testimonial`) | 340 |
-| Spiritual Accounts & Jinn Chronicles (`spiritual_account`) | 238 |
-| Islamic Guidance & Teachings (`guidance`) | 235 |
-| Schedules & Reference (`misc`) | 91 |
-| Dreams & Reader Q&A (`qa_dreams`) | 87 |
-| Charity & Community Notices (`charity_notice`) | 48 |
-| Editorial (Haal-e-Dil) (`editorial`) | 25 |
-| Front Cover & Highlights (`cover`) | 11 |
-| Table of Contents (`toc`) | 11 |
-| Livestock & Veterinary Remedies (`veterinary_remedy`) | 7 |
+| Wazaif, Duas & Spiritual Practices (`wazifa`) | 526 |
+| Herbal & Unani Remedies (Totkay) (`herbal_remedy`) | 483 |
+| Reader Testimonials (`reader_testimonial`) | 373 |
+| Islamic Guidance & Teachings (`guidance`) | 256 |
+| Spiritual Accounts & Jinn Chronicles (`spiritual_account`) | 252 |
+| Schedules & Reference (`misc`) | 103 |
+| Dreams & Reader Q&A (`qa_dreams`) | 94 |
+| Charity & Community Notices (`charity_notice`) | 51 |
+| Editorial (Haal-e-Dil) (`editorial`) | 27 |
+| Front Cover & Highlights (`cover`) | 12 |
+| Table of Contents (`toc`) | 12 |
+| Livestock & Veterinary Remedies (`veterinary_remedy`) | 8 |

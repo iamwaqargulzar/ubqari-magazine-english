@@ -11,8 +11,8 @@
 |---|---|
 | Repository | Done. One public repository, only `main`, clean history |
 | Publishing | Works. A push to `main` runs the tests, builds and deploys (`.github/workflows/publish.yml`) |
-| Editions | Published: June to December 2025 and January, March, April, May 2026. December is approved by the owner; everything else waits for the owner's review |
-| Still to translate | May, April, March, February, January 2025 (PDFs are in `raw/`). See which `raw/notes-<YYYY-MM>/NN.txt` files already exist: finished batches are kept there, and a month without `issues/<YYYY-MM>/issue.json` is not built. February and June to December 2026 were not found on ubqari.org |
+| Editions | Published: May to December 2025 and January, March, April, May 2026. December is approved by the owner; everything else waits for the owner's review |
+| Still to translate | April, March, February, January 2025 (PDFs are in `raw/`). See which `raw/notes-<YYYY-MM>/NN.txt` files already exist: finished batches are kept there, and a month without `issues/<YYYY-MM>/issue.json` is not built. February and June to December 2026 were not found on ubqari.org |
 | Web address | Done. DNS is live, GitHub has the certificate and HTTPS is enforced (2026-12-30) |
 | Search visibility | On-page work is done (see section F). Search Console is not set up yet: the owner has to add and verify the site |
 

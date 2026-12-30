@@ -82,7 +82,7 @@ def test_chat_gemini_and_openai_grounding_attaches_verbatim_arabic_from_sqlite(s
     gemini_settings = replace(settings_no_key, ai_provider="gemini", gemini_api_key="test-gem-key")
     gemini_client = httpx.AsyncClient(transport=httpx.MockTransport(gemini_handler))
     svc_gem = ChatService(store, gemini_settings, http_client=gemini_client)
-    res_gem = asyncio.run(svc_gem.ask("wazifa or naqsh for itching skin rash"))
+    res_gem = asyncio.run(svc_gem.ask("wazifa or naqsh for itching skin rash", issue_id="2025-11"))
     assert res_gem["ai_enabled"] is True
     assert res_gem["provider"] == "gemini"
     assert 'href="/editions/2025-11/051-' in res_gem["answer_html"]
@@ -107,7 +107,7 @@ def test_chat_gemini_and_openai_grounding_attaches_verbatim_arabic_from_sqlite(s
     openai_settings = replace(settings_no_key, ai_provider="openai", openai_api_key="test-oa-key")
     openai_client = httpx.AsyncClient(transport=httpx.MockTransport(openai_handler))
     svc_oa = ChatService(store, openai_settings, http_client=openai_client)
-    res_oa = asyncio.run(svc_oa.ask("naqsh for itching"))
+    res_oa = asyncio.run(svc_oa.ask("naqsh for itching", issue_id="2025-11"))
     assert res_oa["ai_enabled"] is True
     assert res_oa["provider"] == "openai"
     assert 'href="/editions/2025-11/051-' in res_oa["answer_html"]

@@ -1,8 +1,8 @@
 # Arabic Compendium — Ubqari Magazine Knowledge Base
 
-Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved verbatim with diacritics: **911**.
+Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved verbatim with diacritics: **970**.
 
-## Quran Verse (280)
+## Quran Verse (306)
 
 ### 1. (Surah Ar-Rahman 55:76-77)
 
@@ -266,7 +266,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *‘Abqariyyin ḥisān. Fa-bi-ayyi ālā’i Rabbikumā tukadhdhibān*
 - **Meaning:** ...beautiful fine carpets. Then which of the favours of your Lord will you both deny?
-- **Appears in:** [Imprint and Table of Contents, April 2026](articles/2026-04/003-imprint-and-table-of-contents-april-2026.md) (April 2026 (Issue #239), Mag p. 2); [Imprint and Table of Contents, March 2026](articles/2026-03/003-imprint-and-table-of-contents-march-2026.md) (March 2026 (Issue #238), Mag p. 2); [Imprint and Table of Contents, January 2026](articles/2026-01/003-imprint-and-table-of-contents-january-2026.md) (January 2026 (Issue #236), Mag p. 2); [Imprint and Table of Contents, September 2025](articles/2025-09/003-imprint-and-table-of-contents-september-2025.md) (September 2025 (Issue #232), Mag p. 2); [Imprint and Table of Contents, August 2025](articles/2025-08/003-imprint-and-table-of-contents-august-2025.md) (August 2025 (Issue #231), Mag p. 2); [Imprint and Table of Contents, July 2025](articles/2025-07/003-imprint-and-table-of-contents-july-2025.md) (July 2025 (Issue #230), Mag p. 2); [Imprint and Table of Contents, June 2025](articles/2025-06/003-imprint-and-table-of-contents-june-2025.md) (June 2025 (Issue #229), Mag p. 2)
+- **Appears in:** [Imprint and Table of Contents, April 2026](articles/2026-04/003-imprint-and-table-of-contents-april-2026.md) (April 2026 (Issue #239), Mag p. 2); [Imprint and Table of Contents, March 2026](articles/2026-03/003-imprint-and-table-of-contents-march-2026.md) (March 2026 (Issue #238), Mag p. 2); [Imprint and Table of Contents, January 2026](articles/2026-01/003-imprint-and-table-of-contents-january-2026.md) (January 2026 (Issue #236), Mag p. 2); [Imprint and Table of Contents, September 2025](articles/2025-09/003-imprint-and-table-of-contents-september-2025.md) (September 2025 (Issue #232), Mag p. 2); [Imprint and Table of Contents, August 2025](articles/2025-08/003-imprint-and-table-of-contents-august-2025.md) (August 2025 (Issue #231), Mag p. 2); [Imprint and Table of Contents, July 2025](articles/2025-07/003-imprint-and-table-of-contents-july-2025.md) (July 2025 (Issue #230), Mag p. 2); [Imprint and Table of Contents, June 2025](articles/2025-06/003-imprint-and-table-of-contents-june-2025.md) (June 2025 (Issue #229), Mag p. 2); [Imprint and Table of Contents, May 2025](articles/2025-05/003-imprint-and-table-of-contents-may-2025.md) (May 2025 (Issue #228), Mag p. 2)
 
 ### 34. (Surah Al-Anbiya 21:69, read on water for angry children)
 
@@ -290,7 +290,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Salāmun qawlam mir rabbir raḥīm*
 - **Meaning:** Peace: a word from a Merciful Lord.
-- **Appears in:** [The Tested Spiritual Wazaif of Hazrat Ahmad bin al-Hawari (Rahmatullah Alaih)](articles/2026-04/028-the-tested-spiritual-wazaif-of-hazrat-ahmad-bin-al-hawari-rahmat.md) (April 2026 (Issue #239), Mag p. 11); [My Late Grandfather's Tried Dam! A Certain Treatment of Skin Diseases](articles/2026-01/066-my-late-grandfather-s-tried-dam-a-certain-treatment-of-skin-dise.md) (January 2026 (Issue #236), Mag p. 26); [Draw a Few Lines and Every Kind of Pain and Illness Ends!](articles/2025-09/061-draw-a-few-lines-and-every-kind-of-pain-and-illness-ends.md) (September 2025 (Issue #232), Mag p. 26); [For the Protection of Pregnancy and the Birth of a Son](articles/2025-09/085-for-the-protection-of-pregnancy-and-the-birth-of-a-son.md) (September 2025 (Issue #232), Mag p. 36)
+- **Appears in:** [The Tested Spiritual Wazaif of Hazrat Ahmad bin al-Hawari (Rahmatullah Alaih)](articles/2026-04/028-the-tested-spiritual-wazaif-of-hazrat-ahmad-bin-al-hawari-rahmat.md) (April 2026 (Issue #239), Mag p. 11); [My Late Grandfather's Tried Dam! A Certain Treatment of Skin Diseases](articles/2026-01/066-my-late-grandfather-s-tried-dam-a-certain-treatment-of-skin-dise.md) (January 2026 (Issue #236), Mag p. 26); [Draw a Few Lines and Every Kind of Pain and Illness Ends!](articles/2025-09/061-draw-a-few-lines-and-every-kind-of-pain-and-illness-ends.md) (September 2025 (Issue #232), Mag p. 26); [For the Protection of Pregnancy and the Birth of a Son](articles/2025-09/085-for-the-protection-of-pregnancy-and-the-birth-of-a-son.md) (September 2025 (Issue #232), Mag p. 36); [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
 
 ### 37. (Surah Al-Waqiah 56:5-6, for blocked urine)
 
@@ -479,7 +479,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Rabbi zidnī ‘ilmā*
 - **Meaning:** My Lord, increase me in knowledge
-- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-04/159-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (April 2026 (Issue #239), Mag p. 55)
+- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-04/159-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (April 2026 (Issue #239), Mag p. 55); [Easy Medical Tips and Recipes! The Need of Every Home and Every Person](articles/2025-05/120-easy-medical-tips-and-recipes-the-need-of-every-home-and-every-p.md) (May 2025 (Issue #228), Mag p. 45)
 
 ### 60. (The words occur in Surah Al-Baqarah 2:20 and other verses)
 
@@ -543,7 +543,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Allāhu laṭīfum bi-‘ibādihī yarzuqu may yashā’u wa Huwal-Qawiyyul-‘Azīz*
 - **Meaning:** Allah is gentle with His servants; He provides for whom He wills, and He is the Strong, the Mighty.
-- **Appears in:** [Tell the Solution to the Failure of My Sons](articles/2026-03/035-tell-the-solution-to-the-failure-of-my-sons.md) (March 2026 (Issue #238), Mag p. 13)
+- **Appears in:** [Tell the Solution to the Failure of My Sons](articles/2026-03/035-tell-the-solution-to-the-failure-of-my-sons.md) (March 2026 (Issue #238), Mag p. 13); [Come, Let Us Make You an Amil Kamil (Part 10): The Practice of the Divine Name Al-Lateef](articles/2025-05/107-come-let-us-make-you-an-amil-kamil-part-10-the-practice-of-the-d.md) (May 2025 (Issue #228), Mag p. 38)
 
 ### 68. (Ending of Surah Al-Baqarah 2:137, read all day)
 
@@ -916,7 +916,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Am abramū amran fa-innā mubrimūn*
 - **Meaning:** Or have they settled on a plan? We too are settling
-- **Appears in:** [My Late Grandfather's Tried Dam! A Certain Treatment of Skin Diseases](articles/2026-01/066-my-late-grandfather-s-tried-dam-a-certain-treatment-of-skin-dise.md) (January 2026 (Issue #236), Mag p. 26); [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11)
+- **Appears in:** [My Late Grandfather's Tried Dam! A Certain Treatment of Skin Diseases](articles/2026-01/066-my-late-grandfather-s-tried-dam-a-certain-treatment-of-skin-dise.md) (January 2026 (Issue #236), Mag p. 26); [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11); [An Elixir Practice for Removing Weakness of Sight](articles/2025-05/173-an-elixir-practice-for-removing-weakness-of-sight.md) (May 2025 (Issue #228), Mag p. 64)
 
 ### 114. (Surah Al-Anbiya 21:69, part of the same dam)
 
@@ -1772,7 +1772,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Rabbi innī limā anzalta ilayya min khayrin faqīr*
 - **Meaning:** My Lord, I am in need of whatever good You send down to me
-- **Appears in:** [The Tenant Has Seized the House](articles/2025-09/032-the-tenant-has-seized-the-house.md) (September 2025 (Issue #232), Mag p. 13)
+- **Appears in:** [The Tenant Has Seized the House](articles/2025-09/032-the-tenant-has-seized-the-house.md) (September 2025 (Issue #232), Mag p. 13); [A Practice for a Match](articles/2025-05/083-a-practice-for-a-match.md) (May 2025 (Issue #228), Mag p. 27)
 
 ### 221. (Surah Al-Hadid 57:3, in abundance, or at least 313 times daily with Durood Sharif 11 times before and after)
 
@@ -1868,7 +1868,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Inna shāni’aka huwal-abtar*
 - **Meaning:** Truly, the one who hates you is the one cut off
-- **Appears in:** [September 2025! The Month for Brightening Good Fortune and Destiny, and Freedom from Afflictions, Calamities and Ill Omens](articles/2025-09/127-september-2025-the-month-for-brightening-good-fortune-and-destin.md) (September 2025 (Issue #232), Mag p. 57)
+- **Appears in:** [September 2025! The Month for Brightening Good Fortune and Destiny, and Freedom from Afflictions, Calamities and Ill Omens](articles/2025-09/127-september-2025-the-month-for-brightening-good-fortune-and-destin.md) (September 2025 (Issue #232), Mag p. 57); [Treatment of a Wound of the Eye, Unseen Guidance and Ending Someone's Anger](articles/2025-05/103-treatment-of-a-wound-of-the-eye-unseen-guidance-and-ending-someo.md) (May 2025 (Issue #228), Mag p. 35)
 
 ### 233. (Quran 55:46)
 
@@ -1892,7 +1892,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Iyyāka na‘budu wa iyyāka nasta‘īn*
 - **Meaning:** You alone we worship and You alone we ask for help
-- **Appears in:** [Historic Secrets and Difficulty-Solving Practices of the Month of Safar!](articles/2025-08/023-historic-secrets-and-difficulty-solving-practices-of-the-month-o.md) (August 2025 (Issue #231), Mag p. 10)
+- **Appears in:** [Historic Secrets and Difficulty-Solving Practices of the Month of Safar!](articles/2025-08/023-historic-secrets-and-difficulty-solving-practices-of-the-month-o.md) (August 2025 (Issue #231), Mag p. 10); [You Will Never Be Disappointed or Fail! Just Read This (Istikhara! Guidance from the Lord)](articles/2025-05/098-you-will-never-be-disappointed-or-fail-just-read-this-istikhara.md) (May 2025 (Issue #228), Mag p. 33); [An Atheist Daughter and a Disobedient Son on the Straight Path! Thank You, Ubqari](articles/2025-05/114-an-atheist-daughter-and-a-disobedient-son-on-the-straight-path-t.md) (May 2025 (Issue #228), Mag p. 42)
 
 ### 236. (Part of Quran 2:233; seven times over salt, for mother's milk)
 
@@ -1932,7 +1932,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Wa wajadaka ḍāllan fahadā*
 - **Meaning:** And He found you seeking the way, and guided
-- **Appears in:** [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11)
+- **Appears in:** [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11); [To Get Back a Lost Thing](articles/2025-05/069-to-get-back-a-lost-thing.md) (May 2025 (Issue #228), Mag p. 23)
 
 ### 241. (Quran 2:285-286; three times before sleeping, right hand on the forehead)
 
@@ -2145,7 +2145,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Wallāhul-musta‘ānu ‘alā mā taṣifūn*
 - **Meaning:** And Allah is the One whose help is sought against what you describe
-- **Appears in:** [If You Want to Be Saved from Want All Your Life, Begin This Practice](articles/2025-07/166-if-you-want-to-be-saved-from-want-all-your-life-begin-this-pract.md) (July 2025 (Issue #230), Mag p. 65)
+- **Appears in:** [If You Want to Be Saved from Want All Your Life, Begin This Practice](articles/2025-07/166-if-you-want-to-be-saved-from-want-all-your-life-begin-this-pract.md) (July 2025 (Issue #230), Mag p. 65); [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
 
 ### 267. (Quran 86:15-17, the last three verses of Surah At-Tariq)
 
@@ -2225,7 +2225,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Laqad jā’akum rasūlum min anfusikum ‘azīzun ‘alayhi mā ‘anittum ḥarīṣun ‘alaykum bil-mu’minīna ra’ūfur raḥīm. Fa-in tawallaw fa-qul ḥasbiyallāhu lā ilāha illā Huwa ‘alayhi tawakkaltu wa Huwa rabbul-‘arshil-‘aẓīm*
 - **Meaning:** There has come to you a Messenger from among yourselves. Your suffering weighs on him; he is anxious for you, and to the believers he is kind and merciful. But if they turn away, say: Allah is enough for me. There is no god but He; in Him I trust, and He is the Lord of the mighty Throne
-- **Appears in:** [Try This Recipe on an Empty Stomach and Have Sons Only!](articles/2025-06/085-try-this-recipe-on-an-empty-stomach-and-have-sons-only.md) (June 2025 (Issue #229), Mag p. 32)
+- **Appears in:** [Try This Recipe on an Empty Stomach and Have Sons Only!](articles/2025-06/085-try-this-recipe-on-an-empty-stomach-and-have-sons-only.md) (June 2025 (Issue #229), Mag p. 32); [Whether Dengue Fever or a Complicated Disease! Solved in Moments](articles/2025-05/060-whether-dengue-fever-or-a-complicated-disease-solved-in-moments.md) (May 2025 (Issue #228), Mag p. 21)
 
 ### 277. (Quran 57:3, read when a whisper is felt in the heart)
 
@@ -2259,7 +2259,220 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Meaning:** And He joined their hearts. If you had spent all that is in the earth you could not have joined their hearts, but Allah joined them. Surely He is Mighty, Wise
 - **Appears in:** [Grudges and Hatreds Ended! Those Estranged 11 Years Ago Were Reconciled](articles/2025-06/163-grudges-and-hatreds-ended-those-estranged-11-years-ago-were-reco.md) (June 2025 (Issue #229), Mag p. 63)
 
-## Dua (139)
+### 281. (From Quran 9:129, seven times morning and evening)
+
+> حَسْبِیَ اللّٰهُ لَاۤ اِلٰهَ اِلَّا هُوَ ؕ عَلَیْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِیْمِ
+
+- **Transliteration:** *Ḥasbiyallāhu lā ilāha illā Huwa ‘alayhi tawakkaltu wa Huwa Rabbul-‘Arshil-‘Aẓīm*
+- **Meaning:** Allah is enough for me. There is no god but He; in Him I trust, and He is the Lord of the mighty Throne
+- **Appears in:** [Unseen Help in Every Work](articles/2025-05/005-unseen-help-in-every-work.md) (May 2025 (Issue #228), Mag p. 3); [End the Decline of Blessings: Read 7 Times](articles/2025-05/031-end-the-decline-of-blessings-read-7-times.md) (May 2025 (Issue #228), Mag p. 12)
+
+### 282. (Quran 36:83, eleven times)
+
+> فَسُبْحٰنَ الَّذِیْ بِیَدِهٖ مَلَكُوْتُ كُلِّ شَیْءٍ وَّ اِلَیْهِ تُرْجَعُوْنَ
+
+- **Transliteration:** *Fa-subḥānalladhī bi-yadihī malakūtu kulli shay’in wa ilayhi turja‘ūn*
+- **Meaning:** So glory be to Him in whose hand is the dominion of all things, and to Him you will be returned
+- **Appears in:** [For Honour to Be Restored](articles/2025-05/017-for-honour-to-be-restored.md) (May 2025 (Issue #228), Mag p. 7)
+
+### 283. (Quran 31:16, written on paper on the night of Friday and kept in the pillow)
+
+> یٰبُنَیَّ اِنَّهَاۤ اِنْ تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُنْ فِیْ صَخْرَةٍ اَوْ فِی السَّمٰوٰتِ اَوْ فِی الْاَرْضِ یَاْتِ بِهَا اللّٰهُ ؕ اِنَّ اللّٰهَ لَطِیْفٌ خَبِیْرٌ
+
+- **Transliteration:** *Yā bunayya innahā in taku mithqāla ḥabbatin min khardalin fa-takun fī ṣakhratin aw fis-samāwāti aw fil-arḍi ya’ti bihallāh, innallāha Laṭīfun Khabīr*
+- **Meaning:** O my son, even if it is the weight of a mustard seed, and it is in a rock, or in the heavens, or in the earth, Allah will bring it out. Truly Allah is Subtle, All-Aware
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 284. (From Quran 3:5, read while putting the paper in the pillow)
+
+> اِنَّ اللّٰهَ لَا یَخْفٰی عَلَیْهِ شَیْءٌ فِی الْاَرْضِ وَلَا فِی السَّمَآءِ
+
+- **Transliteration:** *Innallāha lā yakhfā ‘alayhi shay’un fil-arḍi wa lā fis-samā’*
+- **Meaning:** Truly nothing is hidden from Allah, in the earth or in the heaven
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 285. (Quran 17:111, for a son: 5, 7 or 11 times after every obligatory prayer)
+
+> وَقُلِ الْحَمْدُ لِلّٰهِ الَّذِیْ لَمْ یَتَّخِذْ وَلَدًا وَّلَمْ یَكُنْ لَّهٗ شَرِیْكٌ فِی الْمُلْكِ وَلَمْ یَكُنْ لَّهٗ وَلِیٌّ مِّنَ الذُّلِّ وَكَبِّرْهُ تَكْبِیْرًا
+
+- **Transliteration:** *Wa qulil-ḥamdu lillāhil-ladhī lam yattakhidh waladan wa lam yakun lahū sharīkun fil-mulki wa lam yakun lahū waliyyun minadh-dhulli wa kabbirhu takbīrā*
+- **Meaning:** And say: All praise is for Allah, who has taken no son, who has no partner in the kingdom, and who needs no protector out of weakness; and proclaim His greatness fully
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 286. (From Quran 16:127 and 103:3, written with the finger on the child's bread)
+
+> وَاصْبِرْ وَمَا صَبْرُكَ اِلَّا بِاللّٰهِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ
+
+- **Transliteration:** *Waṣbir wa mā ṣabruka illā billāh, wa tawāṣaw bil-ḥaqqi wa tawāṣaw biṣ-ṣabr*
+- **Meaning:** Be patient, and your patience is only with Allah's help; and they urged one another to truth and urged one another to patience
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 287. (From Quran 2:70, 3 times before going to buy goods)
+
+> اِنَّ الْبَقَرَ تَشٰبَهَ عَلَیْنَا ؕ وَاِنَّاۤ اِنْ شَآءَ اللّٰهُ لَمُهْتَدُوْنَ
+
+- **Transliteration:** *Innal-baqara tashābaha ‘alaynā, wa innā in shā’ Allāhu la-muhtadūn*
+- **Meaning:** Truly the cows look alike to us, and if Allah wills we shall surely be guided
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 288. (Quran 33:56, seven times at bedtime)
+
+> اِنَّ اللّٰهَ وَمَلٰٓىِٕكَتَهٗ یُصَلُّوْنَ عَلَی النَّبِیِّ ؕ یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا صَلُّوْا عَلَیْهِ وَسَلِّمُوْا تَسْلِیْمًا
+
+- **Transliteration:** *Innallāha wa malā’ikatahū yuṣallūna ‘alan-Nabiyy, yā ayyuhal-ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā*
+- **Meaning:** Truly Allah and His angels send blessings on the Prophet. O you who believe, send blessings on him and greet him with peace
+- **Appears in:** [Save Me from a Forbidden Death: Depression](articles/2025-05/034-save-me-from-a-forbidden-death-depression.md) (May 2025 (Issue #228), Mag p. 13)
+
+### 289. (From Quran 27:30-31, 70 times daily)
+
+> بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ ۙ اَلَّا تَعْلُوْا عَلَیَّ وَاْتُوْنِیْ مُسْلِمِیْنَ
+
+- **Transliteration:** *Bismillāhir-Raḥmānir-Raḥīm, allā ta‘lū ‘alayya wa’tūnī muslimīn*
+- **Meaning:** In the name of Allah, the Most Gracious, the Most Merciful. Do not be arrogant towards me, but come to me in submission
+- **Appears in:** [The Husband's Abuse of the In-Laws](articles/2025-05/035-the-husband-s-abuse-of-the-in-laws.md) (May 2025 (Issue #228), Mag p. 13)
+
+### 290. (From Quran 42:19, in thousands daily)
+
+> وَهُوَ الْقَوِیُّ الْعَزِیْزُ
+
+- **Transliteration:** *Wa Huwal-Qawiyyul-‘Azīz*
+- **Meaning:** And He is the Strong, the Mighty
+- **Appears in:** [Free My Brother from the Addiction of Drugs](articles/2025-05/036-free-my-brother-from-the-addiction-of-drugs.md) (May 2025 (Issue #228), Mag p. 13)
+
+### 291. (Quran 54:45, 313 times after Asr and openly all day)
+
+> سَیُهْزَمُ الْجَمْعُ وَ یُوَلُّوْنَ الدُّبُرَ
+
+- **Transliteration:** *Sayuhzamul-jam‘u wa yuwallūnad-dubur*
+- **Meaning:** The host will be defeated, and they will turn their backs
+- **Appears in:** [For Protection from Enemies and Oppressors](articles/2025-05/057-for-protection-from-enemies-and-oppressors.md) (May 2025 (Issue #228), Mag p. 19)
+
+### 292. (Quran 55:27, 3 times on Friday)
+
+> وَّ یَبْقٰی وَجْهُ رَبِّكَ ذُو الْجَلٰلِ وَ الْاِكْرَامِ
+
+- **Transliteration:** *Wa yabqā wajhu Rabbika Dhul-jalāli wal-ikrām*
+- **Meaning:** And the Face of your Lord will remain, full of majesty and honour
+- **Appears in:** [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
+
+### 293. (Quran 73:20 (part), 33 times after Fajr)
+
+> وَ اللّٰهُ یُقَدِّرُ الَّیْلَ وَ النَّهَارَ
+
+- **Transliteration:** *Wallāhu yuqaddirul-layla wan-nahār*
+- **Meaning:** And Allah measures the night and the day
+- **Appears in:** [For All Needs to Be Fulfilled](articles/2025-05/094-for-all-needs-to-be-fulfilled.md) (May 2025 (Issue #228), Mag p. 31)
+
+### 294. (Quran 26:79, 21 times, blown on water to drink)
+
+> وَالَّذِیْ هُوَ یُطْعِمُنِیْ وَیَسْقِیْنِ
+
+- **Transliteration:** *Wal-ladhī Huwa yuṭ‘imunī wa yasqīn*
+- **Meaning:** And He it is who feeds me and gives me drink
+- **Appears in:** [For Lack of Hunger](articles/2025-05/101-for-lack-of-hunger.md) (May 2025 (Issue #228), Mag p. 35)
+
+### 295. (End of Quran 4:84, one tasbeeh (100 times) daily with firm picturing)
+
+> وَاللّٰهُ اَشَدُّ بَاْسًا وَّاَشَدُّ تَنْكِیْلًا
+
+- **Transliteration:** *Wallāhu ashaddu ba’san wa ashaddu tankīlā*
+- **Meaning:** And Allah is stronger in might and stronger in punishment
+- **Appears in:** [Oh, What Happened? The Quarrelsome, Cruel Husband Held My Feet for Forgiveness](articles/2025-05/106-oh-what-happened-the-quarrelsome-cruel-husband-held-my-feet-for.md) (May 2025 (Issue #228), Mag p. 37)
+
+### 296. (Part of Quran 18:18, seven times in bed)
+
+> وَتَحْسَبُهُمْ اَیْقَاظًا وَّهُمْ رُقُوْدٌ
+
+- **Transliteration:** *Wa taḥsabuhum ayqāẓaw wa hum ruqūd*
+- **Meaning:** And you would think them awake, though they were asleep
+- **Appears in:** [If Sleep Does Not Come](articles/2025-05/108-if-sleep-does-not-come.md) (May 2025 (Issue #228), Mag p. 39)
+
+### 297. (Quran 79:19, 101 times daily, blown on water to drink)
+
+> وَاَهْدِیَكَ اِلٰی رَبِّكَ فَتَخْشٰی
+
+- **Transliteration:** *Wa ahdiyaka ilā Rabbika fatakhshā*
+- **Meaning:** And that I may guide you to your Lord, so that you fear Him
+- **Appears in:** [For a Heedless Person Who Has Strayed From the Straight Path](articles/2025-05/115-for-a-heedless-person-who-has-strayed-from-the-straight-path.md) (May 2025 (Issue #228), Mag p. 43)
+
+### 298. (Virgo: Quran 37:120, 33 times, then blow on yourself)
+
+> سَلٰمٌ عَلٰی مُوْسٰی وَهٰرُوْنَ
+
+- **Transliteration:** *Salāmun ‘alā Mūsā wa Hārūn*
+- **Meaning:** Peace be upon Moses and Aaron
+- **Appears in:** [The Sadqa of the Month of May](articles/2025-05/116-the-sadqa-of-the-month-of-may.md) (May 2025 (Issue #228), Mag p. 43)
+
+### 299. (One word of Quran 8:33, written with the finger on the painful place, without vowel signs)
+
+> لِیُعَذِّبَهُمْ
+
+- **Transliteration:** *Li-yu‘adhdhibahum*
+- **Meaning:** (Allah would not) punish them
+- **Appears in:** [Easy Medical Tips and Recipes! The Need of Every Home and Every Person](articles/2025-05/120-easy-medical-tips-and-recipes-the-need-of-every-home-and-every-p.md) (May 2025 (Issue #228), Mag p. 45)
+
+### 300. (One word of Quran 4:77, read at once when the nafs pulls towards sin, or in plenty daily)
+
+> كُفُّوْ
+
+**Corrected:** كُفُّوْۤا
+
+- **Misprints (printed → correct):** كُفُّوْ → كُفُّوْۤا
+- **Checked against:** Surah An-Nisa 4:77
+
+- **Transliteration:** *Kuffū*
+- **Meaning:** Hold back
+- **Appears in:** [Freedom From Sins and Bad Habits! Just Read One Word](articles/2025-05/121-freedom-from-sins-and-bad-habits-just-read-one-word.md) (May 2025 (Issue #228), Mag p. 45)
+
+### 301. (Quran 20:131, worn round the neck and read 31 or 131 times daily)
+
+> وَلَا تَمُدَّنَّ عَیْنَیْكَ اِلٰی مَا مَتَّعْنَا بِهٖۤ اَزْوَاجًا مِّنْهُمْ زَهْرَةَ الْحَیٰوةِ الدُّنْیَا لِنَفْتِنَهُمْ فِیْهِ ؕ وَرِزْقُ رَبِّكَ خَیْرٌ وَّاَبْقٰی
+
+- **Transliteration:** *Wa lā tamuddanna ‘aynayka ilā mā matta‘nā bihī azwājam minhum zahratal-ḥayātid-dunyā li-naftinahum fīh, wa rizqu Rabbika khayruw wa abqā*
+- **Meaning:** Do not strain your eyes towards what We have given some groups of them to enjoy, the splendour of the life of this world, to test them in it. The provision of your Lord is better and more lasting
+- **Appears in:** [The Father's Ego Has Not Let the Children's Homes Be Settled until Today](articles/2025-05/126-the-father-s-ego-has-not-let-the-children-s-homes-be-settled-unt.md) (May 2025 (Issue #228), Mag p. 48)
+
+### 302. (Quran 17:82, after the words against magic, three times morning and evening)
+
+> وَنُنَزِّلُ مِنَ الْقُرْاٰنِ مَا هُوَ شِفَآءٌ وَّرَحْمَةٌ لِّلْمُؤْمِنِیْنَ ۙ وَلَا یَزِیْدُ الظّٰلِمِیْنَ اِلَّا خَسَارًا
+
+- **Transliteration:** *Wa nunazzilu minal-Qur’āni mā huwa shifā’uw wa raḥmatul lil-mu’minīn, wa lā yazīduẓ-ẓālimīna illā khasārā*
+- **Meaning:** We send down in the Quran that which is a healing and a mercy for the believers, and it increases the wrongdoers in nothing but loss
+- **Appears in:** [Such Experiences of Medical and Spiritual Recipes as Will Ease Your Sorrowful Life](articles/2025-05/132-such-experiences-of-medical-and-spiritual-recipes-as-will-ease-y.md) (May 2025 (Issue #228), Mag p. 51)
+
+### 303. (Quran 6:115, read in plenty for protection from an oppressor)
+
+> وَتَمَّتْ كَلِمَتُ رَبِّكَ صِدْقًا وَّعَدْلًا ؕ لَا مُبَدِّلَ لِكَلِمٰتِهٖ ۚ وَهُوَ السَّمِیْعُ الْعَلِیْمُ
+
+- **Transliteration:** *Wa tammat kalimatu Rabbika ṣidqaw wa ‘adlā, lā mubaddila li-kalimātih, wa Huwas-Samī‘ul-‘Alīm*
+- **Meaning:** The word of your Lord is complete in truth and justice. None can change His words, and He is the All-Hearing, the All-Knowing
+- **Appears in:** [Such Experiences of Medical and Spiritual Recipes as Will Ease Your Sorrowful Life](articles/2025-05/132-such-experiences-of-medical-and-spiritual-recipes-as-will-ease-y.md) (May 2025 (Issue #228), Mag p. 51)
+
+### 304. (Quran 36:9, seven times, to make someone kind and to pass without difficulty)
+
+> وَجَعَلْنَا مِنْۢ بَیْنِ اَیْدِیْهِمْ سَدًّا وَّمِنْ خَلْفِهِمْ سَدًّا فَاَغْشَیْنٰهُمْ فَهُمْ لَا یُبْصِرُوْنَ
+
+- **Transliteration:** *Wa ja‘alnā mim bayni aydīhim saddaw wa min khalfihim saddan fa-aghshaynāhum fahum lā yubṣirūn*
+- **Meaning:** We have put a barrier before them and a barrier behind them, and We have covered them, so they do not see
+- **Appears in:** [A Matchless Tonic That Creates Strength and Alertness in the Body](articles/2025-05/148-a-matchless-tonic-that-creates-strength-and-alertness-in-the-bod.md) (May 2025 (Issue #228), Mag p. 56)
+
+### 305. (Quran 39:67 (beginning), before and during a journey for protection of rider and vehicle)
+
+> وَمَا قَدَرُوا اللّٰهَ حَقَّ قَدْرِهٖ
+
+- **Transliteration:** *Wa mā qadarullāha ḥaqqa qadrih*
+- **Meaning:** They have not honoured Allah with the honour that is due to Him
+- **Appears in:** [An Elixir Practice for Removing Weakness of Sight](articles/2025-05/173-an-elixir-practice-for-removing-weakness-of-sight.md) (May 2025 (Issue #228), Mag p. 64)
+
+### 306. (Quran 68:51 (beginning), seven times after every prayer for the eyesight)
+
+> وَاِنْ یَّكَادُ الَّذِیْنَ كَفَرُوْا لَیُزْلِقُوْنَكَ بِاَبْصَارِهِمْ
+
+- **Transliteration:** *Wa iy yakādul-ladhīna kafarū la-yuzliqūnaka bi-abṣārihim*
+- **Meaning:** Those who disbelieve would almost make you slip with their looks
+- **Appears in:** [An Elixir Practice for Removing Weakness of Sight](articles/2025-05/173-an-elixir-practice-for-removing-weakness-of-sight.md) (May 2025 (Issue #228), Mag p. 64)
+
+## Dua (145)
 
 ### 1. (Read 100 times at Arafah, as narrated from Hazrat Ali (RA))
 
@@ -2400,7 +2613,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Allāhumma hādhā sh-shahru awwalu min shahri l-ḥarāmi wa awsaṭuhā min shuhūri ḥajji baytika l-ḥarāmi faghfir lanā jamī‘a l-ma‘āṣī wal-āthāmi wa lā tu’ākhidhnā bin-nawāṣī wal-aqdāmi yā dhā l-jalāli wal-ikrām*
 - **Meaning:** O Allah, this month is the first of the sacred months and the middle of the months of pilgrimage to Your Sacred House; so forgive us all disobediences and sins, and do not seize us by the forelocks and the feet, O Lord of Majesty and Honour.
-- **Appears in:** [The Practice for Becoming One Whose Prayers Are Answered in the Month of Dhul Qadah!](articles/2026-04/025-the-practice-for-becoming-one-whose-prayers-are-answered-in-the.md) (April 2026 (Issue #239), Mag p. 10)
+- **Appears in:** [The Practice for Becoming One Whose Prayers Are Answered in the Month of Dhul Qadah!](articles/2026-04/025-the-practice-for-becoming-one-whose-prayers-are-answered-in-the.md) (April 2026 (Issue #239), Mag p. 10); [The Accepted Night of This Month! A Golden Chance to Find Wishes](articles/2025-05/025-the-accepted-night-of-this-month-a-golden-chance-to-find-wishes.md) (May 2025 (Issue #228), Mag p. 10)
 
 ### 18. (After the adhan)
 
@@ -2744,7 +2957,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Allāhumma-kfinī bi-ḥalālika ‘an ḥarāmika wa aghninī bi-faḍlika ‘amman siwāk*
 - **Meaning:** O Allah, make Your lawful enough for me in place of Your unlawful, and by Your grace make me free of need of all but You
-- **Appears in:** [Dua for Enmity to End](articles/2026-01/127-dua-for-enmity-to-end.md) (January 2026 (Issue #236), Mag p. 51)
+- **Appears in:** [Dua for Enmity to End](articles/2026-01/127-dua-for-enmity-to-end.md) (January 2026 (Issue #236), Mag p. 51); [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
 
 ### 61. (The dua of Hazrat Ayyub (peace be upon him), as printed; the words are close to Surah Al-Anbiya 21:83)
 
@@ -3403,7 +3616,55 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Meaning:** O Allah, suffice us against them however You will
 - **Appears in:** [If Children Are Struck by the Evil Eye, Be Sure to Do This Practice](articles/2025-06/165-if-children-are-struck-by-the-evil-eye-be-sure-to-do-this-practi.md) (June 2025 (Issue #229), Mag p. 64)
 
-## Wazifa (144)
+### 140. (For incurable illness, 40 times daily)
+
+> رَبُّنَا اللهُ الَّذِیْ فِی السَّمَاءِ تَقَدَّسَ اسْمُكَ اَمْرُكَ فِی السَّمَاءِ وَالْاَرْضِ كَمَا رَحْمَتُكَ فِی السَّمَاءِ فَاجْعَلْ رَحْمَتَكَ فِی الْاَرْضِ اَنْزِلْ رَحْمَةً مِّنْ رَّحْمَتِكَ وَشِفَاءً مِّنْ شِفَائِكَ عَلٰی هٰذَا الْوَجَعِ
+
+- **Transliteration:** *Rabbunallāhul-ladhī fis-samā’, taqaddasasmuk, amruka fis-samā’i wal-arḍ, kamā raḥmatuka fis-samā’i faj‘al raḥmataka fil-arḍ, anzil raḥmatan min raḥmatika wa shifā’an min shifā’ika ‘alā hādhal-waja‘*
+- **Meaning:** Our Lord is Allah, who is in the heaven. Holy is Your name; Your command is in the heaven and the earth. As Your mercy is in the heaven, so place Your mercy in the earth. Send down a mercy from Your mercy and a healing from Your healing on this pain
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 141. (For plenty of blessings, read in abundance)
+
+> یَا وَهَّابُ هَبْ لِیْ مِنْ نِعْمَةِ الدُّنْیَا وَالْاٰخِرَةِ اِنَّكَ اَنْتَ الْوَهَّابُ
+
+- **Transliteration:** *Yā Wahhābu hab lī min ni‘matid-dunyā wal-ākhirati innaka Antal-Wahhāb*
+- **Meaning:** O Bestower, grant me from the blessings of this world and the hereafter; truly You are the Bestower
+- **Appears in:** [End the Decline of Blessings: Read 7 Times](articles/2025-05/031-end-the-decline-of-blessings-read-7-times.md) (May 2025 (Issue #228), Mag p. 12)
+
+### 142. (121 times daily)
+
+> اَللّٰهُمَّ اجْبُرْ اُمَّةَ مُحَمَّدٍ ﷺ
+
+- **Transliteration:** *Allāhummajbur ummata Muḥammadin ﷺ*
+- **Meaning:** O Allah, mend the Ummah of Muhammad ﷺ
+- **Appears in:** [Sister-in-Law Is Not at All Happy with Us](articles/2025-05/033-sister-in-law-is-not-at-all-happy-with-us.md) (May 2025 (Issue #228), Mag p. 13)
+
+### 143. (100 times on Thursday before sunset)
+
+> اَللّٰهُمَّ ارْزُقْنِیْ مِنْ فَضْلِكَ الْوَاسِعِ
+
+- **Transliteration:** *Allāhummar-zuqnī min faḍlikal-wāsi‘*
+- **Meaning:** O Allah, provide for me from Your wide favour
+- **Appears in:** [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
+
+### 144. (Read 40 times every Sunday in May while looking at a bottle of water)
+
+> وَنَجِّنَا مِنَ الْقَوْمِ الظّٰلِمِیْنَ
+
+- **Transliteration:** *Wa najjinā minal-qawmiẓ-ẓālimīn*
+- **Meaning:** And save us from the wrongdoing people
+- **Appears in:** [Freedom from Satanic Powers! Do This Practice before Sleeping](articles/2025-05/135-freedom-from-satanic-powers-do-this-practice-before-sleeping.md) (May 2025 (Issue #228), Mag p. 52)
+
+### 145. (70 times daily for protection)
+
+> یَا قَاضِیَ الْحَاجَاتِ
+
+- **Transliteration:** *Yā Qāḍiyal-ḥājāt*
+- **Meaning:** O Fulfiller of needs
+- **Appears in:** [Dream: A Black Horse](articles/2025-05/144-dream-a-black-horse.md) (May 2025 (Issue #228), Mag p. 55)
+
+## Wazifa (152)
 
 ### 1. (12 tasbeehs daily)
 
@@ -4314,7 +4575,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Subḥānallāhi wal-ḥamdu lillāhi wa lā ilāha illallāhu wallāhu akbar, wa lā ḥawla wa lā quwwata illā billāhil-‘aliyyil-‘aẓīm*
 - **Meaning:** Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest; there is no power and no strength except with Allah, the High, the Great
-- **Appears in:** [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11)
+- **Appears in:** [Spiritual Wazaif of Hazrat Abu Hafs Haddad (RA)](articles/2025-08/025-spiritual-wazaif-of-hazrat-abu-hafs-haddad-ra.md) (August 2025 (Issue #231), Mag p. 11); [Dream: Snakes Are Seen](articles/2025-05/145-dream-snakes-are-seen.md) (May 2025 (Issue #228), Mag p. 55)
 
 ### 113. (111 times morning and evening by the whole household)
 
@@ -4572,7 +4833,71 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Meaning:** Kaaf Haa Yaa Ayn Saad is our sufficiency; Haa Meem Ayn Seen Qaaf is our protection
 - **Appears in:** [Read the Luminous Words and Stay Safe from Ill Omens](articles/2025-06/143-read-the-luminous-words-and-stay-safe-from-ill-omens.md) (June 2025 (Issue #229), Mag p. 57)
 
-## Asma Ul Husna (193)
+### 145. (Read when caught in a whirlpool of difficulties)
+
+> الٰہی بحرمت حضرت عمر رضی اللہ تعالیٰ عنہ
+
+- **Transliteration:** *Ilāhī ba-ḥurmat Ḥaẓrat ‘Umar raḍiyallāhu ta‘ālā ‘anhu*
+- **Meaning:** O my God, by the honour of Hazrat Umar (may Allah Almighty be pleased with him)
+- **Appears in:** [A Declining Business Shone! Spring Came into a Ruined Life](articles/2025-05/009-a-declining-business-shone-spring-came-into-a-ruined-life.md) (May 2025 (Issue #228), Mag p. 4)
+
+### 146. (At the time of buying)
+
+> یَا مُخَیِّرُ یَا مُخْتَارُ مِنَ الْخَیْرِ مِنْهُ
+
+- **Transliteration:** *Yā Mukhayyiru yā Mukhtāru minal-khayri minh*
+- **Meaning:** O You who give the choice, O You who choose what is best from it
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 147. (For needs, seven tasbeehs daily)
+
+> یَا رَحْمٰنُ یَا رَحِیْمُ بِحَقِّ بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ
+
+- **Transliteration:** *Yā Raḥmānu yā Raḥīmu bi-ḥaqqi Bismillāhir-Raḥmānir-Raḥīm*
+- **Meaning:** O Most Gracious, O Most Merciful, by the right of "In the name of Allah, the Most Gracious, the Most Merciful"
+- **Appears in:** [The Authentic Spiritual Wazaif of Hazrat Bayazid Bistami (RA)](articles/2025-05/027-the-authentic-spiritual-wazaif-of-hazrat-bayazid-bistami-ra.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 148. (70 times after the Jumu'ah prayer, facing the Qiblah)
+
+> اَلْمُعْطِیْ هُوَ اللهُ
+
+- **Transliteration:** *Al-Mu‘ṭī Huwallāh*
+- **Meaning:** The Giver is Allah
+- **Appears in:** [Plenty in Provision after Jumu'ah](articles/2025-05/042-plenty-in-provision-after-jumu-ah.md) (May 2025 (Issue #228), Mag p. 15)
+
+### 149. (Sunday 11 May, 1:55 to 3:50 in the afternoon, with the head bowed)
+
+> بِسْمِ اللّٰهِ الصَّمَدُ
+
+- **Transliteration:** *Bismillāhiṣ-Ṣamad*
+- **Meaning:** In the name of Allah, the Eternally Besought
+- **Appears in:** [Prosperity and Ruin by the Turning of the Stars: Has the Turning of the Stars Ruined You? (May, Zul-Qa'dah)](articles/2025-05/079-prosperity-and-ruin-by-the-turning-of-the-stars-has-the-turning.md) (May 2025 (Issue #228), Mag p. 26)
+
+### 150. (Saturday 17 May, 8:50 to 10:30 at night, with the eyes closed)
+
+> یٰسٓ اٰمِیْن
+
+- **Transliteration:** *Yā-Sīn, Āmīn*
+- **Meaning:** Ya-Seen, Ameen
+- **Appears in:** [Prosperity and Ruin by the Turning of the Stars: Has the Turning of the Stars Ruined You? (May, Zul-Qa'dah)](articles/2025-05/079-prosperity-and-ruin-by-the-turning-of-the-stars-has-the-turning.md) (May 2025 (Issue #228), Mag p. 26)
+
+### 151. (Friday 23 May, at any time after the Isha prayer, with the hands on the knees)
+
+> یَا مُبِیْنُ بَیِّنْ لِیْ
+
+- **Transliteration:** *Yā Mubīnu bayyin lī*
+- **Meaning:** O You who make clear, make clear to me
+- **Appears in:** [Prosperity and Ruin by the Turning of the Stars: Has the Turning of the Stars Ruined You? (May, Zul-Qa'dah)](articles/2025-05/079-prosperity-and-ruin-by-the-turning-of-the-stars-has-the-turning.md) (May 2025 (Issue #228), Mag p. 26)
+
+### 152. (One tasbeeh morning and evening, to break any bandish)
+
+> یَا خَالِصُ یَا مُخْلِصُ یَا خَلَّاصُ بِحَقِّ مِهْتَرْ اِلْیَاس بَنْد خَلَّاص
+
+- **Transliteration:** *Yā Khāliṣu yā Mukhliṣu yā Khallāṣu bi-ḥaqqi Mihtar Ilyās band khalāṣ*
+- **Meaning:** O Pure One, O Purifier, O Deliverer, by the right of the leader Ilyas, let the bond be opened
+- **Appears in:** [For Those Who Wish for a Son: Eat Three Bananas, Find a Son](articles/2025-05/082-for-those-who-wish-for-a-son-eat-three-bananas-find-a-son.md) (May 2025 (Issue #228), Mag p. 27)
+
+## Asma Ul Husna (206)
 
 ### 1. (Header of magazine page 3)
 
@@ -4580,7 +4905,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā ‘Azīzu*
 - **Meaning:** O Almighty, O Mighty One
-- **Appears in:** [The Closed Fist: Ya Azeezu 40 Times](articles/2026-05/006-the-closed-fist-ya-azeezu-40-times.md) (May 2026 (Issue #240), Mag p. 3); [The Journey from the Swamp of Sins to a Spiritual Life!](articles/2026-05/054-the-journey-from-the-swamp-of-sins-to-a-spiritual-life.md) (May 2026 (Issue #240), Mag p. 15); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Magic! A Successful Business Became Dust](articles/2026-03/038-magic-a-successful-business-became-dust.md) (March 2026 (Issue #238), Mag p. 13)
+- **Appears in:** [The Closed Fist: Ya Azeezu 40 Times](articles/2026-05/006-the-closed-fist-ya-azeezu-40-times.md) (May 2026 (Issue #240), Mag p. 3); [The Journey from the Swamp of Sins to a Spiritual Life!](articles/2026-05/054-the-journey-from-the-swamp-of-sins-to-a-spiritual-life.md) (May 2026 (Issue #240), Mag p. 15); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Magic! A Successful Business Became Dust](articles/2026-03/038-magic-a-successful-business-became-dust.md) (March 2026 (Issue #238), Mag p. 13); [By the Practice of a Few Days Every Longing Fulfilled!](articles/2025-05/140-by-the-practice-of-a-few-days-every-longing-fulfilled.md) (May 2025 (Issue #228), Mag p. 54)
 
 ### 2. (90 times daily)
 
@@ -4604,7 +4929,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Waliyyu*
 - **Meaning:** O Protecting Friend
-- **Appears in:** [Authentic Spiritual Wazaif of Hazrat Abdullah bin Khubayq Antaki](articles/2026-05/038-authentic-spiritual-wazaif-of-hazrat-abdullah-bin-khubayq-antaki.md) (May 2026 (Issue #240), Mag p. 11); [Readers Ask, Readers Answer: Answers for July](articles/2025-08/159-readers-ask-readers-answer-answers-for-july.md) (August 2025 (Issue #231), Mag p. 62); [A Special Practice of a Divine Name! Win Over Whomever You Want](articles/2025-07/069-a-special-practice-of-a-divine-name-win-over-whomever-you-want.md) (July 2025 (Issue #230), Mag p. 28)
+- **Appears in:** [Authentic Spiritual Wazaif of Hazrat Abdullah bin Khubayq Antaki](articles/2026-05/038-authentic-spiritual-wazaif-of-hazrat-abdullah-bin-khubayq-antaki.md) (May 2026 (Issue #240), Mag p. 11); [Readers Ask, Readers Answer: Answers for July](articles/2025-08/159-readers-ask-readers-answer-answers-for-july.md) (August 2025 (Issue #231), Mag p. 62); [A Special Practice of a Divine Name! Win Over Whomever You Want](articles/2025-07/069-a-special-practice-of-a-divine-name-win-over-whomever-you-want.md) (July 2025 (Issue #230), Mag p. 28); [For Those Who Wish for a Son: Eat Three Bananas, Find a Son](articles/2025-05/082-for-those-who-wish-for-a-son-eat-three-bananas-find-a-son.md) (May 2025 (Issue #228), Mag p. 27)
 
 ### 5. (69 times after Fajr)
 
@@ -4644,7 +4969,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Wahhābu*
 - **Meaning:** O Bestower
-- **Appears in:** [Every Calamity Kept Away! Read One Verse When Putting On New Clothes](articles/2026-05/071-every-calamity-kept-away-read-one-verse-when-putting-on-new-clot.md) (May 2026 (Issue #240), Mag p. 20); [A Powerful Wazifa! The Man Giving a Divorce Fell at Her Feet](articles/2026-05/128-a-powerful-wazifa-the-man-giving-a-divorce-fell-at-her-feet.md) (May 2026 (Issue #240), Mag p. 36); [Ya Wahhabu in Sajdah for Those Who Wish to Become Rich](articles/2026-04/027-ya-wahhabu-in-sajdah-for-those-who-wish-to-become-rich.md) (April 2026 (Issue #239), Mag p. 11); [The Accepted Practice for Ideal Love Between Husband and Wife](articles/2026-04/107-the-accepted-practice-for-ideal-love-between-husband-and-wife.md) (April 2026 (Issue #239), Mag p. 35); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Powerful Practices of Hazrat Hatim bin Unwan al-Asamm (RA)!](articles/2026-03/030-powerful-practices-of-hazrat-hatim-bin-unwan-al-asamm-ra.md) (March 2026 (Issue #238), Mag p. 11); [The Charity of the Month of March](articles/2026-03/081-the-charity-of-the-month-of-march.md) (March 2026 (Issue #238), Mag p. 28); [The Practice of Ubqari Haveli and the Problem of Employment Solved](articles/2025-09/147-the-practice-of-ubqari-haveli-and-the-problem-of-employment-solv.md) (September 2025 (Issue #232), Mag p. 62); [Historic Secrets and Difficulty-Solving Practices of the Month of Safar!](articles/2025-08/023-historic-secrets-and-difficulty-solving-practices-of-the-month-o.md) (August 2025 (Issue #231), Mag p. 10); [The Best House Found by the Practice of Ubqari Haveli](articles/2025-08/161-the-best-house-found-by-the-practice-of-ubqari-haveli.md) (August 2025 (Issue #231), Mag p. 62); [If Love for a Non-Mahram Makes You Helpless, Read This](articles/2025-07/048-if-love-for-a-non-mahram-makes-you-helpless-read-this.md) (July 2025 (Issue #230), Mag p. 20); [Peace and Wealth Found from Ubqari Haveli](articles/2025-06/161-peace-and-wealth-found-from-ubqari-haveli.md) (June 2025 (Issue #229), Mag p. 62)
+- **Appears in:** [Every Calamity Kept Away! Read One Verse When Putting On New Clothes](articles/2026-05/071-every-calamity-kept-away-read-one-verse-when-putting-on-new-clot.md) (May 2026 (Issue #240), Mag p. 20); [A Powerful Wazifa! The Man Giving a Divorce Fell at Her Feet](articles/2026-05/128-a-powerful-wazifa-the-man-giving-a-divorce-fell-at-her-feet.md) (May 2026 (Issue #240), Mag p. 36); [Ya Wahhabu in Sajdah for Those Who Wish to Become Rich](articles/2026-04/027-ya-wahhabu-in-sajdah-for-those-who-wish-to-become-rich.md) (April 2026 (Issue #239), Mag p. 11); [The Accepted Practice for Ideal Love Between Husband and Wife](articles/2026-04/107-the-accepted-practice-for-ideal-love-between-husband-and-wife.md) (April 2026 (Issue #239), Mag p. 35); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Powerful Practices of Hazrat Hatim bin Unwan al-Asamm (RA)!](articles/2026-03/030-powerful-practices-of-hazrat-hatim-bin-unwan-al-asamm-ra.md) (March 2026 (Issue #238), Mag p. 11); [The Charity of the Month of March](articles/2026-03/081-the-charity-of-the-month-of-march.md) (March 2026 (Issue #238), Mag p. 28); [The Practice of Ubqari Haveli and the Problem of Employment Solved](articles/2025-09/147-the-practice-of-ubqari-haveli-and-the-problem-of-employment-solv.md) (September 2025 (Issue #232), Mag p. 62); [Historic Secrets and Difficulty-Solving Practices of the Month of Safar!](articles/2025-08/023-historic-secrets-and-difficulty-solving-practices-of-the-month-o.md) (August 2025 (Issue #231), Mag p. 10); [The Best House Found by the Practice of Ubqari Haveli](articles/2025-08/161-the-best-house-found-by-the-practice-of-ubqari-haveli.md) (August 2025 (Issue #231), Mag p. 62); [If Love for a Non-Mahram Makes You Helpless, Read This](articles/2025-07/048-if-love-for-a-non-mahram-makes-you-helpless-read-this.md) (July 2025 (Issue #230), Mag p. 20); [Peace and Wealth Found from Ubqari Haveli](articles/2025-06/161-peace-and-wealth-found-from-ubqari-haveli.md) (June 2025 (Issue #229), Mag p. 62); [The Sadqa of the Month of May](articles/2025-05/116-the-sadqa-of-the-month-of-may.md) (May 2025 (Issue #228), Mag p. 43); [Life Made Easy by Attending Ubqari Haveli](articles/2025-05/169-life-made-easy-by-attending-ubqari-haveli.md) (May 2025 (Issue #228), Mag p. 62)
 
 ### 10. (One tasbeeh, for a problem that is not being solved)
 
@@ -4716,7 +5041,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Ḥalīmu*
 - **Meaning:** O Forbearing
-- **Appears in:** [Put This Powder in Milk! Gain Matchless Strength](articles/2026-05/165-put-this-powder-in-milk-gain-matchless-strength.md) (May 2026 (Issue #240), Mag p. 46); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Tired of Life, Driven to Suicide? Do This Practice in January!](articles/2026-01/025-tired-of-life-driven-to-suicide-do-this-practice-in-january.md) (January 2026 (Issue #236), Mag p. 10)
+- **Appears in:** [Put This Powder in Milk! Gain Matchless Strength](articles/2026-05/165-put-this-powder-in-milk-gain-matchless-strength.md) (May 2026 (Issue #240), Mag p. 46); [The Charity of the Month of April](articles/2026-04/127-the-charity-of-the-month-of-april.md) (April 2026 (Issue #239), Mag p. 43); [Tired of Life, Driven to Suicide? Do This Practice in January!](articles/2026-01/025-tired-of-life-driven-to-suicide-do-this-practice-in-january.md) (January 2026 (Issue #236), Mag p. 10); [The Sadqa of the Month of May](articles/2025-05/116-the-sadqa-of-the-month-of-may.md) (May 2025 (Issue #228), Mag p. 43)
 
 ### 19. (313 times morning and evening)
 
@@ -4780,7 +5105,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Ḥafīẓu yā Salāmu*
 - **Meaning:** O Guardian, O Source of Peace
-- **Appears in:** [Every Hardship, Every Calamity Gone; All Problems Solved Miraculously](articles/2026-05/239-every-hardship-every-calamity-gone-all-problems-solved-miraculou.md) (May 2026 (Issue #240), Mag p. 64); [A Tested and Splendid Practice for Success in Every Aim](articles/2026-04/014-a-tested-and-splendid-practice-for-success-in-every-aim.md) (April 2026 (Issue #239), Mag p. 5); [Unseen Help at Every Step! Wazaif That Hit the Target](articles/2026-04/106-unseen-help-at-every-step-wazaif-that-hit-the-target.md) (April 2026 (Issue #239), Mag p. 35); [How My Daughter Found Relief in the Deadly Epidemic!](articles/2026-03/146-how-my-daughter-found-relief-in-the-deadly-epidemic.md) (March 2026 (Issue #238), Mag p. 53); [A Few Tried Wazaif for Freedom from Sorrow and Pain](articles/2026-01/090-a-few-tried-wazaif-for-freedom-from-sorrow-and-pain.md) (January 2026 (Issue #236), Mag p. 35); [Evil Jinn Had Ruined My Life](articles/2025-09/037-evil-jinn-had-ruined-my-life.md) (September 2025 (Issue #232), Mag p. 15); [If You Want Someone to Accept What You Say, Read This](articles/2025-08/111-if-you-want-someone-to-accept-what-you-say-read-this.md) (August 2025 (Issue #231), Mag p. 45); [A Practice of Love! Priceless Provision Found, Every Wish Fulfilled](articles/2025-06/012-a-practice-of-love-priceless-provision-found-every-wish-fulfille.md) (June 2025 (Issue #229), Mag p. 5); [He Was Famous as Unfit, and Found Such Success That All Were Astonished](articles/2025-06/038-he-was-famous-as-unfit-and-found-such-success-that-all-were-asto.md) (June 2025 (Issue #229), Mag p. 14); [Tried Experiences of Those Who Came Out of Hard Problems and Stubborn Illnesses](articles/2025-06/124-tried-experiences-of-those-who-came-out-of-hard-problems-and-stu.md) (June 2025 (Issue #229), Mag p. 51)
+- **Appears in:** [Every Hardship, Every Calamity Gone; All Problems Solved Miraculously](articles/2026-05/239-every-hardship-every-calamity-gone-all-problems-solved-miraculou.md) (May 2026 (Issue #240), Mag p. 64); [A Tested and Splendid Practice for Success in Every Aim](articles/2026-04/014-a-tested-and-splendid-practice-for-success-in-every-aim.md) (April 2026 (Issue #239), Mag p. 5); [Unseen Help at Every Step! Wazaif That Hit the Target](articles/2026-04/106-unseen-help-at-every-step-wazaif-that-hit-the-target.md) (April 2026 (Issue #239), Mag p. 35); [How My Daughter Found Relief in the Deadly Epidemic!](articles/2026-03/146-how-my-daughter-found-relief-in-the-deadly-epidemic.md) (March 2026 (Issue #238), Mag p. 53); [A Few Tried Wazaif for Freedom from Sorrow and Pain](articles/2026-01/090-a-few-tried-wazaif-for-freedom-from-sorrow-and-pain.md) (January 2026 (Issue #236), Mag p. 35); [Evil Jinn Had Ruined My Life](articles/2025-09/037-evil-jinn-had-ruined-my-life.md) (September 2025 (Issue #232), Mag p. 15); [If You Want Someone to Accept What You Say, Read This](articles/2025-08/111-if-you-want-someone-to-accept-what-you-say-read-this.md) (August 2025 (Issue #231), Mag p. 45); [A Practice of Love! Priceless Provision Found, Every Wish Fulfilled](articles/2025-06/012-a-practice-of-love-priceless-provision-found-every-wish-fulfille.md) (June 2025 (Issue #229), Mag p. 5); [He Was Famous as Unfit, and Found Such Success That All Were Astonished](articles/2025-06/038-he-was-famous-as-unfit-and-found-such-success-that-all-were-asto.md) (June 2025 (Issue #229), Mag p. 14); [Tried Experiences of Those Who Came Out of Hard Problems and Stubborn Illnesses](articles/2025-06/124-tried-experiences-of-those-who-came-out-of-hard-problems-and-stu.md) (June 2025 (Issue #229), Mag p. 51); [An Elixir Practice for Removing Weakness of Sight](articles/2025-05/173-an-elixir-practice-for-removing-weakness-of-sight.md) (May 2025 (Issue #228), Mag p. 64)
 
 ### 27. (For success in exams)
 
@@ -4788,7 +5113,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Ḥasību*
 - **Meaning:** O Reckoner, O Sufficient One
-- **Appears in:** [A Tested and Splendid Practice for Success in Every Aim](articles/2026-04/014-a-tested-and-splendid-practice-for-success-in-every-aim.md) (April 2026 (Issue #239), Mag p. 5); [The Laddu of a Vow! Support for Life Found in Declining Age](articles/2026-04/134-the-laddu-of-a-vow-support-for-life-found-in-declining-age.md) (April 2026 (Issue #239), Mag p. 45)
+- **Appears in:** [A Tested and Splendid Practice for Success in Every Aim](articles/2026-04/014-a-tested-and-splendid-practice-for-success-in-every-aim.md) (April 2026 (Issue #239), Mag p. 5); [The Laddu of a Vow! Support for Life Found in Declining Age](articles/2026-04/134-the-laddu-of-a-vow-support-for-life-found-in-declining-age.md) (April 2026 (Issue #239), Mag p. 45); [A Practice for Splendid Success in the Hardest Examination](articles/2025-05/093-a-practice-for-splendid-success-in-the-hardest-examination.md) (May 2025 (Issue #228), Mag p. 31)
 
 ### 28. (Against fighting and quarrels at work)
 
@@ -4916,7 +5241,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Qādir, yā Nāfi‘*
 - **Meaning:** O All-Powerful, O Giver of benefit
-- **Appears in:** [On Putting on the Dupatta, Troubles and Difficulties Ended](articles/2026-04/108-on-putting-on-the-dupatta-troubles-and-difficulties-ended.md) (April 2026 (Issue #239), Mag p. 36); [The Wife's Plea Filled Life With Happiness](articles/2026-03/044-the-wife-s-plea-filled-life-with-happiness.md) (March 2026 (Issue #238), Mag p. 15); [All Needs Met from the Unseen, Nothing Was Lacking: The Unique Wonder of a Divine Name](articles/2025-09/035-all-needs-met-from-the-unseen-nothing-was-lacking-the-unique-won.md) (September 2025 (Issue #232), Mag p. 14); [A Practice of 40 Days Outweighed the Problems of 8 Years](articles/2025-08/163-a-practice-of-40-days-outweighed-the-problems-of-8-years.md) (August 2025 (Issue #231), Mag p. 63); [We Did This Practice, and Along with Us the Problem of Many More People Was Solved!](articles/2025-07/095-we-did-this-practice-and-along-with-us-the-problem-of-many-more.md) (July 2025 (Issue #230), Mag p. 41)
+- **Appears in:** [On Putting on the Dupatta, Troubles and Difficulties Ended](articles/2026-04/108-on-putting-on-the-dupatta-troubles-and-difficulties-ended.md) (April 2026 (Issue #239), Mag p. 36); [The Wife's Plea Filled Life With Happiness](articles/2026-03/044-the-wife-s-plea-filled-life-with-happiness.md) (March 2026 (Issue #238), Mag p. 15); [All Needs Met from the Unseen, Nothing Was Lacking: The Unique Wonder of a Divine Name](articles/2025-09/035-all-needs-met-from-the-unseen-nothing-was-lacking-the-unique-won.md) (September 2025 (Issue #232), Mag p. 14); [A Practice of 40 Days Outweighed the Problems of 8 Years](articles/2025-08/163-a-practice-of-40-days-outweighed-the-problems-of-8-years.md) (August 2025 (Issue #231), Mag p. 63); [We Did This Practice, and Along with Us the Problem of Many More People Was Solved!](articles/2025-07/095-we-did-this-practice-and-along-with-us-the-problem-of-many-more.md) (July 2025 (Issue #230), Mag p. 41); [For Those Who Wish for a Son: Eat Three Bananas, Find a Son](articles/2025-05/082-for-those-who-wish-for-a-son-eat-three-bananas-find-a-son.md) (May 2025 (Issue #228), Mag p. 27)
 
 ### 44. (21 times on Tuesday morning with Durood Sharif first and last)
 
@@ -4980,7 +5305,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Fattāḥ*
 - **Meaning:** O Opener
-- **Appears in:** [Ya Fattahu 489 Times for Difficulties](articles/2026-04/149-ya-fattahu-489-times-for-difficulties.md) (April 2026 (Issue #239), Mag p. 51); [A Sure End to All Household Tangles](articles/2026-03/067-a-sure-end-to-all-household-tangles.md) (March 2026 (Issue #238), Mag p. 22); [Success in Every Aim, All Obstacles Ended!](articles/2026-01/136-success-in-every-aim-all-obstacles-ended.md) (January 2026 (Issue #236), Mag p. 54); [The Certain End of Every Problem and Tangle](articles/2025-09/042-the-certain-end-of-every-problem-and-tangle.md) (September 2025 (Issue #232), Mag p. 17); [All the Ill Fortune in the House Ended in One Night](articles/2025-09/088-all-the-ill-fortune-in-the-house-ended-in-one-night.md) (September 2025 (Issue #232), Mag p. 37); [The Treatment of Countless Ailments by One Name: Worries Removed and Every Wish Fulfilled](articles/2025-08/058-the-treatment-of-countless-ailments-by-one-name-worries-removed.md) (August 2025 (Issue #231), Mag p. 22); [My Daughters' Duty Was Fulfilled and Good News Began to Come: The Favour of Roohani Manzil!](articles/2025-08/122-my-daughters-duty-was-fulfilled-and-good-news-began-to-come-the.md) (August 2025 (Issue #231), Mag p. 50); [The Enemy Failed, Wide Means of Income, and Healing from Incurable Illnesses](articles/2025-08/171-the-enemy-failed-wide-means-of-income-and-healing-from-incurable.md) (August 2025 (Issue #231), Mag p. 67); [The Certain End of All Household Tangles](articles/2025-07/045-the-certain-end-of-all-household-tangles.md) (July 2025 (Issue #230), Mag p. 18); [The Sadqa of the Month of July](articles/2025-07/098-the-sadqa-of-the-month-of-july.md) (July 2025 (Issue #230), Mag p. 43); [The Sadqa of the Month of June](articles/2025-06/103-the-sadqa-of-the-month-of-june.md) (June 2025 (Issue #229), Mag p. 41); [A Sure End of All Domestic Tangles](articles/2025-06/146-a-sure-end-of-all-domestic-tangles.md) (June 2025 (Issue #229), Mag p. 58)
+- **Appears in:** [Ya Fattahu 489 Times for Difficulties](articles/2026-04/149-ya-fattahu-489-times-for-difficulties.md) (April 2026 (Issue #239), Mag p. 51); [A Sure End to All Household Tangles](articles/2026-03/067-a-sure-end-to-all-household-tangles.md) (March 2026 (Issue #238), Mag p. 22); [Success in Every Aim, All Obstacles Ended!](articles/2026-01/136-success-in-every-aim-all-obstacles-ended.md) (January 2026 (Issue #236), Mag p. 54); [The Certain End of Every Problem and Tangle](articles/2025-09/042-the-certain-end-of-every-problem-and-tangle.md) (September 2025 (Issue #232), Mag p. 17); [All the Ill Fortune in the House Ended in One Night](articles/2025-09/088-all-the-ill-fortune-in-the-house-ended-in-one-night.md) (September 2025 (Issue #232), Mag p. 37); [The Treatment of Countless Ailments by One Name: Worries Removed and Every Wish Fulfilled](articles/2025-08/058-the-treatment-of-countless-ailments-by-one-name-worries-removed.md) (August 2025 (Issue #231), Mag p. 22); [My Daughters' Duty Was Fulfilled and Good News Began to Come: The Favour of Roohani Manzil!](articles/2025-08/122-my-daughters-duty-was-fulfilled-and-good-news-began-to-come-the.md) (August 2025 (Issue #231), Mag p. 50); [The Enemy Failed, Wide Means of Income, and Healing from Incurable Illnesses](articles/2025-08/171-the-enemy-failed-wide-means-of-income-and-healing-from-incurable.md) (August 2025 (Issue #231), Mag p. 67); [The Certain End of All Household Tangles](articles/2025-07/045-the-certain-end-of-all-household-tangles.md) (July 2025 (Issue #230), Mag p. 18); [The Sadqa of the Month of July](articles/2025-07/098-the-sadqa-of-the-month-of-july.md) (July 2025 (Issue #230), Mag p. 43); [The Sadqa of the Month of June](articles/2025-06/103-the-sadqa-of-the-month-of-june.md) (June 2025 (Issue #229), Mag p. 41); [A Sure End of All Domestic Tangles](articles/2025-06/146-a-sure-end-of-all-domestic-tangles.md) (June 2025 (Issue #229), Mag p. 58); [The Certain End of All Household Tangles](articles/2025-05/154-the-certain-end-of-all-household-tangles.md) (May 2025 (Issue #228), Mag p. 58)
 
 ### 52. (11 times before intimacy with the wife)
 
@@ -5228,7 +5553,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Laṭīf*
 - **Meaning:** O Most Subtle and Kind
-- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-03/152-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (March 2026 (Issue #238), Mag p. 55); [Authentic Spiritual Wazaif of Hazrat Abu Farahim Shirazi (RA)](articles/2025-09/025-authentic-spiritual-wazaif-of-hazrat-abu-farahim-shirazi-ra.md) (September 2025 (Issue #232), Mag p. 11)
+- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-03/152-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (March 2026 (Issue #238), Mag p. 55); [Authentic Spiritual Wazaif of Hazrat Abu Farahim Shirazi (RA)](articles/2025-09/025-authentic-spiritual-wazaif-of-hazrat-abu-farahim-shirazi-ra.md) (September 2025 (Issue #232), Mag p. 11); [Come, Let Us Make You an Amil Kamil (Part 10): The Practice of the Divine Name Al-Lateef](articles/2025-05/107-come-let-us-make-you-an-amil-kamil-part-10-the-practice-of-the-d.md) (May 2025 (Issue #228), Mag p. 38)
 
 ### 83. (One tasbeeh daily)
 
@@ -5236,7 +5561,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Karīm*
 - **Meaning:** O Most Generous
-- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-03/152-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (March 2026 (Issue #238), Mag p. 55); [Practices That Sweeten Life](articles/2025-08/051-practices-that-sweeten-life.md) (August 2025 (Issue #231), Mag p. 20); [A Life Caught in Tangles Was Set Right by This Practice!](articles/2025-08/090-a-life-caught-in-tangles-was-set-right-by-this-practice.md) (August 2025 (Issue #231), Mag p. 34); [Read 7 Times: Breadth in Provision, Illnesses End!](articles/2025-06/114-read-7-times-breadth-in-provision-illnesses-end.md) (June 2025 (Issue #229), Mag p. 46)
+- **Appears in:** [Dreams and the Bright Interpretation of Sheikh-ul-Wazaif](articles/2026-03/152-dreams-and-the-bright-interpretation-of-sheikh-ul-wazaif.md) (March 2026 (Issue #238), Mag p. 55); [Practices That Sweeten Life](articles/2025-08/051-practices-that-sweeten-life.md) (August 2025 (Issue #231), Mag p. 20); [A Life Caught in Tangles Was Set Right by This Practice!](articles/2025-08/090-a-life-caught-in-tangles-was-set-right-by-this-practice.md) (August 2025 (Issue #231), Mag p. 34); [Read 7 Times: Breadth in Provision, Illnesses End!](articles/2025-06/114-read-7-times-breadth-in-provision-illnesses-end.md) (June 2025 (Issue #229), Mag p. 46); [Dream: The Moon and Stars](articles/2025-05/143-dream-the-moon-and-stars.md) (May 2025 (Issue #228), Mag p. 55)
 
 ### 84. (140 times during the lunar eclipse, with Durood Pak 3 times first and last)
 
@@ -5284,7 +5609,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Khāliqu yā Muṣawwiru yā Jamīl*
 - **Meaning:** O Creator, O Shaper, O Beautiful
-- **Appears in:** [Blessed and Tasty Food!](articles/2026-01/051-blessed-and-tasty-food.md) (January 2026 (Issue #236), Mag p. 21); [Readers Ask, Readers Answer: Answers for May](articles/2025-06/159-readers-ask-readers-answer-answers-for-may.md) (June 2025 (Issue #229), Mag p. 62)
+- **Appears in:** [Blessed and Tasty Food!](articles/2026-01/051-blessed-and-tasty-food.md) (January 2026 (Issue #236), Mag p. 21); [Readers Ask, Readers Answer: Answers for May](articles/2025-06/159-readers-ask-readers-answer-answers-for-may.md) (June 2025 (Issue #229), Mag p. 62); [Easy Medical Tips and Recipes! The Need of Every Home and Every Person](articles/2025-05/120-easy-medical-tips-and-recipes-the-need-of-every-home-and-every-p.md) (May 2025 (Issue #228), Mag p. 45)
 
 ### 90. (Saturday 17 January, 8:00 to 10:30 at night, eyes closed)
 
@@ -5980,7 +6305,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Yā Khabīr*
 - **Meaning:** O All-Aware
-- **Appears in:** [The Sadqa of the Month of August](articles/2025-08/104-the-sadqa-of-the-month-of-august.md) (August 2025 (Issue #231), Mag p. 43)
+- **Appears in:** [The Sadqa of the Month of August](articles/2025-08/104-the-sadqa-of-the-month-of-august.md) (August 2025 (Issue #231), Mag p. 43); [Treatment of a Wound of the Eye, Unseen Guidance and Ending Someone's Anger](articles/2025-05/103-treatment-of-a-wound-of-the-eye-unseen-guidance-and-ending-someo.md) (May 2025 (Issue #228), Mag p. 35)
 
 ### 177. (Without count for 10 minutes at bedtime, with Durood Sharif first and last)
 
@@ -6118,7 +6443,111 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Meaning:** O Helper, O Ever-Helping
 - **Appears in:** [If Children Are Struck by the Evil Eye, Be Sure to Do This Practice](articles/2025-06/165-if-children-are-struck-by-the-evil-eye-be-sure-to-do-this-practi.md) (June 2025 (Issue #229), Mag p. 64)
 
-## Durood (34)
+### 194. (40,000 times over some days, then blow on water)
+
+> اَلْبَرُّ
+
+- **Transliteration:** *Al-Barr*
+- **Meaning:** The Source of all goodness
+- **Appears in:** [A Patient Struck by Paralysis Got Well! Know the Secret](articles/2025-05/021-a-patient-struck-by-paralysis-got-well-know-the-secret.md) (May 2025 (Issue #228), Mag p. 8)
+
+### 195. (33 times over red chillies, with Durood Pak three times first and last)
+
+> یَا اَللهُ یَا رَحِیْمُ یَا مُرِیْدُ
+
+- **Transliteration:** *Yā Allāhu yā Raḥīmu yā Murīd*
+- **Meaning:** O Allah, O Most Merciful, O You who will
+- **Appears in:** [The Solution of Household Quarrels and Problems: Share Out Something Sweet and See the Wonder](articles/2025-05/026-the-solution-of-household-quarrels-and-problems-share-out-someth.md) (May 2025 (Issue #228), Mag p. 10)
+
+### 196. (In thousands daily, completing some rounds of 125,000)
+
+> یَا بَاسِطُ یَا فَتَّاحُ
+
+- **Transliteration:** *Yā Bāsiṭu yā Fattāḥ*
+- **Meaning:** O Expander, O Opener
+- **Appears in:** [My Son Imprisoned Abroad!](articles/2025-05/032-my-son-imprisoned-abroad.md) (May 2025 (Issue #228), Mag p. 13)
+
+### 197. (One tasbeeh daily with Durood Pak 3 times first and last, 21 or 41 days)
+
+> اَلْمُقْتَدِرُ الشَّدِیْدُ
+
+- **Transliteration:** *Al-Muqtadirush-Shadīd*
+- **Meaning:** The All-Powerful, the Severe
+- **Appears in:** [Failure and Despair! Put a Bandish on the Plots of Enemies! (Part 21)](articles/2025-05/054-failure-and-despair-put-a-bandish-on-the-plots-of-enemies-part-2.md) (May 2025 (Issue #228), Mag p. 19)
+
+### 198. (One tasbeeh daily, sitting on the miraculous prayer mat)
+
+> اَلْحَقُّ الْوَلِیُّ
+
+- **Transliteration:** *Al-Ḥaqqul-Waliyy*
+- **Meaning:** The Truth, the Protecting Friend
+- **Appears in:** [An Accepted Practice, a Wondrous Miracle! The Orphan Girl's Fortune Opened](articles/2025-05/055-an-accepted-practice-a-wondrous-miracle-the-orphan-girl-s-fortun.md) (May 2025 (Issue #228), Mag p. 19)
+
+### 199. (313 times after Asr on Friday)
+
+> یَا اَللّٰهُ یَا رَحْمٰنُ
+
+- **Transliteration:** *Yā Allāhu yā Raḥmān*
+- **Meaning:** O Allah, O Most Merciful
+- **Appears in:** [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
+
+### 200. (Wednesday 14 May, 7:15 to 9:35 in the morning, with the right hand on the heart)
+
+> یَا رَؤُفُ
+
+- **Transliteration:** *Yā Ra’ūf*
+- **Meaning:** O Most Kind
+- **Appears in:** [Prosperity and Ruin by the Turning of the Stars: Has the Turning of the Stars Ruined You? (May, Zul-Qa'dah)](articles/2025-05/079-prosperity-and-ruin-by-the-turning-of-the-stars-has-the-turning.md) (May 2025 (Issue #228), Mag p. 26)
+
+### 201. (111 times daily until the purpose is gained)
+
+> یَا كَبِیْرَ الْمُتَعَال
+
+- **Transliteration:** *Yā Kabīral-Muta‘āl*
+- **Meaning:** O Great One, the Most High
+- **Appears in:** [Learn Only These 3 Practices! You Will Become a Perfect Amil](articles/2025-05/091-learn-only-these-3-practices-you-will-become-a-perfect-amil.md) (May 2025 (Issue #228), Mag p. 30)
+
+### 202. (1600 times as the special practice, or a few times)
+
+> یَا اَللّٰهُ یَا سَمِیْعُ یَا عَلِیْمُ یَا سَرِیْعُ یَا وَاسِعُ یَا عَدْلُ یَا عَلِیُّ یَا عَظِیْمُ یَا مُتَعَالِی یَا عَزِیْزُ یَا عَفُوُّ یَا بَاعِثُ یَا فَعَّالٌ لِّمَا یُرِیْدُ یَا رَفِیْعُ یَا مَعْبُوْدُ یَا نَافِعُ یَا مَانِعُ یَا بَدِیْعُ یَا كَافِیْ یَا رَؤُفُ
+
+- **Transliteration:** *Yā Allāhu yā Samī‘u yā ‘Alīmu yā Sarī‘u yā Wāsi‘u yā ‘Adlu yā ‘Aliyyu yā ‘Aẓīmu yā Muta‘ālī yā ‘Azīzu yā ‘Afuwwu yā Bā‘ithu yā Fa‘‘ālul limā yurīdu yā Rafī‘u yā Ma‘būdu yā Nāfi‘u yā Māni‘u yā Badī‘u yā Kāfī yā Ra’ūf*
+- **Meaning:** O Allah, O All-Hearing, O All-Knowing, O Swift, O All-Embracing, O Just, O High, O Magnificent, O Most Exalted, O Mighty, O Pardoner, O Raiser of the dead, O Doer of what He wills, O Exalter, O Worshipped One, O Giver of benefit, O Preventer, O Originator, O Sufficient, O Most Kind
+- **Appears in:** [Learn Only These 3 Practices! You Will Become a Perfect Amil](articles/2025-05/091-learn-only-these-3-practices-you-will-become-a-perfect-amil.md) (May 2025 (Issue #228), Mag p. 30)
+
+### 203. (1,100 times daily, for a wound of the eye)
+
+> یَا بَصِیْرُ
+
+- **Transliteration:** *Yā Baṣīr*
+- **Meaning:** O All-Seeing
+- **Appears in:** [Treatment of a Wound of the Eye, Unseen Guidance and Ending Someone's Anger](articles/2025-05/103-treatment-of-a-wound-of-the-eye-unseen-guidance-and-ending-someo.md) (May 2025 (Issue #228), Mag p. 35)
+
+### 204. (Libra: 40 times daily with Durood once first and last)
+
+> یَا وَاجِدُ
+
+- **Transliteration:** *Yā Wājid*
+- **Meaning:** O Finder, who lacks nothing
+- **Appears in:** [The Sadqa of the Month of May](articles/2025-05/116-the-sadqa-of-the-month-of-may.md) (May 2025 (Issue #228), Mag p. 43)
+
+### 205. (Without count for 10 minutes at bedtime, with Durood Sharif 3 times first and last)
+
+> یَا بَارِیءُ یَا خَبِیْرُ
+
+- **Transliteration:** *Yā Bāri’u yā Khabīr*
+- **Meaning:** O Maker, O All-Aware
+- **Appears in:** [Every Day a Journey to a Unique World! You Do It Too: Treatment by Muraqabah](articles/2025-05/119-every-day-a-journey-to-a-unique-world-you-do-it-too-treatment-by.md) (May 2025 (Issue #228), Mag p. 44)
+
+### 206. (One tasbeeh daily)
+
+> یَا رَازِقُ یَا سَلَامُ
+
+- **Transliteration:** *Yā Rāziqu yā Salām*
+- **Meaning:** O Provider, O Giver of Peace
+- **Appears in:** [Dream: Two Diamonds and an Old Friend](articles/2025-05/142-dream-two-diamonds-and-an-old-friend.md) (May 2025 (Issue #228), Mag p. 55)
+
+## Durood (38)
 
 ### 1. (Read once, after 100 times Surah Ikhlas)
 
@@ -6392,6 +6821,38 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Meaning:** May Allah send blessings and peace on Muhammad and his family
 - **Appears in:** [Darkness and Difficulties Ended by Luminous Practices](articles/2025-06/055-darkness-and-difficulties-ended-by-luminous-practices.md) (June 2025 (Issue #229), Mag p. 20)
 
+### 35. (Eleven times after the nafl of the last day)
+
+> اَللّٰهُمَّ صَلِّ عَلٰی سَیِّدِنَا وَمَوْلَانَا مُحَمَّدٍ وَّ عَلٰی اٰلِ سَیِّدِنَا وَ مَوْلَانَا مُحَمَّدٍ مَعْدَنِ الْجُوْدِ وَالْكَرَمِ وَ اَصْحَابِهٖ وَ بَارِكْ وَسَلِّمْ
+
+- **Transliteration:** *Allāhumma ṣalli ‘alā sayyidinā wa mawlānā Muḥammadin wa ‘alā āli sayyidinā wa mawlānā Muḥammadin ma‘danil-jūdi wal-karami wa aṣḥābihī wa bārik wa sallim*
+- **Meaning:** O Allah, send blessings on our master Muhammad and on the family of our master Muhammad, the mine of generosity and nobility, and on his companions, and give blessing and peace
+- **Appears in:** [The Accepted Night of This Month! A Golden Chance to Find Wishes](articles/2025-05/025-the-accepted-night-of-this-month-a-golden-chance-to-find-wishes.md) (May 2025 (Issue #228), Mag p. 10)
+
+### 36. (One thousand times after two rak'at of nafl daily)
+
+> صَلَّی اللهُ عَلَی النَّبِیِّ الْاُمِّیِّ
+
+- **Transliteration:** *Ṣallallāhu ‘alan-Nabiyyil-Ummiyy*
+- **Meaning:** May Allah send blessings on the unlettered Prophet
+- **Appears in:** [For the Sight of the Holy Prophet ﷺ in a Dream](articles/2025-05/029-for-the-sight-of-the-holy-prophet-in-a-dream.md) (May 2025 (Issue #228), Mag p. 11)
+
+### 37. (80 times on Friday after the Asr prayer)
+
+> اَللّٰهُمَّ صَلِّ عَلٰی مُحَمَّدِنِ النَّبِیِّ الْاُمِّیِّ وَعَلٰۤی اٰلِهٖ وَسَلِّمْ تَسْلِیْمًا
+
+- **Transliteration:** *Allāhumma ṣalli ‘alā Muḥammadinin-nabiyyil-ummiyyi wa ‘alā ālihī wa sallim taslīmā*
+- **Meaning:** O Allah, send blessings on Muhammad, the unlettered Prophet, and on his family, and give them full peace
+- **Appears in:** [Shampoo of Churned Lassi and Soap of Clay! A Unique Formula of Beauty](articles/2025-05/104-shampoo-of-churned-lassi-and-soap-of-clay-a-unique-formula-of-be.md) (May 2025 (Issue #228), Mag p. 36)
+
+### 38. (One tasbeeh (100 times) after every prayer, printed together as one phrase of Durood and istighfar)
+
+> اَللّٰهُمَّ صَلِّ عَلٰی مُحَمَّدٍ اَسْتَغْفِرُ الله
+
+- **Transliteration:** *Allāhumma ṣalli ‘alā Muḥammadin astaghfirullāh*
+- **Meaning:** O Allah, send blessings on Muhammad; I ask Allah's forgiveness
+- **Appears in:** [An Atheist Daughter and a Disobedient Son on the Straight Path! Thank You, Ubqari](articles/2025-05/114-an-atheist-daughter-and-a-disobedient-son-on-the-straight-path-t.md) (May 2025 (Issue #228), Mag p. 42)
+
 ## Hadith (6)
 
 ### 1. (On elders, as printed)
@@ -6408,7 +6869,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Lā khilābah*
 - **Meaning:** No deception.
-- **Appears in:** [In Both the Goat and the Price Your Wish Will Prevail!](articles/2026-05/180-in-both-the-goat-and-the-price-your-wish-will-prevail.md) (May 2026 (Issue #240), Mag p. 50); [Six Short Reader Experiences From the Back Cover](articles/2025-12/142-six-short-reader-experiences-from-the-back-cover.md) (December 2025 (Issue #235), Mag p. 67)
+- **Appears in:** [In Both the Goat and the Price Your Wish Will Prevail!](articles/2026-05/180-in-both-the-goat-and-the-price-your-wish-will-prevail.md) (May 2026 (Issue #240), Mag p. 50); [Six Short Reader Experiences From the Back Cover](articles/2025-12/142-six-short-reader-experiences-from-the-back-cover.md) (December 2025 (Issue #235), Mag p. 67); [How a Cheap and Beautiful Animal Was Found for the Sacrifice: Learn](articles/2025-05/085-how-a-cheap-and-beautiful-animal-was-found-for-the-sacrifice-lea.md) (May 2025 (Issue #228), Mag p. 28)
 
 ### 3. (Shama'il, chapter on the kohl of the Messenger of Allah ﷺ, from Hazrat Jabir (RA) (given in Urdu))
 
@@ -6440,9 +6901,9 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Allāhumma bārik lanā fī ṣā‘inā wa fī muddinā*
 - **Meaning:** O Allah, bless us in our saa and in our mudd
-- **Appears in:** [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-08/169-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (August 2025 (Issue #231), Mag p. 66); [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-07/169-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (July 2025 (Issue #230), Mag p. 66); [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-06/171-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (June 2025 (Issue #229), Mag p. 66)
+- **Appears in:** [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-08/169-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (August 2025 (Issue #231), Mag p. 66); [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-07/169-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (July 2025 (Issue #230), Mag p. 66); [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-06/171-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (June 2025 (Issue #229), Mag p. 66); [Are These Prophetic and Scientific Vessels in Your House? The Copper Mudd and Saa](articles/2025-05/177-are-these-prophetic-and-scientific-vessels-in-your-house-the-cop.md) (May 2025 (Issue #228), Mag p. 66)
 
-## Phrase (115)
+## Phrase (117)
 
 ### 1. (The single letter Meem, as printed)
 
@@ -6962,7 +7423,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Allāhu akbar*
 - **Meaning:** Allah is the Greatest.
-- **Appears in:** [The Secrets of My Life, With Ubqari](articles/2026-04/060-the-secrets-of-my-life-with-ubqari.md) (April 2026 (Issue #239), Mag p. 20); [Whatever the Bodily Trouble, This Dam Will Benefit in Every Case](articles/2025-06/138-whatever-the-bodily-trouble-this-dam-will-benefit-in-every-case.md) (June 2025 (Issue #229), Mag p. 55)
+- **Appears in:** [The Secrets of My Life, With Ubqari](articles/2026-04/060-the-secrets-of-my-life-with-ubqari.md) (April 2026 (Issue #239), Mag p. 20); [Whatever the Bodily Trouble, This Dam Will Benefit in Every Case](articles/2025-06/138-whatever-the-bodily-trouble-this-dam-will-benefit-in-every-case.md) (June 2025 (Issue #229), Mag p. 55); [A Bad Stomach Healthy! Mix One Spoon in Milk and Drink](articles/2025-05/076-a-bad-stomach-healthy-mix-one-spoon-in-milk-and-drink.md) (May 2025 (Issue #228), Mag p. 25)
 
 ### 66. (At least 10,000 times daily)
 
@@ -6986,7 +7447,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Lā ḥawla wa lā quwwata illā billāh*
 - **Meaning:** There is no might and no power except with Allah.
-- **Appears in:** [Those Fond of Wealth and Luxury, Read This](articles/2026-04/101-those-fond-of-wealth-and-luxury-read-this.md) (April 2026 (Issue #239), Mag p. 33)
+- **Appears in:** [Those Fond of Wealth and Luxury, Read This](articles/2026-04/101-those-fond-of-wealth-and-luxury-read-this.md) (April 2026 (Issue #239), Mag p. 33); [Lumps and Growths Ended by a Middle-Sized Gourd! Tried](articles/2025-05/078-lumps-and-growths-ended-by-a-middle-sized-gourd-tried.md) (May 2025 (Issue #228), Mag p. 26)
 
 ### 69. (300 times, imagining 300 camels given in charity)
 
@@ -7210,7 +7671,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *SubhanAllah*
 - **Meaning:** Glory be to Allah.
-- **Appears in:** [How Does a Wedding of Muslim Jinn Take Place? Account of One Wedding](articles/2025-11/157-how-does-a-wedding-of-muslim-jinn-take-place-account-of-one-wedd.md) (November 2025 (Issue #234), Mag p. 42–43)
+- **Appears in:** [How Does a Wedding of Muslim Jinn Take Place? Account of One Wedding](articles/2025-11/157-how-does-a-wedding-of-muslim-jinn-take-place-account-of-one-wedd.md) (November 2025 (Issue #234), Mag p. 42–43); [A Bad Stomach Healthy! Mix One Spoon in Milk and Drink](articles/2025-05/076-a-bad-stomach-healthy-mix-one-spoon-in-milk-and-drink.md) (May 2025 (Issue #228), Mag p. 25)
 
 ### 97. (Hadith on sneezing)
 
@@ -7330,7 +7791,7 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 
 - **Transliteration:** *Subḥānallāhi wa bi-ḥamdih*
 - **Meaning:** Glory to Allah and with His praise
-- **Appears in:** [The Sadqa of the Month of July](articles/2025-07/098-the-sadqa-of-the-month-of-july.md) (July 2025 (Issue #230), Mag p. 43)
+- **Appears in:** [The Sadqa of the Month of July](articles/2025-07/098-the-sadqa-of-the-month-of-july.md) (July 2025 (Issue #230), Mag p. 43); [If You Want to Be Wealthy, Do Not Waste This Opportunity](articles/2025-05/058-if-you-want-to-be-wealthy-do-not-waste-this-opportunity.md) (May 2025 (Issue #228), Mag p. 20)
 
 ### 112. (Without count for 10 minutes at bedtime, with Durood Sharif first and last)
 
@@ -7363,3 +7824,19 @@ Total unique Arabic verses, duas, wazaif, Asma-ul-Husna, and Durood preserved ve
 - **Transliteration:** *A‘īnūnī yā ‘ibādallāh*
 - **Meaning:** Help me, O servants of Allah
 - **Appears in:** [Whatever the Bodily Trouble, This Dam Will Benefit in Every Case](articles/2025-06/138-whatever-the-bodily-trouble-this-dam-will-benefit-in-every-case.md) (June 2025 (Issue #229), Mag p. 55)
+
+### 116. (Sagittarius: one tasbeeh, blown on the household's rations)
+
+> اَحْدَرْ سَصْطَعْ كَلْمُوْہ
+
+- **Transliteration:** *Aḥdar saṣṭa‘ kalmūh*
+- **Meaning:** A string of the undotted Arabic letters, read as a charm; it has no dictionary meaning
+- **Appears in:** [The Sadqa of the Month of May](articles/2025-05/116-the-sadqa-of-the-month-of-may.md) (May 2025 (Issue #228), Mag p. 43)
+
+### 117. (Every Friday of May after Fajr, 33 times under the open sky)
+
+> لَا اِلٰهَ اِلَّا اللهُ وَحْدَهٗ لَا شَرِیْكَ لَهٗ
+
+- **Transliteration:** *Lā ilāha illallāhu waḥdahū lā sharīka lah*
+- **Meaning:** There is no god but Allah, alone; He has no partner
+- **Appears in:** [Keep Yourself and Your Generations Safe from Calamities and Epidemics](articles/2025-05/150-keep-yourself-and-your-generations-safe-from-calamities-and-epid.md) (May 2025 (Issue #228), Mag p. 57)
